@@ -3848,32 +3848,6 @@
     "director": ""
   },
   {
-    "title": "Station West",
-    "date": "2026-11-28",
-    "time": "10:00 AM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4264?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "After two U.S. cavalrymen transporting a gold shipment get killed, U.S. Army Intelligence investigator John Haven goes undercover to a mining and logging town to find the killers.",
-    "runtime": "97 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "Parent & Baby Screening: You Can See Everything (15) (AD)",
-    "date": "2026-11-28",
-    "time": "10:30 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
     "title": "Naza",
     "date": "2026-11-28",
     "time": "10:40 AM",
@@ -3926,32 +3900,6 @@
     "director": "Ken Russell"
   },
   {
-    "title": "FFC: Chilly Pics Shorts Programme (U*)",
-    "date": "2026-11-28",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/family-film-club-chilly-pics-shorts-programme",
-    "city": "London",
-    "description": "Come along for a morning of wintry wonderlands in this short film programme curated especially for Family Film Club audiences.",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18450/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "runtime": "174 min",
-    "director": "Nathan Fielder, Lance Oppenheimer"
-  },
-  {
     "title": "Rashomon",
     "date": "2026-11-28",
     "time": "11:00 AM",
@@ -3978,19 +3926,6 @@
     "director": "Ava DuVernay"
   },
   {
-    "title": "Jurassic Park",
-    "date": "2026-11-28",
-    "time": "11:15 AM",
-    "format": "4K DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627866",
-    "city": "London",
-    "description": "In Steven Spielberg's massive blockbuster, paleontologists Alan Grant (Sam Neill) and Ellie Sattler (Laura Dern) and mathematician Ian Malcolm (Jeff Goldblum) are among a select group chosen to tour an island theme park populated by dinosaurs created from prehistoric DNA. While the park's mastermind, billionaire John Hammond (Richard Attenborough), assures everyone that the facility is safe, they find out otherwise when various ferocious predators break free and go on the hunt.",
-    "runtime": "127 min",
-    "director": "Steven Spielberg"
-  },
-  {
     "title": "Goodbye, Dragon Inn",
     "date": "2026-11-28",
     "time": "11:15 AM",
@@ -4002,45 +3937,6 @@
     "description": "The Fu-Ho Grand, a movie palace in Taipei, is closing its doors. Its valedictory screening: King Hu\u2019s 1967 wuxia epic Dragon Inn, playing to a motley smattering of spectators, including two stars of Hu\u2019s original opus, Miao Tien and Shih Chun, watching their younger selves with tears in their eyes.",
     "runtime": "82 min",
     "director": "Tsai Ming-liang"
-  },
-  {
-    "title": "Josephine",
-    "date": "2026-11-28",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18451/",
-    "city": "London",
-    "description": "After eight-year-old Josephine witnesses a violent assault in San Francisco\u2019s Golden Gate Park, the trauma begins to reshape her world, and her fear and confusion slowly unravel the household around her. Channing Tatum and Gemma Chan star as her parents in Beth de Ara\u00fajo\u2019s acclaimed drama, winner of both the Grand Jury Prize and the Audience Award at the 2026 Sundance Film Festival.",
-    "runtime": "119 min",
-    "director": "Beth de Ara\u00fajo"
-  },
-  {
-    "title": "Thunderbirds Double Bill - Atlantic Inferno / A",
-    "date": "2026-11-28",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84872?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "This cinematic double-bill brings two of Thunderbirds\u2019 best-loved adventures into an electrifying big screen experience \u2013 Atlantic Inferno and Attack of the Alligators.",
-    "runtime": "102 min",
-    "director": "David Lane"
-  },
-  {
-    "title": "Gremlins",
-    "date": "2026-11-28",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Academy Museum",
-    "venue_short": "Academy",
-    "url": "https://www.academymuseum.org/en/calendar",
-    "description": "",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
   },
   {
     "title": "THAT DAY, ON THE BEACH",
@@ -4056,58 +3952,6 @@
     "city": "LA"
   },
   {
-    "title": "My Neighbor Totoro",
-    "date": "2026-11-28",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628509",
-    "city": "London",
-    "description": "Satsuki and Mei's mother has taken ill. In order to be closer to her while she recovers in a rural convalescent hospital, their father moves the two sisters from their home in a city to the countryside. The house they move into is a ramshackle old place in the shadow of an ancient camphor tree, and Satsuki and Mei embark on adventures with the wondrous forest spirits who live nearby.",
-    "runtime": "87 min",
-    "director": "Hayao Miyazaki"
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-11-28",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84874?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Fatherland",
-    "date": "2026-11-28",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/86640",
-    "city": "London",
-    "description": "The true story of the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra H\u00fcller) - actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins - from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family.",
-    "runtime": "82 min",
-    "director": "Pawe\u0142 Pawlikowski"
-  },
-  {
-    "title": "Ebenezer: A Christmas Carol",
-    "date": "2026-11-28",
-    "time": "12:10 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84967?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "runtime": "116 min",
-    "director": "Ti West"
-  },
-  {
     "title": "ALL OF A SUDDEN",
     "date": "2026-11-28",
     "time": "12:15 PM",
@@ -4118,19 +3962,6 @@
     "city": "NYC",
     "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
     "runtime": "196 min",
-    "director": ""
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-11-28",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/84878",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
     "director": ""
   },
   {
@@ -4147,32 +3978,6 @@
     "director": "Roberto Rossellini"
   },
   {
-    "title": "Focker-in-Law",
-    "date": "2026-11-28",
-    "time": "12:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84873?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
-  },
-  {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-11-28",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
     "title": "Rate It X",
     "date": "2026-11-28",
     "time": "12:35 PM",
@@ -4184,19 +3989,6 @@
     "description": "Previous Events: Sunday, July 5: Q&A with directors Lucy Winer and Paula De Koenigsberg after 2:55 show! Monday, July 6: Q&A with directors Lucy Winer and Paula De Koenigsberg after 7:20 show!",
     "runtime": "93 min",
     "director": "Paula De Koenigsberg, Lucy Winer"
-  },
-  {
-    "title": "Wildwood",
-    "date": "2026-11-28",
-    "time": "12:40 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84875?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Portland-set story follows Prue McKeel, who enters an enchanted wonderland when her baby brother Mac is taken by a murder of crows into the forest\u2019s depths.",
-    "runtime": "132 min",
-    "director": "Travis Knight"
   },
   {
     "title": "STAR TREK: FIRST CONTACT",
@@ -4238,45 +4030,6 @@
     "director": "Zhang Yimou"
   },
   {
-    "title": "Bitter Christmas",
-    "date": "2026-11-28",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84835/85367",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Pereda: Together",
-    "date": "2026-11-28",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/pereda-together",
-    "city": "London",
-    "description": "Gabino and his partner Luisa \u2013 played by Pereda\u2019s repertory collaborators from the theatre troupe Lagartijas Tiradas al Sol \u2013 are unsettled by the intrusion of Paco, Gabino\u2019s cousin, into their cramped Mexico City apartment. First, their dog Junto goes missing; then the tap begins to run only boiling water, and the refrigerator breaks down. Pereda captures both the existential ennui of the young trio\u2014their disaffected drift\u2014and the enervating power dynamics that gradually emerge between them. A tense \u201cWhat\u2019s for dinner?\u201d sequence hints at the vestige of larger relationship squabbles, while the scalding tap pushes the film toward a literal boiling point. Just as the drama begins to feel hemmed in by domestic friction, Pereda opens it back out onto the pastoral, arriving at a sharp but tender vision of the disorientation of youth, the precarious see-saw of kinship, and the impulse to search for something new together.",
-    "runtime": "73 min",
-    "director": "Nicol\u00e1s Pereda"
-  },
-  {
-    "title": "NAZA (15)",
-    "date": "2026-11-28",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/naza",
-    "city": "London",
-    "description": "Cloaked in darkness on the rooftops of Tel Aviv, Israeli journalist Yuval Abraham conducts shattering one-on-one interviews with Israeli soldiers and intelligence personnel.",
-    "runtime": "80 min",
-    "director": "Yuval Abraham, Rachel Szor"
-  },
-  {
     "title": "A Separation",
     "date": "2026-11-28",
     "time": "1:00 PM",
@@ -4284,19 +4037,6 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31418",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Fatherland",
-    "date": "2026-11-28",
-    "time": "1:05 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84774/85336",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -4329,19 +4069,6 @@
     "director": ""
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-11-28",
-    "time": "1:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84876?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
     "title": "The History of Concrete",
     "date": "2026-11-28",
     "time": "1:20 PM",
@@ -4361,7 +4088,7 @@
     "format": "35mm",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4295?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
     "runtime": "141 min",
     "director": "",
@@ -4407,19 +4134,6 @@
     "director": "Leah Nelson"
   },
   {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "1:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84878?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim, Nathan Fielder"
-  },
-  {
     "title": "14th (Open Captioning)",
     "date": "2026-11-28",
     "time": "1:55 PM",
@@ -4459,45 +4173,6 @@
     "director": "Julia Loktev"
   },
   {
-    "title": "Symbiopsychotaxiplasm: Take 2 half (15)",
-    "date": "2026-11-28",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Odyssey",
-    "date": "2026-11-28",
-    "time": "2:05 PM",
-    "format": "70mm",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627867",
-    "city": "London",
-    "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-    "runtime": "173 min",
-    "director": "Christopher Nolan"
-  },
-  {
-    "title": "Fjord",
-    "date": "2026-11-28",
-    "time": "2:15 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18452/",
-    "city": "London",
-    "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
-    "runtime": "146 min",
-    "director": "Cristian Mungiu"
-  },
-  {
     "title": "FILIPI\u00d1ANA",
     "date": "2026-11-28",
     "time": "2:20 PM",
@@ -4509,71 +4184,6 @@
     "description": "Isabel, a 17-year-old from the rural north of the Philippines, works at an elite country club outside Manila, lining up golf balls for powerful men. She wanders the immaculate grounds, observing members engaging in a complex dance with the doting and subservient staff. The deeper she journeys into i...",
     "runtime": "101 min",
     "director": "Rafael Manuel"
-  },
-  {
-    "title": "The Worst Person in the World",
-    "date": "2026-11-28",
-    "time": "2:30 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/21935566/the-worst-person-in-the-world",
-    "city": "London",
-    "description": "On the verge of turning thirty, Julie is faced with a series of choices that force her to pursue new perspectives on her life in contemporary Oslo. Over the course of four years, she navigates love affairs and existential uncertainty as she starts deciding who she wants to become.",
-    "runtime": "128 min",
-    "director": "Joachim Trier"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "2:30 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/you-can-see-everything/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a sceptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss..",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim \u2022 Nathan Fielder"
-  },
-  {
-    "title": "100 Sunset",
-    "date": "2026-11-28",
-    "time": "2:40 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "99 min",
-    "director": ""
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-11-28",
-    "time": "2:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84880?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Ebenezer: A Christmas Carol",
-    "date": "2026-11-28",
-    "time": "2:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84885?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "runtime": "116 min",
-    "director": "Ti West"
   },
   {
     "title": "Naza",
@@ -4602,45 +4212,6 @@
     "director": "Roberto Rossellini"
   },
   {
-    "title": "Minotaur",
-    "date": "2026-11-28",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85345",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Imamura: Eijanaika",
-    "date": "2026-11-28",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/imamura-eijanaika",
-    "city": "London",
-    "description": "The film\u2019s title Eijanaika translates directly to \u201cWhy not?\u201d, referring to a collective popular movement marked by singing, dancing, and the chanting of \u201ceijanaika\u201d across Japan in the third year of Keio (1867). Emerging at the cusp of epochal change, these ecstatic uprisings came to signify the waning of the Edo period, the collapse of the Tokugawa shogunate, and the onset of the Meiji Restoration amid the intensified influx of Western influence. In characteristic freewheeling Imamura style, the film adopts an insect\u2019s-eye view of history, privileging the perspectives of peasants, prostitutes, and the dispossessed as they are swept along by the tides of history. A sprawling, carnivalesque epic, Eijanaika unfolds through multiple narrative departures: Genji, a farmer who returns to Japan from the United States after being shipwrecked by an American naval vessel; Ine, his wife, who is sold into sex work following his disappearance; Itoman, a Ryukyuan man who travels to mainland Japan seeking revenge for his family\u2019s murder; Furukawa, a samurai who abandons his family to live in Edo with his lover; and Kinzo, a small-town pimp who exerts power over the village as an arms dealer. Though shaped by Imamura\u2019s characteristically nihilistic worldview \u2013 one that unsettles any rosy preconceptions about the promises of modernity and the opening up of Japan to the West \u2013 Eijanaika is also a relentless and darkly comic spectacle. Its unruly cast of characters, at once loutish and vital, move with the abandon of those who recognise they have nothing left to lose.",
-    "runtime": "151 min",
-    "director": "Sh\u014dhei Imamura"
-  },
-  {
-    "title": "La Bola Negra (15) (AD)",
-    "date": "2026-11-28",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/la-bola-negra",
-    "city": "London",
-    "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico Garc\u00eda Lorca.",
-    "runtime": "155 min",
-    "director": "Javier Ambrossi, Javier Calvo"
-  },
-  {
     "title": "Arabic Cinema Club: MAYBE TOMORROW + Q&A",
     "date": "2026-11-28",
     "time": "3:00 PM",
@@ -4652,58 +4223,6 @@
     "description": "Maybe Tomorrow follows Wafa with intimacy and emotional clarity as she navigates the weight of absence, refusing to let her father's story be forgotten. At once a deeply personal act of love and a quiet form of resistance, the film is rooted in the everyday reality of carrying on when closure feels ...",
     "runtime": "40 min",
     "director": "Waad Al-Kateab & Wafa Mustafa"
-  },
-  {
-    "title": "Primetime",
-    "date": "2026-11-28",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84879?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
-    "runtime": "109 min",
-    "director": "Lance Oppenheim"
-  },
-  {
-    "title": "Bitter Christmas",
-    "date": "2026-11-28",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84835/85368",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "DIVA",
-    "date": "2026-11-28",
-    "time": "3:30 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/857",
-    "city": "London",
-    "description": "A postman secretly records the opera singer who refuses to be recorded. Another cassette contains evidence that powerful people would kill to suppress. When the two worlds collide, Paris becomes a maze of hired killers, impossible escapes and sudden romance.\nJean-Jacques Beineix makes every surface sing: blue light, wet streets, lofts and m\u00e9tro tunnels turn a thriller into an art-pop daydream. Opera and street culture, immaculate design and scruffy obsession exist in the same enchanted city. A defining burst of cin\u00e9ma du look, made for anyone who has ever loved an image\u2014or a voice\u2014too much.",
-    "runtime": "117 min",
-    "director": "Jean-Jacques Beineix"
-  },
-  {
-    "title": "Focker-in-Law",
-    "date": "2026-11-28",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84881?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
   },
   {
     "title": "Railway Sleepers preceded by A Child Already Knows",
@@ -4810,19 +4329,6 @@
     "director": ""
   },
   {
-    "title": "All of a Sudden",
-    "date": "2026-11-28",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/84879",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Kulov\u00fd blesk (Operation Ball-Lightning)",
     "date": "2026-11-28",
     "time": "4:00 PM",
@@ -4834,19 +4340,6 @@
     "description": "",
     "runtime": "",
     "director": "Ladislav Smoljak, Zden\u011bk Podskalsk\u00fd"
-  },
-  {
-    "title": "Minotaur (15) + ScreenTalk",
-    "date": "2026-11-28",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "Tangles",
@@ -4875,19 +4368,6 @@
     "director": ""
   },
   {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-11-28",
-    "time": "4:15 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
     "title": "The Host",
     "date": "2026-11-28",
     "time": "4:20 PM",
@@ -4899,19 +4379,6 @@
     "description": "When a terrifying creature rises from the Han River and brings chaos to Seoul, single dad Gang-du (Song Kang-ho, Parasite) will stop at nothing to rescue his daughter from the clutches of the horrifying Host. Equal parts creature-feature thrill ride and poignant human story, Oscar-winning visionary Bong Joon Ho\u2019s first global smash remains an incredible action drama and propulsively entertaining modern classic . \u201cA thing of beauty, the perfect mixture of the silly and the grave.\u201d \u2013 The New Yorker",
     "runtime": "119 min",
     "director": "Bong Joon Ho"
-  },
-  {
-    "title": "Off-Circuit: Everything Else is Noise",
-    "date": "2026-11-28",
-    "time": "4:30 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "71 min",
-    "director": ""
   },
   {
     "title": "THE DEVILS (4K Restoration)",
@@ -4953,19 +4420,6 @@
     "director": "Nathan Fielder & Lance Oppenheim"
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-11-28",
-    "time": "4:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84882?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
     "title": "Mouse",
     "date": "2026-11-28",
     "time": "4:50 PM",
@@ -4977,19 +4431,6 @@
     "description": "",
     "runtime": "120 min",
     "director": "Alex Thompson, Kelly O'Sullivan"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "5:00 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18453/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "runtime": "174 min",
-    "director": "Nathan Fielder, Lance Oppenheimer"
   },
   {
     "title": "THE MACHINE TO KILL BAD PEOPLE",
@@ -5018,104 +4459,13 @@
     "director": ""
   },
   {
-    "title": "Fjord",
-    "date": "2026-11-28",
-    "time": "5:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84890?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Mihai and Lisbet Gheorghiu, a Romanian-Norwegian Pentecostal couple, move with their five children from Romania to Norway after Mihai\u2019s parents die, seeking closeness to Lisbet\u2019s family, who share their faith. Settling in an isolated coastal village, they form a bond with their neighbors, the Halbergs. When their daughter Elia appears at school with bruises, suspicions arise about the family's strict religious upbringing. Fjord explores clashing worldviews, conformity, tolerance, and the boundaries of freedom and intimacy.",
-    "runtime": "146 min",
-    "director": "Cristian Mungiu"
-  },
-  {
-    "title": "The Mummy [1999]",
-    "date": "2026-11-28",
-    "time": "5:25 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/9899335/the-mummy-1999",
-    "city": "London",
-    "description": "The Mummy is a rousing, suspenseful and horrifying epic about an expedition of treasure-seeking explorers in the Sahara Desert in 1925. Stumbling upon an ancient tomb, the hunters unwittingly set loose a 3,000-year-old legacy of terror, which is embodied in the vengeful reincarnation of an Egyptian priest who had been sentenced to an eternity as one of the living dead.",
-    "runtime": "125 min",
-    "director": "Stephen Sommers"
-  },
-  {
-    "title": "Josephine",
-    "date": "2026-11-28",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18454/",
-    "city": "London",
-    "description": "After eight-year-old Josephine witnesses a violent assault in San Francisco\u2019s Golden Gate Park, the trauma begins to reshape her world, and her fear and confusion slowly unravel the household around her. Channing Tatum and Gemma Chan star as her parents in Beth de Ara\u00fajo\u2019s acclaimed drama, winner of both the Grand Jury Prize and the Audience Award at the 2026 Sundance Film Festival.",
-    "runtime": "119 min",
-    "director": "Beth de Ara\u00fajo"
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-11-28",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84883?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Prima Facie",
-    "date": "2026-11-28",
-    "time": "5:40 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84891?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young, ambitious trial lawyer (Cynthia Erivo) brilliantly navigates the ruthless London court system where she is unmatched in her defense of the accused, including men charged with sexual assault. Just as her career is taking off, a life-altering event forces her to reckon with her belief in the judicial system that was once the core of her identity.",
-    "runtime": "109 min",
-    "director": "Susanna White"
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-11-28",
-    "time": "5:45 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627854",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "Wild Horse Nine",
-    "date": "2026-11-28",
-    "time": "5:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84884?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Set in 1973, during the US\u2019s attempt to overthrow the Chilean government, a hitman for the US government with connections to the JFK assassination suddenly realizes that his own people have put a hit on him to cover up the mess.",
-    "runtime": "117 min",
-    "director": "Martin McDonagh"
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-11-28",
     "time": "6:00 PM",
     "format": "35mm",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4297?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
     "runtime": "141 min",
     "director": "",
@@ -5161,84 +4511,6 @@
     "director": ""
   },
   {
-    "title": "Minotaur",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/minotaur",
-    "city": "London",
-    "description": "Russia, 2022. Corporate executive Gleb finds himself under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though desperate to keep his hands clean, his struggle to reassert control accelerates toward violence.",
-    "runtime": "142 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "Sonic Cinema: Da\u00efchi Sa\u00efto",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "format": "35mm",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/sonic-cinema-daichi-saito",
-    "city": "London",
-    "description": "Sonic Cinema and the Japan Foundation present the films of Montreal-based artist Da\u00efchi Sa\u00efto, projected from his personal 35mm prints. A rare encounter with a singular voice in artisanal film practice, this programme highlights Sa\u00efto\u2019s skill in bridging metaphysical concepts with sensory experience. Originally from Japan, Da\u00efchi Sa\u00efto makes films of intense beauty and power, grounded in abstract approaches to landscape, rhythm, and perception. Produced through expressive use of optical manipulation and painstaking frame-by-frame photochemical treatments, the films in this programme carry a tactile and elemental intensity, teasing out the sensual poetry of the natural world and human subjectivity. Drawing on Sa\u00efto's studies in philosophy, literature, and the languages of Hindi and Sanskrit, as much as the language of cinema, these are films built on a poetic dialogue of sound and image. Guided by the expressive improvised soundtracks of Malcolm Goldstein and Jason Sharp, we'll traverse exterior and interior landscapes, from the darkened primordial deserts of Sa\u00efto's most recent film earthearthearth (2021), through the stained glass forest of Trees of Syntax , Leaves of Axis (2009), before the torrent of memories and cool mountain vistas carries us away in Engram of Returning (2015). Da\u00efchi will join us in person for a Q&A with series curator Oliver Dickens following the screening. Programme earthearthearth , Canada 2021, 30 min., 35mm Trees of Syntax, Leaves of Axis , Canada 2009, 10 min., 35mm Engram of Returning , Canada, Japan 2015, 18\u201930 min., 35mm Programmed by Oliver Dickens for Sonic Cinema, presented in partnership with the Japan Foundation.",
-    "runtime": "75 min",
-    "director": ""
-  },
-  {
-    "title": "SCREAMPLAY + DIRECTOR/STAR RUFUS BUTLER SEDER Q&A",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/865",
-    "city": "London",
-    "description": "Aspiring screenwriter Edgar Allan arrives in Hollywood and lands a janitor\u2019s job in a fleabag apartment building. His neighbours become characters in his script. Then the murders he writes start happening for real.\nRufus Butler Seder turns a tiny budget into an entire expressionist world: painted sets, silent-cinema tricks and stark monochrome give this Hollywood nightmare a handmade magic. Underground legend George Kuchar is unforgettable as the landlord. A funny, macabre love letter to movie obsession, where the dream factory looks like something assembled in a very gifted man\u2019s bedroom.\nDirector and star Rufus Butler Seder joins us for a Q&A.",
-    "runtime": "91 min",
-    "director": "Rufus Butler Seder"
-  },
-  {
-    "title": "Focker-in-Law",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84887?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/you-can-see-everything/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a sceptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss..",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim \u2022 Nathan Fielder"
-  },
-  {
-    "title": "LIAF: A Tribute to Phil Mulloy + Screen Talk (15*)",
-    "date": "2026-11-28",
-    "time": "6:10 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Sal\u00f2, or the 120 Days of Sodom",
     "date": "2026-11-28",
     "time": "6:10 PM",
@@ -5250,6 +4522,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Fatherland",
+    "date": "2026-11-28",
+    "time": "6:15 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/4883382/",
+    "description": "Sandra H\u00fcller illuminates the screen in Pawel Pawlikowski\u2019s stunning and existential gem of family, fascism, and Goethe in post-WWII Germany. Fatherland centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra H\u00fcller) \u2013 actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins \u2013 from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family.",
+    "runtime": "82 min",
+    "director": "Pawe\u0142 Pawlikowski",
+    "city": "LA"
   },
   {
     "title": "Bitter Christmas",
@@ -5460,26 +4745,13 @@
     "director": ""
   },
   {
-    "title": "La Bola Negra (15) (AD)",
-    "date": "2026-11-28",
-    "time": "7:45 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/la-bola-negra",
-    "city": "London",
-    "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico Garc\u00eda Lorca.",
-    "runtime": "155 min",
-    "director": "Javier Ambrossi, Javier Calvo"
-  },
-  {
     "title": "Paradise Alley",
     "date": "2026-11-28",
     "time": "8:00 PM",
     "format": "VHS",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4359?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "",
     "runtime": "107 min",
     "director": "",
@@ -5497,45 +4769,6 @@
     "description": "\u201c[S]hot with a high-speed camera\u2026FILM NO. 5 (SMILE) reveals John Lennon\u2019s face, recorded at 333 frames per second for an extended duration, outdoors, in color, and accompanied by a sound track of outdoor sounds recorded at the same time the imagery was recorded. FILM NO. 5 (SMILE) divides roughly into two halves, one continuous shot each. During the first half, the film is a meditation on Lennon\u2019s face, which is so still that on first viewing I wasn\u2019t entirely sure for a while that the film was live action and not an optically printed photograph of Lennon smiling slightly. Though almost nothing happens in any conventional sense, however, the intersection of the high speed filming and our extended gaze creates continuous, subtle transformations. [\u2026] While the second shot is more active than the first, the amount of activity remains minimal by conventional standards (and unusually so even for avant-garde film). It is as though those of us in the theater and Lennon are meditating on each other from opposite sides of the cinematic apparatus, joined together by Ono in a lovely, hypnotic stasis.\u201d \u2013Scott MacDonald, \u201cYoko Ono: Ideas on Film\u201d Preceded by: Yoko Ono FLUXFILM NO. 16: aka NO. 4: BOTTOMS 1966, 6 min, 16mm-to-digital, silent. Camera: Jeff Perkins, Anthony Cox. Starring: Susannah Campbell, Philip Corner, Anthony Cox, Bici Hendricks, Geoffrey Hendricks, Kyoko Ono, Yoko Ono, Ben Patterson, Jeff Perkins, Susan Poland, Jerry Sablo, Carolee Schneemann, James Tenney, Pieter Vanderbeck, Verne Williams. \u201cThe rebellious, erotic, liberatory nature of the film, which reflects the tenor of Fluxus, acts in direct opposition to the nineteenth-century scientific treatment of the body as a \u2018dynamic field of action in need of regulation and control.\u2019\u201d \u2013Chrissie Iles, \u201cErotic Conceptualism: The Films of Yoko Ono\u201d Total running time: ca. 60 min.",
     "runtime": "49 min",
     "director": "Yoko Ono & John Lennon"
-  },
-  {
-    "title": "FiFF: Resistance, Connection, Enclosure: John Maybury in the 1980s",
-    "date": "2026-11-28",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "80 min",
-    "director": ""
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-11-28",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84888?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim, Nathan Fielder"
-  },
-  {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-11-28",
-    "time": "8:05 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
   },
   {
     "title": "RAISE THE RED LANTERN",
@@ -5564,32 +4797,6 @@
     "director": ""
   },
   {
-    "title": "Doctor Who: The Satan Pit",
-    "date": "2026-11-28",
-    "time": "8:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84297?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-11-28",
-    "time": "8:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84889?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
     "title": "YOU CAN SEE EVERYTHING",
     "date": "2026-11-28",
     "time": "8:20 PM",
@@ -5601,32 +4808,6 @@
     "description": "Elizabeth Holmes would like to tell her side of the story. Nathan Fielder has a few questions.  Thirty-four days before she is due to begin her prison sentence for fraud, the Theranos founder invites Fielder and fellow filmmaker Lance Oppenheim into the home she shares with her partner, Billy Evans....",
     "runtime": "174 min",
     "director": "Nathan Fielder & Lance Oppenheim"
-  },
-  {
-    "title": "Minotaur (15) (AD)",
-    "date": "2026-11-28",
-    "time": "8:25 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/minotaur",
-    "city": "London",
-    "description": "After a nine-year absence having fled his native Russia and gone into exile, Andrey Zvyagintsev makes his long-awaited return; a modern reimagining of Claude Chabrol\u2019s La femme infid\u00e8le .",
-    "runtime": "141 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "Unzipped",
-    "date": "2026-11-28",
-    "time": "8:25 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628532",
-    "city": "London",
-    "description": "Designer Isaac Mizrahi proved a force of nature on the road to his legendary fall 1994 collection, a career-defining triumph that was documented with an effervescent intimacy by Douglas Keeve, Mizrahi\u2019s then-partner. Both a time capsule of the buoyant, raucous 1990s, when pop culture and high art became interchangeable, and a v\u00e9rit\u00e9-style, in-the-trenches report on the daily agonies and ecstasies of the creative process, this seminal artistic portrait\u2014sumptuously shot by Ellen Kuras and Robert Leacock\u2014transcends glitz and glamour to offer an extraordinary view of the charisma and force of will inherent to genius, as well as its personal costs. Digitally restored by the Sundance Institute and UCLA Film & Television Archive. Funding provided by Isaac Mizrahi Entertainment. Laboratory services by Roundabout Entertainment, Inc. and Deluxe Media Audio Services.",
-    "runtime": "73 min",
-    "director": "Douglas Keeve"
   },
   {
     "title": "Mandy",
@@ -5694,58 +4875,6 @@
     "director": "Nathan Fielder, Lance Oppenheimer"
   },
   {
-    "title": "MYSTERY MOVIE",
-    "date": "2026-11-28",
-    "time": "8:30 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/911",
-    "city": "London",
-    "description": "Take a seat without knowing what is coming. Our mystery screenings explore the bold, disreputable and gloriously unclassifiable world of psychotronic cinema: discoveries that make you wonder how they were made, who they were made for, and why nobody showed you sooner.\nThe title stays secret until showtime. Curiosity is essential; good taste is negotiable.\nStrictly for adult audiences. Films may contain offensive and upsetting content. Do not attend if you are of a sensitive disposition.",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-11-28",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84893?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Off-Circuit: My Wife Cries",
-    "date": "2026-11-28",
-    "time": "8:40 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/off-circuit-my-wife-cries",
-    "city": "London",
-    "description": "A phone call brings Thomas to a hospital, where he finds his wife Carla in tears. As the circumstances of her accident come into focus, so too does a relationship whose familiar terms suddenly seem uncertain. From this deceptively simple premise, Angela Schanelec constructs a relationship drama that resists the conventions of the genre in favour of something decidedly more elliptical. As conversations circle what remains unspoken; gestures and silences come increasingly to the fore with a spellbinding intensity. My Wife Cries is at once formally audacious and acutely attentive to the emotional lives of its characters and how quickly intimacy can give way to estrangement. The screening on Friday 20 November will be followed by an in-person Q&A with Angela Schanelec.",
-    "runtime": "93 min",
-    "director": "Angela Schanelec"
-  },
-  {
-    "title": "Focker-in-Law",
-    "date": "2026-11-28",
-    "time": "8:40 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84892?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
-  },
-  {
     "title": "Memento",
     "date": "2026-11-28",
     "time": "8:40 PM",
@@ -5772,19 +4901,6 @@
     "director": ""
   },
   {
-    "title": "Stop Making Sense",
-    "date": "2026-11-28",
-    "time": "8:45 PM",
-    "format": "4K DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627868",
-    "city": "London",
-    "description": "Stop Making Sense stars core band members David Byrne, Tina Weymouth, Chris Frantz, and Jerry Harrison along with Bernie Worrell, Alex Weir, Steve Scales, Lynn Mabry and Edna Holt. The live performance was shot over the course of three nights at Hollywood's Pantages Theater in December of 1983 and features Talking Heads' most memorable songs.",
-    "runtime": "87 min",
-    "director": "Jonathan Demme"
-  },
-  {
     "title": "ROME, OPEN CITY",
     "date": "2026-11-28",
     "time": "8:50 PM",
@@ -5796,19 +4912,6 @@
     "description": "Rome, winter 1943: as screeching-tired Gestapo dragnets blanket the \u201copen city,\u201d Resistance leader Marcello Pagliero escapes from his apartment by running across the rooftops (as did co-screenwriter Sergio Amidei in real life), as pregnant widow Anna Magnani prepares for her wedding, parish priest Aldo Fabrizi uses the \u201cfrying pan method\u201d to hide the local boys\u2019 bomb brigade\u2019s hardware, and effete Major Harry Feist riffles through his collection of incriminating ID photos\u2014but betrayal, a broad-daylight machine-gunning, a Partisan ambush, blowtorch torture, and death by firing squad loom\u2026 Based on actual people and all-too-recent incidents (Magnani\u2019s electrifying final scene was inspired by her enraged pursuit of her boyfriends\u2019s escape by truck); written in a week in Federico Fellini\u2019s kitchen (the only place with heat); shot on a number of the real locations, and cast mainly with non-pros (Fabrizi and second-choice Magnani were already famous, albeit for comedy), OPEN CITY\u2019s documentary look and still hair-raising violence rocked audiences and critics around the world, making Neo-Realism, Rossellini, and Magnani world-famous, sharing the top prize at Cannes, and running twenty-one consecutive months at a single New York cinema. 4K Restoration courtesy Janus Films. 35mm print courtesy Cinecitt\u00e0.",
     "runtime": "103 min",
     "director": "Roberto Rossellini"
-  },
-  {
-    "title": "Your Mother Your Mother Your Mother",
-    "date": "2026-11-28",
-    "time": "8:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84886?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "From writer-director Bassam Tariq, Your Mother, Your Mother, Your Mother stars Mahershala Ali as Latif, a devoutly religious hitman who struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him - and the beliefs threatening to unravel within.",
-    "runtime": "112 min",
-    "director": "Bassam Tariq"
   },
   {
     "title": "Ken Russell's The Devils: The Director's Cut",
@@ -6370,6 +5473,19 @@
     "director": "Travis Knight"
   },
   {
+    "title": "Fatherland",
+    "date": "2026-11-29",
+    "time": "12:45 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/4883399/",
+    "description": "Sandra H\u00fcller illuminates the screen in Pawel Pawlikowski\u2019s stunning and existential gem of family, fascism, and Goethe in post-WWII Germany. Fatherland centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra H\u00fcller) \u2013 actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins \u2013 from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family.",
+    "runtime": "82 min",
+    "director": "Pawe\u0142 Pawlikowski",
+    "city": "LA"
+  },
+  {
     "title": "DIVORCE ITALIAN STYLE",
     "date": "2026-11-29",
     "time": "1:00 PM",
@@ -6409,19 +5525,6 @@
     "director": ""
   },
   {
-    "title": "Gunga Din",
-    "date": "2026-11-29",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11786",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "George Stevens"
-  },
-  {
     "title": "You Can See Everything",
     "date": "2026-11-29",
     "time": "1:00 PM",
@@ -6446,6 +5549,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Gunga Din",
+    "date": "2026-11-29",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11786",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "George Stevens"
   },
   {
     "title": "Fatherland",
@@ -6493,7 +5609,7 @@
     "format": "DCP",
     "venue": "Electric Cinema Portobello",
     "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/86583",
+    "url": "https://www.electriccinema.co.uk/film/you-can-see-everything/",
     "city": "London",
     "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a sceptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss..",
     "runtime": "174 min",
@@ -6610,24 +5726,11 @@
     "format": "35mm",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4296?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
     "runtime": "141 min",
     "director": "",
     "city": "LA"
-  },
-  {
-    "title": "La Bola negra",
-    "date": "2026-11-29",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11816",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "NFTS Sublime Encounter: Devi",
@@ -6680,6 +5783,19 @@
     "description": "A filmmaker gets more than he bargained for when his girlfriend is part of starting a controversial protest movement: Just Stop Oil. \u2018We, The Hated\u2019 tells the inside story of how everyday concerned citizens hatch a contentious plan of civil disobedience to wake the country up to the climate emergenc...",
     "runtime": "89 min",
     "director": "Rich Felgate"
+  },
+  {
+    "title": "La Bola negra",
+    "date": "2026-11-29",
+    "time": "2:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11816",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -6838,6 +5954,19 @@
     "director": "Lance Oppenheim"
   },
   {
+    "title": "Wildwood",
+    "date": "2026-11-29",
+    "time": "3:15 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/4883397/",
+    "description": "After her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel (Peyton Elizabeth Lee) launches a desperate rescue mission into the Impassable Wilderness\u2014an enchanted forest hidden just beyond Portland, Oregon. Joined by her hapless but loyal classmate Curtis Mehlberg (Jacob Tremblay), Prue navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition. As the pair is drawn into a conflict threatening the balance of the forest itself, Prue must discover the strength and belief she never knew she possessed. If she hopes to save her brother and protect Wildwood\u2019s fragile future, she will have to risk everything. From Oscar\u00ae-nominated and BAFTA\u00ae-winning LAIKA, Wildwood is a sweeping adventure about love, sacrifice, and the magic that reveals itself when we dare to look beyond the familiar.",
+    "runtime": "131 min",
+    "director": "Travis Knight",
+    "city": "LA"
+  },
+  {
     "title": "You Can See Everything (15) (AD)",
     "date": "2026-11-29",
     "time": "3:25 PM",
@@ -6955,19 +6084,6 @@
     "director": ""
   },
   {
-    "title": "Raiders of the Lost Ark",
-    "date": "2026-11-29",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11787",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Steven Spielberg"
-  },
-  {
     "title": "Imamura: The Ballad of Narayama",
     "date": "2026-11-29",
     "time": "4:00 PM",
@@ -6992,6 +6108,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "date": "2026-11-29",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11787",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Steven Spielberg"
   },
   {
     "title": "Tangles",
@@ -7260,7 +6389,7 @@
     "format": "35mm",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627876",
+    "url": "https://princecharlescinema.com/film/618352/no-country-for-old-men",
     "city": "London",
     "description": "While out hunting, Llewelyn Moss (Josh Brolin) finds the grisly aftermath of a drug deal. Though he knows better, he cannot resist the cash left behind and takes it with him. The hunter becomes the hunted when a merciless killer named Chigurh (Javier Bardem) picks up his trail. Also looking for Moss is Sheriff Bell (Tommy Lee Jones), an aging lawman who reflects on a changing world and a dark secret of his own, as he tries to find and protect Moss.",
     "runtime": "122 min",
@@ -7306,19 +6435,6 @@
     "director": ""
   },
   {
-    "title": "Yes",
-    "date": "2026-11-29",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11949",
-    "city": "NYC",
-    "description": "Yes. 2026. France/Israel/Cyprus/Germany. Written and directed by Nadav Lapid. With Ariel Bronz, Efrat Dor, Naama Preis, Alexey Serebryakov. DCP courtesy Kino Lorber. In Hebrew, English, Russian; English subtitles. 150 min. Kurt Vonnegut famously observed that \u201cartists are useful to society because they are so sensitive. They are super-sensitive. They keel over like canaries in poison coal mines long before more robust types realize that there is any danger whatsoever.\u201d In life as in art, the Israeli filmmaker Nadav Lapid has become a singular embodiment of this idea, chronicling the uses and abuses of an artist in society in films like The Kindergarten Teacher, Synonyms, Ahed\u2019s Knee, and now in Yes, even as he himself has become a target both of messianic nationalism in Israel and left-wing criticism at festivals abroad. Satirical and splenetic, Yes\u2014the manic portrait of an Israeli jazz musician who sells his soul, bit by inexorable bit, when he\u2019s commissioned to compose a rabidly jingoistic state anthem in the aftermath of the attacks on October 7\u2014strikes at the core of Lapid\u2019s anguished rage and impotence when the hate comes both from without and within. Tickets are available to members at the Explore category and above beginning two weeks before each screening date. Additional tickets will be released to members and the general public one week before each screening date. Please note that space is extremely limited and tickets will be in high demand. Tickets can be reserved at moma.org/contenders beginning at 10:30 a.m. ET. For the Contenders series, due to limited availability, members at the Explore category and above receive two free tickets per membership. If a screening is sold out, a standby line will form one hour before the start time. If you are a ticket holder and arrive after the scheduled start time, we cannot guarantee entry.",
-    "runtime": "150 min",
-    "director": "Nadav Lapid"
-  },
-  {
     "title": "Focker-in-Law",
     "date": "2026-11-29",
     "time": "6:00 PM",
@@ -7330,6 +6446,19 @@
     "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
     "runtime": "105 min",
     "director": "John Hamburg"
+  },
+  {
+    "title": "Yes",
+    "date": "2026-11-29",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11949",
+    "city": "NYC",
+    "description": "Yes. 2026. France/Israel/Cyprus/Germany. Written and directed by Nadav Lapid. With Ariel Bronz, Efrat Dor, Naama Preis, Alexey Serebryakov. DCP courtesy Kino Lorber. In Hebrew, English, Russian; English subtitles. 150 min. Kurt Vonnegut famously observed that \u201cartists are useful to society because they are so sensitive. They are super-sensitive. They keel over like canaries in poison coal mines long before more robust types realize that there is any danger whatsoever.\u201d In life as in art, the Israeli filmmaker Nadav Lapid has become a singular embodiment of this idea, chronicling the uses and abuses of an artist in society in films like The Kindergarten Teacher, Synonyms, Ahed\u2019s Knee, and now in Yes, even as he himself has become a target both of messianic nationalism in Israel and left-wing criticism at festivals abroad. Satirical and splenetic, Yes\u2014the manic portrait of an Israeli jazz musician who sells his soul, bit by inexorable bit, when he\u2019s commissioned to compose a rabidly jingoistic state anthem in the aftermath of the attacks on October 7\u2014strikes at the core of Lapid\u2019s anguished rage and impotence when the hate comes both from without and within. Tickets are available to members at the Explore category and above beginning two weeks before each screening date. Additional tickets will be released to members and the general public one week before each screening date. Please note that space is extremely limited and tickets will be in high demand. Tickets can be reserved at moma.org/contenders beginning at 10:30 a.m. ET. For the Contenders series, due to limited availability, members at the Explore category and above receive two free tickets per membership. If a screening is sold out, a standby line will form one hour before the start time. If you are a ticket holder and arrive after the scheduled start time, we cannot guarantee entry.",
+    "runtime": "150 min",
+    "director": "Nadav Lapid"
   },
   {
     "title": "Bitter Christmas",
@@ -8840,19 +7969,6 @@
     "director": ""
   },
   {
-    "title": "Nuestra tierra (Our Land)",
-    "date": "2026-11-30",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11818",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Lucrecia Martel"
-  },
-  {
     "title": "Lost Highway",
     "date": "2026-11-30",
     "time": "7:00 PM",
@@ -8864,6 +7980,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Nuestra tierra (Our Land)",
+    "date": "2026-11-30",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11818",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Lucrecia Martel"
   },
   {
     "title": "Socrates",
@@ -9789,19 +8918,6 @@
     "director": ""
   },
   {
-    "title": "A\u0165 \u017eij\u00ed duchov\u00e9! (Long Live Ghosts!)",
-    "date": "2026-12-01",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11846",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Old\u0159ich Lipsk\u00fd"
-  },
-  {
     "title": "Fjord",
     "date": "2026-12-01",
     "time": "4:00 PM",
@@ -9813,6 +8929,19 @@
     "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
     "runtime": "146 min",
     "director": "Cristian Mungiu"
+  },
+  {
+    "title": "A\u0165 \u017eij\u00ed duchov\u00e9! (Long Live Ghosts!)",
+    "date": "2026-12-01",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11846",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Old\u0159ich Lipsk\u00fd"
   },
   {
     "title": "Tangles",
@@ -10088,19 +9217,6 @@
     "director": "Sandra Wollner"
   },
   {
-    "title": "Z\u00e1nik samoty Berhof (The Downfall of the SecludedFarm Berhof)",
-    "date": "2026-12-01",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11850",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Ji\u0159\u00ed Svoboda"
-  },
-  {
     "title": "Imamura: Zegen",
     "date": "2026-12-01",
     "time": "6:30 PM",
@@ -10125,6 +9241,19 @@
     "description": "During yet another fruitless day of cruising, John forges an unexpected connection that not only reconnects them with their past, but also reshapes their outlook on things to come.   SMUT Press and Dani d\u2019Ingeo present a special one-off evening of film and live performance at the Rio Cinema, Hackney...",
     "runtime": "13 min",
     "director": "Dani d\u2019Ingeo"
+  },
+  {
+    "title": "Z\u00e1nik samoty Berhof (The Downfall of the SecludedFarm Berhof)",
+    "date": "2026-12-01",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11850",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Ji\u0159\u00ed Svoboda"
   },
   {
     "title": "The History of Concrete",
@@ -10192,19 +9321,6 @@
     "director": "Ava DuVernay"
   },
   {
-    "title": "Once upon a Time in Harlem",
-    "date": "2026-12-01",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11853",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "William Greaves, David Greaves"
-  },
-  {
     "title": "YOU CAN SEE EVERYTHING",
     "date": "2026-12-01",
     "time": "7:00 PM",
@@ -10216,6 +9332,19 @@
     "description": "Elizabeth Holmes would like to tell her side of the story. Nathan Fielder has a few questions.  Thirty-four days before she is due to begin her prison sentence for fraud, the Theranos founder invites Fielder and fellow filmmaker Lance Oppenheim into the home she shares with her partner, Billy Evans....",
     "runtime": "174 min",
     "director": "Nathan Fielder & Lance Oppenheim"
+  },
+  {
+    "title": "Once upon a Time in Harlem",
+    "date": "2026-12-01",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11853",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "William Greaves, David Greaves"
   },
   {
     "title": "Josephine",
@@ -10816,19 +9945,6 @@
     "director": ""
   },
   {
-    "title": "It's Alive! Sally Cruikshank,Caroline Leaf and Mary Beams",
-    "date": "2026-12-02",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11960",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Fjord",
     "date": "2026-12-02",
     "time": "1:00 PM",
@@ -10840,6 +9956,19 @@
     "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system.",
     "runtime": "146 min",
     "director": "Cristian Mungiu"
+  },
+  {
+    "title": "It's Alive! Sally Cruikshank,Caroline Leaf and Mary Beams",
+    "date": "2026-12-02",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11960",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Fatherland",
@@ -11063,19 +10192,6 @@
     "director": ""
   },
   {
-    "title": "Faunovo velmi pozdn\u00ed odpoledne (The Very LateAfternoon of a Faun)",
-    "date": "2026-12-02",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11848",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "V\u011bra Chytilov\u00e1"
-  },
-  {
     "title": "Josephine",
     "date": "2026-12-02",
     "time": "4:00 PM",
@@ -11100,6 +10216,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Faunovo velmi pozdn\u00ed odpoledne (The Very LateAfternoon of a Faun)",
+    "date": "2026-12-02",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11848",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "V\u011bra Chytilov\u00e1"
   },
   {
     "title": "Tangles",
@@ -11375,19 +10504,6 @@
     "director": "Am\u00e9lie Hardy, Joshua Oppenheimer, Lotte Salomons, Pawel Chorzepa, Taliesin Black-Brown"
   },
   {
-    "title": "\u9ed2\u306e\u725b (Black Ox)",
-    "date": "2026-12-02",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11937",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
     "title": "St\u00e9venin: Passe Montagne",
     "date": "2026-12-02",
     "time": "6:30 PM",
@@ -11412,6 +10528,19 @@
     "description": "Ken Russell\u2019s incendiary vision of religious hysteria returns in a new not-to-be-missed 4K restoration! In seventeenth-century France, charismatic priest Urbain Grandier becomes the target of witchcraft accusations after a convent\u2019s supposed demonic possession. As Sister Jeanne\u2019s obsession with him ...",
     "runtime": "103 min",
     "director": "Ken Russell"
+  },
+  {
+    "title": "\u9ed2\u306e\u725b (Black Ox)",
+    "date": "2026-12-02",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11937",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Tetsuichir\u00f4 Tsuta"
   },
   {
     "title": "14th",
@@ -11492,19 +10621,6 @@
     "director": "Mehrdad Oskouei, Soraya Akhlaghi"
   },
   {
-    "title": "Kulov\u00fd blesk (Operation Ball-Lightning)",
-    "date": "2026-12-02",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11847",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Ladislav Smoljak, Zden\u011bk Podskalsk\u00fd"
-  },
-  {
     "title": "YOU CAN SEE EVERYTHING",
     "date": "2026-12-02",
     "time": "7:00 PM",
@@ -11516,6 +10632,19 @@
     "description": "Elizabeth Holmes would like to tell her side of the story. Nathan Fielder has a few questions.  Thirty-four days before she is due to begin her prison sentence for fraud, the Theranos founder invites Fielder and fellow filmmaker Lance Oppenheim into the home she shares with her partner, Billy Evans....",
     "runtime": "174 min",
     "director": "Nathan Fielder & Lance Oppenheim"
+  },
+  {
+    "title": "Kulov\u00fd blesk (Operation Ball-Lightning)",
+    "date": "2026-12-02",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11847",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Ladislav Smoljak, Zden\u011bk Podskalsk\u00fd"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -12116,19 +11245,6 @@
     "director": ""
   },
   {
-    "title": "It's Alive! Shamus Culhane",
-    "date": "2026-12-03",
-    "time": "1:00 PM",
-    "format": "16mm",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11961",
-    "city": "NYC",
-    "description": "The Herring Murder Case. 1931. USA. Directed by Dave Fleischer and Shamus Culhane. 16mm. 7 min. The Merry Kittens. 1935. USA. Directed by Shamus Culhane and Burt Gillett. 16mm. 7 min. G.I. Bill of Rights. 1945. USA. Directed by Shamus Culhane. 16mm. 4 min. D-O-G Spells Dog. 1957. Directed by Shamus Culhane. 16mm. 7 min. My Daddy the Astronaut. 1967. USA. Directed by Shamus Culhane and Al Eugster. 16mm. 6 min. Tales of Robin Hood \u2013 Little John. 1967. USA. Directed by Shamus Culhane. 16mm. 7 min. Esquire Shoe Polish. Ca 1962-1964. USA. 16mm. 1 min. Behind the Label, of the Case of Mrs. Harridan\u2019s Hat. 1962. USA. 16mm. 10 min.",
-    "runtime": "7 min",
-    "director": ""
-  },
-  {
     "title": "La Haine",
     "date": "2026-12-03",
     "time": "1:00 PM",
@@ -12140,6 +11256,19 @@
     "description": "Hatred breeds hatred... 24 hours in the lives of three young men in the French suburbs the day after a violent riot.",
     "runtime": "98 min",
     "director": "Mathieu Kassovitz"
+  },
+  {
+    "title": "It's Alive! Shamus Culhane",
+    "date": "2026-12-03",
+    "time": "1:00 PM",
+    "format": "16mm",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11961",
+    "city": "NYC",
+    "description": "The Herring Murder Case. 1931. USA. Directed by Dave Fleischer and Shamus Culhane. 16mm. 7 min. The Merry Kittens. 1935. USA. Directed by Shamus Culhane and Burt Gillett. 16mm. 7 min. G.I. Bill of Rights. 1945. USA. Directed by Shamus Culhane. 16mm. 4 min. D-O-G Spells Dog. 1957. Directed by Shamus Culhane. 16mm. 7 min. My Daddy the Astronaut. 1967. USA. Directed by Shamus Culhane and Al Eugster. 16mm. 6 min. Tales of Robin Hood \u2013 Little John. 1967. USA. Directed by Shamus Culhane. 16mm. 7 min. Esquire Shoe Polish. Ca 1962-1964. USA. 16mm. 1 min. Behind the Label, of the Case of Mrs. Harridan\u2019s Hat. 1962. USA. 16mm. 10 min.",
+    "runtime": "7 min",
+    "director": ""
   },
   {
     "title": "Fatherland",
@@ -12415,19 +11544,6 @@
     "director": ""
   },
   {
-    "title": "\u9ed2\u306e\u725b (Black Ox)",
-    "date": "2026-12-03",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11937",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
     "title": "Once Upon A Time In The West",
     "date": "2026-12-03",
     "time": "4:00 PM",
@@ -12452,6 +11568,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "\u9ed2\u306e\u725b (Black Ox)",
+    "date": "2026-12-03",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11937",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Tetsuichir\u00f4 Tsuta"
   },
   {
     "title": "The History of Concrete",
@@ -12818,19 +11947,6 @@
     "director": "Annie Ling"
   },
   {
-    "title": "Behemoth! 2026. Written and directed by Tony Gilroy",
-    "date": "2026-12-03",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11854",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "YOU CAN SEE EVERYTHING",
     "date": "2026-12-03",
     "time": "7:00 PM",
@@ -12842,6 +11958,19 @@
     "description": "Elizabeth Holmes would like to tell her side of the story. Nathan Fielder has a few questions.  Thirty-four days before she is due to begin her prison sentence for fraud, the Theranos founder invites Fielder and fellow filmmaker Lance Oppenheim into the home she shares with her partner, Billy Evans....",
     "runtime": "174 min",
     "director": "Nathan Fielder & Lance Oppenheim"
+  },
+  {
+    "title": "Behemoth! 2026. Written and directed by Tony Gilroy",
+    "date": "2026-12-03",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11854",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "A Fox Under a Pink Moon",
@@ -12909,19 +12038,6 @@
     "city": "LA"
   },
   {
-    "title": "In\u00e1 l\u00e1ska (Another Love)",
-    "date": "2026-12-03",
-    "time": "7:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11851",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Du\u0161an Tran\u010d\u00edk"
-  },
-  {
     "title": "Pink Palace: SANTA SANGRE",
     "date": "2026-12-03",
     "time": "7:30 PM",
@@ -12933,6 +12049,19 @@
     "description": "Pink Palace presents a film unlike anything you have seen before, a surrealist psychological horror tale from the master of the bizarre. Visually extraordinary, inventive but also tender and deeply human. Jodorowsky\u2019s exploration of gender roles and androgyny have given this a cult queer following. ...",
     "runtime": "123 min",
     "director": "Alejandro Jodorowsky"
+  },
+  {
+    "title": "In\u00e1 l\u00e1ska (Another Love)",
+    "date": "2026-12-03",
+    "time": "7:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11851",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Du\u0161an Tran\u010d\u00edk"
   },
   {
     "title": "All of a Sudden",
@@ -13676,19 +12805,6 @@
     "director": ""
   },
   {
-    "title": "\u9ed2\u306e\u725b (Black Ox)",
-    "date": "2026-12-04",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11937",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
     "title": "Armenian FF: British Armenian Focus shorts",
     "date": "2026-12-04",
     "time": "6:30 PM",
@@ -13726,6 +12842,19 @@
     "description": "On an industrial wasteland outside Tokyo, punk bands and their followers square up against the gangsters and authorities pushing a nuclear power development. Rivalries, engines and amplifiers feed the same gathering riot. The city is being sold off, and its unwanted inhabitants intend to make a deafening objection.\nS\u014dgo Ishii throws Japanese underground music straight into dystopian street warfare, with members of The Stalin, The Roosters and The Rockers supplying the noise and attitude. Frantic cutting and a camera seemingly caught in the mosh pit make this feel less like watching a future collapse than being dragged through it. Essential big-screen punk destruction.",
     "runtime": "115 min",
     "director": "S\u014dgo Ishii"
+  },
+  {
+    "title": "\u9ed2\u306e\u725b (Black Ox)",
+    "date": "2026-12-04",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11937",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Tetsuichir\u00f4 Tsuta"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -13806,19 +12935,6 @@
     "director": "Lynne Sachs"
   },
   {
-    "title": "Fatherland",
-    "date": "2026-12-04",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11855",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Pawe\u0142 Pawlikowski"
-  },
-  {
     "title": "On Cinematography: A Conversation with Arthur Jafa",
     "date": "2026-12-04",
     "time": "7:00 PM",
@@ -13830,6 +12946,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Fatherland",
+    "date": "2026-12-04",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11855",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Pawe\u0142 Pawlikowski"
   },
   {
     "title": "Museum Hours",
@@ -14300,19 +13429,6 @@
     "city": "LA"
   },
   {
-    "title": "Panna a netvor (Beauty and theBeast)",
-    "date": "2026-12-05",
-    "time": "1:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11845",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Juraj Herz"
-  },
-  {
     "title": "Blue + Chinese Series",
     "date": "2026-12-05",
     "time": "1:30 PM",
@@ -14324,6 +13440,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Panna a netvor (Beauty and theBeast)",
+    "date": "2026-12-05",
+    "time": "1:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11845",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Juraj Herz"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -14352,19 +13481,6 @@
     "city": "LA"
   },
   {
-    "title": "Coyote vs. Acme",
-    "date": "2026-12-05",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11858",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Dave Green"
-  },
-  {
     "title": "Pereda: Greatest Hits",
     "date": "2026-12-05",
     "time": "2:00 PM",
@@ -14389,6 +13505,19 @@
     "description": "",
     "runtime": "90 min",
     "director": ""
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "date": "2026-12-05",
+    "time": "2:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11858",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Dave Green"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -14521,19 +13650,6 @@
     "city": "LA"
   },
   {
-    "title": "Perinbaba (The Feather Fairy)",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11849",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Juraj Jakubisko"
-  },
-  {
     "title": "Armenian FF: A Taste of Golden Apricot + Q&A (online)",
     "date": "2026-12-05",
     "time": "4:00 PM",
@@ -14545,6 +13661,19 @@
     "description": "",
     "runtime": "60 min",
     "director": ""
+  },
+  {
+    "title": "Perinbaba (The Feather Fairy)",
+    "date": "2026-12-05",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11849",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Juraj Jakubisko"
   },
   {
     "title": "The Cinema Eye Shorts List \u2013 Program 2 \u2013 Sawyer Avenue, Sunday Morning, La Tierra del Valor, Free Joan Little",
@@ -14716,19 +13845,6 @@
     "city": "LA"
   },
   {
-    "title": "\u9ed2\u306e\u725b (Black Ox)",
-    "date": "2026-12-05",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11937",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
     "title": "Off-Circuit: Mirage",
     "date": "2026-12-05",
     "time": "6:30 PM",
@@ -14740,6 +13856,19 @@
     "description": "",
     "runtime": "70 min",
     "director": ""
+  },
+  {
+    "title": "\u9ed2\u306e\u725b (Black Ox)",
+    "date": "2026-12-05",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11937",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Tetsuichir\u00f4 Tsuta"
   },
   {
     "title": "Preview: All of a Sudden (PG) & Screentalk",
@@ -15327,19 +14456,6 @@
     "city": "LA"
   },
   {
-    "title": "In\u00e1 l\u00e1ska (Another Love)",
-    "date": "2026-12-06",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11851",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Du\u0161an Tran\u010d\u00edk"
-  },
-  {
     "title": "Imamura: Black Rain",
     "date": "2026-12-06",
     "time": "2:00 PM",
@@ -15366,6 +14482,19 @@
     "director": ""
   },
   {
+    "title": "In\u00e1 l\u00e1ska (Another Love)",
+    "date": "2026-12-06",
+    "time": "2:00 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11851",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Du\u0161an Tran\u010d\u00edk"
+  },
+  {
     "title": "The Muppet Christmas Carol",
     "date": "2026-12-06",
     "time": "2:25 PM",
@@ -15377,6 +14506,19 @@
     "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
     "runtime": "89 min",
     "director": "Brian Henson"
+  },
+  {
+    "title": "Off-Circuit: Mirage",
+    "date": "2026-12-06",
+    "time": "2:30 PM",
+    "format": "DCP",
+    "venue": "ICA",
+    "venue_short": "ICA",
+    "url": "https://www.ica.art/films",
+    "city": "London",
+    "description": "",
+    "runtime": "70 min",
+    "director": ""
   },
   {
     "title": "Esther Anderson Retrospective: THE THREE DUMAS",
@@ -15509,6 +14651,19 @@
     "director": "Steven Spielberg"
   },
   {
+    "title": "You Can See Everything",
+    "date": "2026-12-06",
+    "time": "4:15 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/4997996/",
+    "description": "Join us in the microcinema for the documentary event of the year \u2013 Nathan Fielder and Lance Oppenheim\u2019s mind-blowing portrait of disgraced tech CEO Elizabeth Holmes, and a post-modern look at what money and the pursuit of entertainment can do to the truth. Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. A riveting and hilarious watch \u2013 it\u2019s a film that will leave you thinking about it for weeks. Whether it\u2019s your first watch, or you just need to see it again to wrap your brain around it, we\u2019ve got you covered!",
+    "runtime": "174 min",
+    "director": "Lance Oppenheim, Nathan Fielder",
+    "city": "LA"
+  },
+  {
     "title": "Leviathan",
     "date": "2026-12-06",
     "time": "4:15 PM",
@@ -15535,19 +14690,6 @@
     "director": ""
   },
   {
-    "title": "\u9ed2\u306e\u725b (Black Ox)",
-    "date": "2026-12-06",
-    "time": "4:30 PM",
-    "format": "DCP",
-    "venue": "MoMA",
-    "venue_short": "MoMA",
-    "url": "https://www.moma.org/calendar/events/11937",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
     "title": "Armenian FF: Inna Sahakyan Special \u2013 Aurora's Sunrise + Q&A",
     "date": "2026-12-06",
     "time": "4:30 PM",
@@ -15572,6 +14714,19 @@
     "description": "",
     "runtime": "110 min",
     "director": ""
+  },
+  {
+    "title": "\u9ed2\u306e\u725b (Black Ox)",
+    "date": "2026-12-06",
+    "time": "4:30 PM",
+    "format": "DCP",
+    "venue": "MoMA",
+    "venue_short": "MoMA",
+    "url": "https://www.moma.org/calendar/events/11937",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": "Tetsuichir\u00f4 Tsuta"
   },
   {
     "title": "THIRD AVENUE: ONLY THE STRONG SURVIVE",
@@ -15702,19 +14857,6 @@
     "runtime": "141 min",
     "director": "",
     "city": "LA"
-  },
-  {
-    "title": "Off-Circuit: Mirage",
-    "date": "2026-12-06",
-    "time": "6:45 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "70 min",
-    "director": ""
   },
   {
     "title": "The Celebration",
@@ -16531,6 +15673,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "You Can See Everything",
+    "date": "2026-12-08",
+    "time": "7:00 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/5007801/",
+    "description": "Join us in the microcinema for the documentary event of the year \u2013 Nathan Fielder and Lance Oppenheim\u2019s mind-blowing portrait of disgraced tech CEO Elizabeth Holmes, and a post-modern look at what money and the pursuit of entertainment can do to the truth. Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. A riveting and hilarious watch \u2013 it\u2019s a film that will leave you thinking about it for weeks. Whether it\u2019s your first watch, or you just need to see it again to wrap your brain around it, we\u2019ve got you covered!",
+    "runtime": "174 min",
+    "director": "Lance Oppenheim, Nathan Fielder",
+    "city": "LA"
   },
   {
     "title": "Nirvanna The Band The Show Season 1",
@@ -24440,7 +23595,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628194",
+    "url": "https://princecharlescinema.com/film/114222/die-hard-is-a-christmas-movie",
     "city": "London",
     "description": "New York City policeman John McClane (Bruce Willis) is visiting his estranged wife (Bonnie Bedelia) and two daughters on Christmas Eve. He joins her at a holiday party in the headquarters of the Japanese-owned business she works for. But the festivities are interrupted by a group of terrorists who take over the exclusive high-rise, and everyone in it. Very soon McClane realizes that there's no one to save the hostages -- but him.",
     "runtime": "131 min",
