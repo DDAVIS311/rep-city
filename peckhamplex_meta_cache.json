@@ -718,5 +718,23 @@
   "description": "To celebrate Tate Britain’s blockbuster Monet and Time exhibition, Exhibition on Screen is delighted to bring the iconic story of Claude Monet to cinema screens in May 2027. Undeniably one of the world’s favourite artists and the figurehead of the Impressionist movement prepare to be dazzled by his spectacular and revolutionary use of light and colour and step into one the most famous gardens in art history. Immerse yourself in iconic masterpieces and discover the incredible story of passion and rebellion in this exciting documentary on the man who named the world’s favourite art movement.",
   "runtime": "90 min",
   "format": ""
+ },
+ "https://www.peckhamplex.london/film/behemoth": {
+  "director": "Tony Gilroy",
+  "description": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+  "runtime": "124 min",
+  "format": ""
+ },
+ "https://www.peckhamplex.london/film/the-cat-in-the-hat": {
+  "director": "Alessandro Carloni, Erica Rivinoja",
+  "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best— spreading joy to “happyless” kids. In the film, The Cat takes on his toughest assignment yet… to cheer a pair of siblings struggling with their move to a new town.",
+  "runtime": "107 min",
+  "format": ""
+ },
+ "https://www.peckhamplex.london/film/violent-night-2": {
+  "director": "Tommy Wirkola",
+  "description": "Plot unknown",
+  "runtime": "110 min",
+  "format": ""
  }
 }
