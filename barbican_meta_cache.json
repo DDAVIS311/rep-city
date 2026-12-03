@@ -868,5 +868,35 @@
   "description": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
   "runtime": "127 min",
   "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-possible-love": {
+  "director": "Lee Chang-dong",
+  "description": "South Korea’s master filmmaker Lee Chang-dong ( Burning , Poetry ) returns with an intertwined drama on two married couples facing different paths and hidden desires.",
+  "runtime": "164 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/cinema-restored-black-students-in-the-eastern-bloc": {
+  "director": "",
+  "description": "A programme of short films exploring the complex interplay of genuine solidarity, ideological fetishisation and vicious racism in the Eastern Bloc.",
+  "runtime": "",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-fatherland": {
+  "director": "Paweł Pawlikowski",
+  "description": "In post-war Germany, a father and daughter navigate political tensions and personal tragedies on an emotional road trip.",
+  "runtime": "82 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-bas-book": {
+  "director": "Ashley Duong",
+  "description": "Inspired by her father's memoir which follows him from Vietnam to Canada, documentary filmmaker Ashley Duong and her family stage recreations of their unspoken past, to meditate on the legacy of war.",
+  "runtime": "103 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/masterpieces-of-philippine-cinema-moral": {
+  "director": "Marilou Diaz-Abaya",
+  "description": "Four friends find themselves navigating their sexual, personal and professional identities amongst major societal changes in this landmark feminist film from Marilou Diaz-Abaya .",
+  "runtime": "157 min",
+  "format": ""
  }
 }
