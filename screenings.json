@@ -4004,19 +4004,6 @@
     "director": ""
   },
   {
-    "title": "Eyes Wide Shut",
-    "date": "2026-12-04",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-4-eyes-wide-shut-friday-matinee-2/",
-    "description": "In what would prove to be the coda to Stanley Kubrick\u2019s masterful career, Eyes Wide Shut demanded an immersive level of commitment and trust from the director\u2019s stars \u2013 Tom Cruise and Nicole Kidman \u2013 during the film\u2019s grueling 15-month shoot in England. The two stars moved beyond their big screen charisma in order to inhabit their characters, peeling away at the psychological layers of trust and loyalty that protects the heart of a marriage. Set in Greenwich Village (recreated at Pinewood Studios in London) and beautifully captured by Larry Smith (Kubrick\u2019s gaffer on Barry Lyndon and The Shining ), Cruise plays Dr. Bill Harford, who feels betrayed after his wife Alice (Nicole Kidman) confesses that she fantasized about having sex with another man, sending Bill into a dream-like excursion of sexual enticement and mystery, including masquerading into a secret society where sex is treated with a cult like indulgence \u2013 putting himself and his marriage in danger. A film that Martin Scorsese called \u201cmisunderstood,\u201d Eyes Wide Shut creates a slow burn of discomfort that plays foil to the eroticism, sexual tension, and temptation that Kubrick explores.",
-    "runtime": "159 min",
-    "director": "Stanley Kubrick",
-    "city": "LA"
-  },
-  {
     "title": "VIVA ITALIA!",
     "date": "2026-12-04",
     "time": "2:25 PM",
@@ -4186,19 +4173,6 @@
     "director": "Pawe\u0142 Pawlikowski"
   },
   {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-04",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-4-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
-  },
-  {
     "title": "On Cinematography: A Conversation with Arthur Jafa",
     "date": "2026-12-04",
     "time": "7:00 PM",
@@ -4277,32 +4251,6 @@
     "director": ""
   },
   {
-    "title": "The Hateful Eight (Multiplex Version)",
-    "date": "2026-12-04",
-    "time": "11:59 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-4-the-hateful-eight-midnight-show/",
-    "description": "During a deadly snowstorm, a bounty hunter (Kurt Russell) rushes to bring his fugitive (Jennifer Jason Leigh) to justice. But losing their lead on the blizzard, they must seek refuge at Minnie\u2019s Haberdashery where the mysterious strangers inside may not be who they seem. Written & directed by Quentin Tarantino and co-starring a stunning ensemble of QT favorites and pitch-perfect additions to his troupe: Samuel L. Jackson, Walton Goggins, Demi\u00e1n Bichir, Tim Roth, Michael Madsen and Bruce Dern round out The Hateful Eight .",
-    "runtime": "168 min",
-    "director": "Quentin Tarantino",
-    "city": "LA"
-  },
-  {
-    "title": "Lady on a Train",
-    "date": "2026-12-05",
-    "time": "10:00 AM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4384?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "TENDER LOVING CARE",
     "date": "2026-12-05",
     "time": "10:00 AM",
@@ -4314,45 +4262,6 @@
     "runtime": "107 min",
     "director": "Mike Leigh",
     "city": "LA"
-  },
-  {
-    "title": "Armenian FF: Industry Lab",
-    "date": "2026-12-05",
-    "time": "10:00 AM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "240 min",
-    "director": ""
-  },
-  {
-    "title": "Parent & Baby Screening: You Can See Everything (15) (AD)",
-    "date": "2026-12-05",
-    "time": "10:30 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
-    "title": "I See Buildings Fall Like Lightning",
-    "date": "2026-12-05",
-    "time": "10:30 AM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18530/",
-    "city": "London",
-    "description": "Five childhood friends face adult struggles: Patrick and Shiv's relationship strains over a secret, Oli parties destructively, Conor awaits fatherhood with business dreams, and wealthy Rian can't escape his past despite moving away. Warning: This film contains sequences with flashing or flickering lights that may affect individuals with photosensitivity. Viewer discretion is advised.",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
   },
   {
     "title": "Mouse",
@@ -4407,19 +4316,6 @@
     "director": "Ken Russell"
   },
   {
-    "title": "FFC: LIAF Amazing Animations (U*)",
-    "date": "2026-12-05",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Possible Love",
     "date": "2026-12-05",
     "time": "11:15 AM",
@@ -4459,108 +4355,17 @@
     "director": ""
   },
   {
-    "title": "You Can See Everything",
+    "title": "Nuisance Bear",
     "date": "2026-12-05",
     "time": "11:30 AM",
     "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18531/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "runtime": "174 min",
-    "director": "Nathan Fielder, Lance Oppenheimer"
-  },
-  {
-    "title": "Wildwood",
-    "date": "2026-12-05",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84997?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Portland-set story follows Prue McKeel, who enters an enchanted wonderland when her baby brother Mac is taken by a murder of crows into the forest\u2019s depths.",
-    "runtime": "132 min",
-    "director": "Travis Knight"
-  },
-  {
-    "title": "Coraline in 3D",
-    "date": "2026-12-05",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Academy Museum",
-    "venue_short": "Academy",
-    "url": "https://www.academymuseum.org/en/calendar",
-    "description": "",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-05",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85392",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592241~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
     "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Samson et Dalila",
-    "date": "2026-12-05",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/83513/83518",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Tokyo Godfathers",
-    "date": "2026-12-05",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628035",
-    "city": "London",
-    "description": "Middle-aged alcoholic Gin, teenage runaway Miyuki and former drag queen Hana are a trio of homeless people surviving as a makeshift family on the streets of Tokyo. While rummaging in the trash for food on Christmas Eve, they stumble upon an abandoned newborn baby in a trash bin. With only a handful of clues to the baby's identity, the three misfits search the streets of Tokyo for help in returning the baby to its parents.",
-    "runtime": "88 min",
-    "director": "Satoshi Kon"
-  },
-  {
-    "title": "Behemoth!",
-    "date": "2026-12-05",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84974?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "runtime": "124 min",
-    "director": "Tony Gilroy"
-  },
-  {
-    "title": "Naza",
-    "date": "2026-12-05",
-    "time": "12:10 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/naza",
-    "city": "London",
-    "description": "Directed by Yuval Abraham and Rachel Szor, two of the co-directors of the 2024 Oscar-winning documentary No Other Land , Naza reveals the systems behind Israel\u2019s bombing of Gaza and its mass killing of Palestinian civilians. Winner of Special Jury Prize at the 2026 Venice Film Festival.",
-    "runtime": "80 min",
-    "director": "Yuval Abraham"
+    "description": "Sat Dec 5: Q&A w/ dirs. Gabriela Osio Vanden & Jack Weisman after 6:30 show! Winner of the U.S. Documentary Grand Jury Prize at the Sundance Film Festival and hailed by Werner Herzog as \u201ctruly groundbreaking\u201d, Nuisance Bear places viewers inside the world of a polar bear to deliver a cinematic pressure cooker and an urgent parable for our times. Filmmakers Gabriela Osio Vanden and Jack Weisman follow a polar bear in Churchill, Manitoba \u2014 the self-styled \u201cPolar Bear Capital of the World\u201d \u2014 forced to navigate tourists, wildlife officers and hunters as climate change pushes it into town. Guided by Inuit narrator Mike Tunalaaq Gibbons, whose perspective resists simplification, Nuisance Bear overturns the conventions of the nature documentary to ask: when a sacred predator is branded a \u201cnuisance,\u201d who truly belongs in this shared landscape? Opens Fri, Dec 4, additional showtimes to be announced.",
+    "runtime": "89 min",
+    "director": "Gabriela Osio Vanden, Jack Weisman"
   },
   {
     "title": "ALL OF A SUDDEN",
@@ -4589,19 +4394,6 @@
     "director": "Roberto Rossellini"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-05",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628036",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
     "title": "A Fox Under a Pink Moon",
     "date": "2026-12-05",
     "time": "12:20 PM",
@@ -4628,58 +4420,6 @@
     "director": ""
   },
   {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-05",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84975?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
-    "title": "Primetime",
-    "date": "2026-12-05",
-    "time": "12:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84977?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
-    "runtime": "109 min",
-    "director": "Lance Oppenheim"
-  },
-  {
-    "title": "I See Buildings Fall Like Lighting (15)",
-    "date": "2026-12-05",
-    "time": "12:50 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-05",
-    "time": "12:50 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18532/",
-    "city": "London",
-    "description": "An extramarital affair becomes emblematic of an entire country\u2019s malaise in this long anticipated and painfully prescient film, set amidst the war on our doorstep. Russian businessman Gleb\u2019s logistics company is failing as his workers are sloughed off to be fodder for the Ukrainian war. Meanwhile, his wife Galina keeps receiving phone calls and her face lights up at strange text messages\u2026 The personal is a microcosm for the political as this excoriating drama lays bare the corruption, brutality and paranoia inherent in Gleb\u2019s society. Understated, inexorable and powerful, it wowed the critics at Cannes last Spring, where it won the Grand Prix.",
-    "runtime": "142 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
     "title": "ONCE UPON A TIME IN HARLEM",
     "date": "2026-12-05",
     "time": "1:00 PM",
@@ -4704,45 +4444,6 @@
     "description": "In Tehran\u2019s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life while confronting the ethical compromises and political pressures that increasingly shape their futures. Shot in secret but far removed from familiar portrayals of Iran, directors Ataei and Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
     "runtime": "96 min",
     "director": ""
-  },
-  {
-    "title": "Fatherland",
-    "date": "2026-12-05",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84774/85411",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-12-05",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84829?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Wicker",
-    "date": "2026-12-05",
-    "time": "1:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84976?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-    "runtime": "105 min",
-    "director": "Alex Huston Fischer, Eleanor Wilson"
   },
   {
     "title": "The Saga of Anatahan",
@@ -4829,7 +4530,7 @@
     "format": "35mm",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4326?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
     "runtime": "141 min",
     "director": "",
@@ -4847,32 +4548,6 @@
     "runtime": "130 min",
     "director": "Travis Knight",
     "city": "LA"
-  },
-  {
-    "title": "Pereda: Greatest Hits",
-    "date": "2026-12-05",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "102 min",
-    "director": ""
-  },
-  {
-    "title": "St\u00e9venin: Peaux de vaches",
-    "date": "2026-12-05",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/stevenin-peaux-de-vaches",
-    "city": "London",
-    "description": "\"I wanted to show the modern countryside dissected by roads, lorries, slip roads to join the motorway, hi-tech agricultural machinery with deafening engines\u2026 I was in love with St\u00e9venin ever since I discovered Passe Montagne , and I wanted to make a film for him.\" \u2014 Patricia Mazuy Developed with St\u00e9venin in mind, Patricia Mazuy\u2019s telluric debut, made when she was just 28, presents an alternative take on rural French life to that found in Passe Montagne . Whereas St\u00e9venin\u2019s film revels in a strange freedom found in escaping regimented urban life, Peaux de Vaches presents provincial France as a terrain of repressed violence and simmering resentments. Opening with a debauched evening that ends in the accidental death of a vagrant, Mazuy\u2019s film picks up ten years later when the brother who took the rap, played by St\u00e9venin, is released from prison. Making an unwelcome return to his hometown in a bid to embed himself in his successful sibling\u2019s family life, he develops an ambiguous relationship with his sister-in-law (Sandrine Bonnaire). Concluding with a sequence cherished by Jacques Rivette, Peaux de Vaches features one of St\u00e9venin\u2019s best performances and marks the beginning of one of the great undersung careers in contemporary French cinema. This is the UK premiere of Peaux de Vaches .",
-    "runtime": "90 min",
-    "director": "Patricia Mazuy"
   },
   {
     "title": "Coyote vs. Acme",
@@ -4899,32 +4574,6 @@
     "description": "The story of Italy\u2019s liberation, told in six episodes, traveling from the first Allied landing in Sicily to the battle of the Po Delta, PAISAN demonstrated that OPEN CITY had been no fluke. Conceived on a vaster scale, with a considerably higher budget, and international distribution from MGM, PAISAN is a national epic that still startles for its immediacy, its technical mastery, its unpredictable rhythms. Scenes of unbearable suspense on the streets of Florence alternate with lighter fare, such as the doctrinal scuffles between Italian monks and American chaplains in Romagna. Stitched together like a newsreel (and skillfully edited to blend in stock footage and suggest off-screen pyrotechnics with creative sound effects), PAISAN became a worldwide sensation, an intellectual action film that pictured recent history with an unprecedented heft and scope. The film became a lodestar for filmmakers from Gillo Pontecorvo to Martin Scorsese, with the latter remarking, \u201cThe result... is still startling: it\u2019s like seeing reality itself unfolding before your eyes.\u201d",
     "runtime": "126 min",
     "director": "Roberto Rossellini"
-  },
-  {
-    "title": "Minotaur (15) (AD)",
-    "date": "2026-12-05",
-    "time": "2:15 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/minotaur",
-    "city": "London",
-    "description": "After a nine-year absence having fled his native Russia and gone into exile, Andrey Zvyagintsev makes his long-awaited return; a modern reimagining of Claude Chabrol\u2019s La femme infid\u00e8le .",
-    "runtime": "141 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-12-05",
-    "time": "2:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84978?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
   },
   {
     "title": "A Fox Under a Pink Moon",
@@ -4966,123 +4615,6 @@
     "director": ""
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-05",
-    "time": "2:30 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "CASSANDRA CAT",
-    "date": "2026-12-05",
-    "time": "2:35 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/873",
-    "city": "London",
-    "description": "A magician living in a small Czech town discovers that his cat possesses a strange power: whenever people look at it while wearing special glasses, their true personalities and hidden desires are revealed in bursts of vivid colour. The cat\u2019s arrival throws the town into chaos, exposing hypocrisy, jealousy, and repression among its respectable citizens.\nBlending fantasy, satire, and children\u2019s fable, the film uses playful visual experimentation to critique conformity and social performance. Its shifting colours and whimsical tone mask a sharp commentary on authority, desire, and the fear of emotional honesty.",
-    "runtime": "104 min",
-    "director": "Vojt\u011bch Jasn\u00fd"
-  },
-  {
-    "title": "Behemoth!",
-    "date": "2026-12-05",
-    "time": "2:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84980?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "runtime": "124 min",
-    "director": "Tony Gilroy"
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85425",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18533/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "runtime": "174 min",
-    "director": "Nathan Fielder, Lance Oppenheimer"
-  },
-  {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84981?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
-    "title": "Notting Hill",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/notting-hill/",
-    "city": "London",
-    "description": "The Electric's favourite rom-com returns - William Thacker (Hugh Grant) is a London bookstore owner whose humdrum existence is thrown into romantic turmoil when famous American actress Anna Scott (Julia Roberts) appears in his shop. A chance encounter over spilled orange juice leads to a kiss that blossoms into a full-blown affair. As the average bloke and glamorous movie star draw closer and closer together, they struggle to reconcile their radically different lifestyles in the name of love.",
-    "runtime": "124 min",
-    "director": "Roger Michell"
-  },
-  {
-    "title": "Behemoth! (15)",
-    "date": "2026-12-05",
-    "time": "3:10 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/behemoth",
-    "city": "London",
-    "description": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
-    "runtime": "127 min",
-    "director": "Tony Gilroy"
-  },
-  {
     "title": "THE FRIEND'S HOUSE IS HERE",
     "date": "2026-12-05",
     "time": "3:15 PM",
@@ -5096,19 +4628,6 @@
     "director": ""
   },
   {
-    "title": "The Nightmare Before Christmas",
-    "date": "2026-12-05",
-    "time": "3:15 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427190/the-nightmare-before-christmas",
-    "city": "London",
-    "description": "The film follows the misadventures of Jack Skellington, Halloweentown's beloved pumpkin king, who has become bored with the same annual routine of frightening people in the \"real world.\" When Jack accidentally stumbles on Christmastown, all bright colors and warm spirits, he gets a new lease on life -- he plots to bring Christmas under his control by kidnapping Santa Claus and taking over the role. But Jack soon discovers even the best-laid plans of mice and skeleton men can go seriously awry.",
-    "runtime": "73 min",
-    "director": "Henry Selick"
-  },
-  {
     "title": "The Inugami Family",
     "date": "2026-12-05",
     "time": "3:15 PM",
@@ -5120,19 +4639,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Focker-in-Law",
-    "date": "2026-12-05",
-    "time": "3:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84983?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
   },
   {
     "title": "Time Indefinite",
@@ -5161,45 +4667,6 @@
     "city": "LA"
   },
   {
-    "title": "Disney's Hexed",
-    "date": "2026-12-05",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84835?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
-    "title": "Bitter Christmas",
-    "date": "2026-12-05",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84835/85446",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "I See Buildings Fall Like Lightning",
-    "date": "2026-12-05",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18534/",
-    "city": "London",
-    "description": "Five childhood friends face adult struggles: Patrick and Shiv's relationship strains over a secret, Oli parties destructively, Conor awaits fatherhood with business dreams, and wealthy Rian can't escape his past despite moving away. Warning: This film contains sequences with flashing or flickering lights that may affect individuals with photosensitivity. Viewer discretion is advised.",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
-  },
-  {
     "title": "FILIPI\u00d1ANA",
     "date": "2026-12-05",
     "time": "3:45 PM",
@@ -5211,19 +4678,6 @@
     "description": "Isabel, a 17-year-old from the rural north of the Philippines, works at an elite country club outside Manila, lining up golf balls for powerful men. She wanders the immaculate grounds, observing members engaging in a complex dance with the doting and subservient staff. The deeper she journeys into i...",
     "runtime": "101 min",
     "director": "Rafael Manuel"
-  },
-  {
-    "title": "Violent Night 2",
-    "date": "2026-12-05",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84982?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Plot unknown",
-    "runtime": "110 min",
-    "director": "Tommy Wirkola"
   },
   {
     "title": "The Devils",
@@ -5250,32 +4704,6 @@
     "runtime": "111 min",
     "director": "Louis Malle",
     "city": "LA"
-  },
-  {
-    "title": "Armenian FF: A Taste of Golden Apricot + Q&A (online)",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "60 min",
-    "director": ""
-  },
-  {
-    "title": "Off-Circuit: Everything Else is Noise",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/off-circuit-everything-else-is-noise",
-    "city": "London",
-    "description": "A comedy of manners unfurls in a cellist\u2019s apartment in Mexico City. For an interview with a local television channel, musician Rosa (Rosa Estela Ju\u00e1rez Vargas) asks to use the seemingly tranquil flat of her friend Teresa (Teresita Sanchez). When the bumbling journalist L\u00e1zaro (L\u00e1zaro G. Rodr\u00edguez) and his cameraman Paco (Francisco Barreiro) arrive, the production is soon waylaid by a series of comically banal yet unexpectedly frustrating circumstances. In Pereda\u2019s wry, minimalist chamber comedy, shifting power dynamics within the ensemble are gently exposed, illuminating the tensions that run through relationships of all kinds, from fraught gender dynamics between those within the same artistic field, to the more intimate negotiations between neighbours and friends, while probing the intertwined realities\u2014and costs\u2014of artistic independence, particularly the refusal to conform. The UK Premiere screening on Friday 27 November will be followed by an in-person Q&A with Nicol\u00e1s Pereda.",
-    "runtime": "71 min",
-    "director": "Nicol\u00e1s Pereda"
   },
   {
     "title": "Perinbaba (The Feather Fairy)",
@@ -5369,19 +4797,6 @@
     "director": "Bong Joon Ho"
   },
   {
-    "title": "All of a Sudden",
-    "date": "2026-12-05",
-    "time": "4:30 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85393",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "STROMBOLI",
     "date": "2026-12-05",
     "time": "4:50 PM",
@@ -5406,45 +4821,6 @@
     "description": "",
     "runtime": "",
     "director": "Ross McElwee"
-  },
-  {
-    "title": "MAD LOVE",
-    "date": "2026-12-05",
-    "time": "5:05 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/874",
-    "city": "London",
-    "description": "A brilliant but unstable surgeon becomes obsessed with a beautiful young woman, and when she spurns his advances, he uses his medical skills to manipulate her life in increasingly dangerous and controlling ways. His obsession escalates into a dark and twisted struggle between desire, power, and madness.\nKarl Freund directs a tense and atmospheric melodrama, blending expressionist visuals with psychological suspense. The film examines obsession and control with a mixture of style and intensity, making it a compelling early example of Hollywood\u2019s fascination with the darker side of desire.",
-    "runtime": "68 min",
-    "director": "Karl Freund"
-  },
-  {
-    "title": "Behemoth! (15)",
-    "date": "2026-12-05",
-    "time": "5:10 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/behemoth",
-    "city": "London",
-    "description": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
-    "runtime": "127 min",
-    "director": "Tony Gilroy"
-  },
-  {
-    "title": "The Holiday",
-    "date": "2026-12-05",
-    "time": "5:10 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/3811287/the-holiday",
-    "city": "London",
-    "description": "Dumped and depressed, English rose Iris agrees to swap homes with similarly unlucky in love Californian Amanda for a much-needed break. Iris finds herself in a palatial Hollywood mansion while Amanda navigates the lanes of a picture-perfect English village. Soon enough, both lovelorn ladies bump into local lads perfect for a romantic pick-me-up.",
-    "runtime": "135 min",
-    "director": "Nancy Meyers"
   },
   {
     "title": "PARADOX ON 72ND STREET",
@@ -5486,71 +4862,6 @@
     "director": "Lynne Sachs"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-05",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628012",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-05",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84985?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
-    "title": "Wild Horse Nine",
-    "date": "2026-12-05",
-    "time": "5:40 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84988?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Set in 1973, during the US\u2019s attempt to overthrow the Chilean government, a hitman for the US government with connections to the JFK assassination suddenly realizes that his own people have put a hit on him to cover up the mess.",
-    "runtime": "117 min",
-    "director": "Martin McDonagh"
-  },
-  {
-    "title": "I See Buildings Fall Like Lighting (15)",
-    "date": "2026-12-05",
-    "time": "5:50 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Behemoth!",
-    "date": "2026-12-05",
-    "time": "5:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84987?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "runtime": "124 min",
-    "director": "Tony Gilroy"
-  },
-  {
     "title": "ONCE UPON A TIME IN HARLEM",
     "date": "2026-12-05",
     "time": "6:00 PM",
@@ -5577,32 +4888,6 @@
     "director": ""
   },
   {
-    "title": "Armenian FF: Inna Sahakyan Special \u2013 Outliving Shakespeare + Q&A",
-    "date": "2026-12-05",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "94 min",
-    "director": ""
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-12-05",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84840?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
     "title": "ACE Presents: Day Night Day Night",
     "date": "2026-12-05",
     "time": "6:00 PM",
@@ -5614,32 +4899,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-05",
-    "time": "6:10 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18535/",
-    "city": "London",
-    "description": "An extramarital affair becomes emblematic of an entire country\u2019s malaise in this long anticipated and painfully prescient film, set amidst the war on our doorstep. Russian businessman Gleb\u2019s logistics company is failing as his workers are sloughed off to be fodder for the Ukrainian war. Meanwhile, his wife Galina keeps receiving phone calls and her face lights up at strange text messages\u2026 The personal is a microcosm for the political as this excoriating drama lays bare the corruption, brutality and paranoia inherent in Gleb\u2019s society. Understated, inexorable and powerful, it wowed the critics at Cannes last Spring, where it won the Grand Prix.",
-    "runtime": "142 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "Ebenezer: A Christmas Carol",
-    "date": "2026-12-05",
-    "time": "6:10 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84990?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "runtime": "116 min",
-    "director": "Ti West"
   },
   {
     "title": "Remake",
@@ -5668,19 +4927,6 @@
     "director": ""
   },
   {
-    "title": "I See Buildings Fall Like Lightning",
-    "date": "2026-12-05",
-    "time": "6:15 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/86658",
-    "city": "London",
-    "description": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they\u2019re thirty, and the future they imagined is slipping quietly out of reach.",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
-  },
-  {
     "title": "JUST LOOK UP",
     "date": "2026-12-05",
     "time": "6:20 PM",
@@ -5692,19 +4938,6 @@
     "description": "JUST LOOK UP follows Michael Greenberg, a brazen visionary and founder of Climate Defiance, a disruptive youth movement. In the tradition of Gandhi\u2019s Satyagraha, the Civil Rights Movement, and ACT UP, they use radical nonviolent direct action to jolt society awake, calling out Big Oil, corporate CEO...",
     "runtime": "95 min",
     "director": "Betsy Hershey & Emma Wall"
-  },
-  {
-    "title": "Violent Night 2",
-    "date": "2026-12-05",
-    "time": "6:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84986?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Plot unknown",
-    "runtime": "110 min",
-    "director": "Tommy Wirkola"
   },
   {
     "title": "Nuisance Bear",
@@ -5733,19 +4966,6 @@
     "director": ""
   },
   {
-    "title": "Off-Circuit: Mirage",
-    "date": "2026-12-05",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "70 min",
-    "director": ""
-  },
-  {
     "title": "\u9ed2\u306e\u725b (Black Ox)",
     "date": "2026-12-05",
     "time": "6:30 PM",
@@ -5757,19 +4977,6 @@
     "description": "",
     "runtime": "",
     "director": "Tetsuichir\u00f4 Tsuta"
-  },
-  {
-    "title": "Preview: All of a Sudden (PG) & Screentalk",
-    "date": "2026-12-05",
-    "time": "6:40 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/cinema",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -5796,6 +5003,19 @@
     "description": "Fri, Sep 18: Q&A with dir. John Wilson, moderated by Edy Modica (actress, comedian, filmmaker), after 4:40 show! Fri, Sep 18: Q&A with dir. John Wilson, moderated by Rachel Kaly (comedian, writer, actor), after 7:15 show! Sun, Sep 20: Q&A with dir. John Wilson, moderated by Sarah Sherman after 2:10 show! Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet. After attending a workshop on how to write and sell a Hallmark movie, he attempts to apply the same formula to a documentary about concrete.",
     "runtime": "101 min",
     "director": "John Wilson"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-05",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-5-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
   },
   {
     "title": "IDA",
@@ -5850,32 +5070,6 @@
     "director": "William H. Whyte"
   },
   {
-    "title": "DR CALIGARI",
-    "date": "2026-12-05",
-    "time": "7:00 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/875",
-    "city": "London",
-    "description": "Mrs. Van Houten shows signs of losing touch with reality, and her husband consults Dr. Caligari for treatment. Caligari claims to have a cure, but as his methods unfold, the line between science and madness becomes disturbingly unclear. Strange acts in the town suggest that Cesare, Caligari\u2019s somnambulist, may be carrying out the doctor\u2019s darker intentions, leaving the town gripped by fear and confusion.\nStephen Sayadian (Nightdreams) directs a hallucinatory, over-the-top reimagining of the classic expressionist story. The film combines surreal visuals, black comedy, and grotesque absurdity, turning familiar horror and psychological thriller tropes into something deliberately outrageous, provocative, and unforgettable.",
-    "runtime": "84 min",
-    "director": "Stephen Sayadian"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-05",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-5-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
-  },
-  {
     "title": "Naza",
     "date": "2026-12-05",
     "time": "7:05 PM",
@@ -5928,26 +5122,13 @@
     "director": ""
   },
   {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-12-05",
-    "time": "7:55 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
     "title": "The Big Chill",
     "date": "2026-12-05",
     "time": "8:00 PM",
     "format": "16mm",
     "venue": "Vista Theater",
     "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4408?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
     "description": "A group of seven former college friends gather for a weekend reunion at a South Carolina winter house after the funeral of one of their friends.",
     "runtime": "105 min",
     "director": "",
@@ -5967,19 +5148,6 @@
     "director": "Abigail Child"
   },
   {
-    "title": "Magellan",
-    "date": "2026-12-05",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/magellan",
-    "city": "London",
-    "description": "At the dawn of the modern era, Portuguese explorer Ferdinand Magellan leads an expedition under the Spanish crown in search of the first westward route to the Spice Islands. He embarks on a perilous journey across the uncharted Pacific, where his fleet faces starvation, mutiny, and the psychological toll of endless seas. Upon reaching the shores of Cebu, Magellan is pulled into a fatal conflict with the natives by his drive to spread Catholicism, culminating in his tragic doom.",
-    "runtime": "164 min",
-    "director": "Lav Diaz"
-  },
-  {
     "title": "YOU CAN SEE EVERYTHING",
     "date": "2026-12-05",
     "time": "8:00 PM",
@@ -5991,45 +5159,6 @@
     "description": "Elizabeth Holmes would like to tell her side of the story. Nathan Fielder has a few questions.  Thirty-four days before she is due to begin her prison sentence for fraud, the Theranos founder invites Fielder and fellow filmmaker Lance Oppenheim into the home she shares with her partner, Billy Evans....",
     "runtime": "174 min",
     "director": "Nathan Fielder & Lance Oppenheim"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-12-05",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84991?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim, Nathan Fielder"
-  },
-  {
-    "title": "La Bola Negra (15) (AD)",
-    "date": "2026-12-05",
-    "time": "8:10 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/la-bola-negra",
-    "city": "London",
-    "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico Garc\u00eda Lorca.",
-    "runtime": "155 min",
-    "director": "Javier Ambrossi, Javier Calvo"
-  },
-  {
-    "title": "Love Actually",
-    "date": "2026-12-05",
-    "time": "8:10 PM",
-    "format": "35mm",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/8654706/love-actually",
-    "city": "London",
-    "description": "Nine intertwined stories examine the complexities of the one emotion that connects us all: love. Among the characters explored are David (Hugh Grant), the handsome newly elected British prime minister who falls for a young junior staffer (Martine McCutcheon), Sarah (Laura Linney), a graphic designer whose devotion to her mentally ill brother complicates her love life, and Harry (Alan Rickman), a married man tempted by his attractive new secretary.",
-    "runtime": "135 min",
-    "director": "Richard Curtis"
   },
   {
     "title": "FATHERLAND",
@@ -6058,19 +5187,6 @@
     "director": ""
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-12-05",
-    "time": "8:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84992?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
     "title": "Blue Sky in 35mm with Jessica Lange",
     "date": "2026-12-05",
     "time": "8:30 PM",
@@ -6097,32 +5213,6 @@
     "director": ""
   },
   {
-    "title": "Bingham Bryant Shorts Programme",
-    "date": "2026-12-05",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "58 min",
-    "director": ""
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-05",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628013",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
     "title": "MINOTAUR",
     "date": "2026-12-05",
     "time": "8:30 PM",
@@ -6134,19 +5224,6 @@
     "description": "Intrigue, corruption, betrayal: the walls of the maze are closing in. C orporate executive Gleb finds himself under siege on all fronts. At home, he is haunted by suspicions that his wife is unfaithful. At work, he contends with the official demand to draft employees for the war in Ukraine. Desperat...",
     "runtime": "142 min",
     "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "Disney's Hexed",
-    "date": "2026-12-05",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84996?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
   },
   {
     "title": "Tokyo Sonata",
@@ -6201,19 +5278,6 @@
     "director": ""
   },
   {
-    "title": "Behemoth!",
-    "date": "2026-12-05",
-    "time": "8:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84993?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "runtime": "124 min",
-    "director": "Tony Gilroy"
-  },
-  {
     "title": "The Devils",
     "date": "2026-12-05",
     "time": "8:50 PM",
@@ -6240,19 +5304,6 @@
     "director": "Nathan Fielder, Lance Oppenheimer"
   },
   {
-    "title": "Focker-in-Law",
-    "date": "2026-12-05",
-    "time": "8:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84994?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-    "runtime": "105 min",
-    "director": "John Hamburg"
-  },
-  {
     "title": "I See Buildings Fall Like Lightning",
     "date": "2026-12-05",
     "time": "9:00 PM",
@@ -6266,19 +5317,6 @@
     "director": "Clio Barnard"
   },
   {
-    "title": "Violent Night 2",
-    "date": "2026-12-05",
-    "time": "9:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84995?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Plot unknown",
-    "runtime": "110 min",
-    "director": "Tommy Wirkola"
-  },
-  {
     "title": "Josephine",
     "date": "2026-12-05",
     "time": "9:05 PM",
@@ -6290,19 +5328,6 @@
     "description": "JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that\u2019s lost its innocence. Open Fri Nov 20, more showtimes to be announced.",
     "runtime": "119 min",
     "director": "Beth de Ara\u00fajo"
-  },
-  {
-    "title": "LA B\u00caTE",
-    "date": "2026-12-05",
-    "time": "9:05 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/876",
-    "city": "London",
-    "description": "Erotic folklore rendered as aristocratic farce and pastoral hallucination. Walerian Borowczyk\u2019s scandalous period fantasy begins in drawing rooms of inherited wealth and decaying lineage, then slips backward into a fevered 18th-century legend of lust, animality, and transgression. Civilization peels away; appetite remains.\nThis is costume drama dragged into the mud. Silk gowns and antique furniture give way to rutting in long grass, extended to the point of discomfort and absurdity. Borowczyk stages the encounter between woman and beast as both explicit spectacle and savage satire \u2014 a confrontation with repression that\u2019s by turns painterly, grotesque, and deliberately excessive. Sirpa Lane moves from porcelain composure to ecstatic abandon, anchoring a film that refuses good taste as a governing principle.\nBanned, cut, and argued over on release, La B\u00eate stands as one of European art-cinema\u2019s most brazen provocations: a heritage romance infected by animal desire, played straight and pushed too far.",
-    "runtime": "98 min",
-    "director": "Walerian Borowczyk"
   },
   {
     "title": "The History of Concrete",
@@ -6324,7 +5349,7 @@
     "format": "DCP",
     "venue": "Electric Cinema Portobello",
     "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/86657",
+    "url": "https://www.electriccinema.co.uk/film/behemoth/",
     "city": "London",
     "description": "A gifted cellist returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry him on an adventure that will change him forever...",
     "runtime": "127 min",
@@ -6493,24 +5518,11 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628542",
+    "url": "https://princecharlescinema.com/film/7614149/mystery-movie-marathon",
     "city": "London",
     "description": "We'll be giving you 5 Mystery Films back-to-back, with No Clues or Hints! There are no links between these films, just 5 totally random picks. Tickets are only \u00a322 Non-Members / \u00a320 Members! That's an incredible deal for 5 films; so why not take a chance and let a little mystery into your life!?! MYSTERY MOVIE line-up \u2022 MYSTERY MOVIE 1 \u2022 MYSTERY MOVIE 2 \u2022 MYSTERY MOVIE 3 \u2022 MYSTERY MOVIE 4 \u2022 MYSTERY MOVIE 5 ** EACH 'MYSTERY MOVIE MARATHON' WILL BE A TOTALLY DIFFERENT LINE-UP! ** We aim to have the marathons over by 9am. ------------------------- ALL NIGHTER : FAQs, HOUSE RULES & TIPS NO ADMISSIONS TO THE CINEMA AFTER MIDNIGHT! NO ALCOHOL PURCHASED FROM OUTSIDE IS PERMITTED IN THE BUILDING! AGE RESTRICTIONS : This event is strictly 18 +",
     "runtime": "500 min",
     "director": "Various, Various Mystery Directors"
-  },
-  {
-    "title": "The Texas Chainsaw Massacre",
-    "date": "2026-12-05",
-    "time": "11:59 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591717~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "50 years ago, five youths on a weekend getaway in the Texas countryside fell prey to a butcher in a mask made of human skin and his cannibalistic family, and horror cinema would never be the same. Violent, confrontational, and shockingly realistic, director Tobe Hooper\u2019s THE TEXAS CHAIN SAW MASSACRE terrified audiences in a way never thought possible when it was unleashed on a politically and socially tumultuous America in 1974. Facing a storm of controversy, censorship, and outcry throughout its troubled release, this masterpiece of horror has stood the test of time to become a landmark motion picture and cultural milestone. Staff pick by Anthony",
-    "runtime": "83 min",
-    "director": "Tobe Hooper"
   },
   {
     "title": "Eyes Wide Shut",
@@ -6524,6 +5536,19 @@
     "runtime": "159 min",
     "director": "Stanley Kubrick",
     "city": "LA"
+  },
+  {
+    "title": "The Texas Chainsaw Massacre",
+    "date": "2026-12-05",
+    "time": "11:59 PM",
+    "format": "DCP",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591717~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+    "city": "NYC",
+    "description": "50 years ago, five youths on a weekend getaway in the Texas countryside fell prey to a butcher in a mask made of human skin and his cannibalistic family, and horror cinema would never be the same. Violent, confrontational, and shockingly realistic, director Tobe Hooper\u2019s THE TEXAS CHAIN SAW MASSACRE terrified audiences in a way never thought possible when it was unleashed on a politically and socially tumultuous America in 1974. Facing a storm of controversy, censorship, and outcry throughout its troubled release, this masterpiece of horror has stood the test of time to become a landmark motion picture and cultural milestone. Staff pick by Anthony",
+    "runtime": "83 min",
+    "director": "Tobe Hooper"
   },
   {
     "title": "The History of Concrete",
@@ -7085,6 +6110,19 @@
     "director": ""
   },
   {
+    "title": "Gremlins",
+    "date": "2026-12-06",
+    "time": "2:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-6-gremlins-family-matinee/",
+    "description": "You should know the rules by now: Don\u2019t expose them to bright light. Don\u2019t get them wet. And above all, don\u2019t feed them after midnight. So join Gizmo and all the monstrous Gremlins as they burst off the screen in the greatest small-town holiday adventure since It\u2019s A Wonderful Life ! This bonanza of proliferating pests is the beloved result of the remarkable union between director Joe Dante, writer Chris Columbus, and Steven Spielberg\u2019s Amblin Entertainment. Mixing Norman Rockwell sentimentality and anarchic vandalism, this Christmas-comedy-horror classic both lights up and destroys everything you love (and loathe) about the holidays.",
+    "runtime": "106 min",
+    "director": "Joe Dante",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-06",
     "time": "2:00 PM",
@@ -7135,19 +6173,6 @@
     "description": "",
     "runtime": "",
     "director": "Du\u0161an Tran\u010d\u00edk"
-  },
-  {
-    "title": "Gremlins",
-    "date": "2026-12-06",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-6-gremlins-family-matinee/",
-    "description": "You should know the rules by now: Don\u2019t expose them to bright light. Don\u2019t get them wet. And above all, don\u2019t feed them after midnight. So join Gizmo and all the monstrous Gremlins as they burst off the screen in the greatest small-town holiday adventure since It\u2019s A Wonderful Life ! This bonanza of proliferating pests is the beloved result of the remarkable union between director Joe Dante, writer Chris Columbus, and Steven Spielberg\u2019s Amblin Entertainment. Mixing Norman Rockwell sentimentality and anarchic vandalism, this Christmas-comedy-horror classic both lights up and destroys everything you love (and loathe) about the holidays.",
-    "runtime": "106 min",
-    "director": "Joe Dante",
-    "city": "LA"
   },
   {
     "title": "Daughters of the Dust",
@@ -7878,6 +6903,19 @@
     "director": "Tommy Wirkola"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-06",
+    "time": "6:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-6-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Nuisance Bear",
     "date": "2026-12-06",
     "time": "6:30 PM",
@@ -7902,19 +6940,6 @@
     "description": "",
     "runtime": "61 min",
     "director": ""
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-06",
-    "time": "6:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-6-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -9217,6 +8242,19 @@
     "director": "Tony Gilroy"
   },
   {
+    "title": "Benjamin Smoke",
+    "date": "2026-12-07",
+    "time": "5:55 PM",
+    "format": "DCP",
+    "venue": "Low Cinema",
+    "venue_short": "LowCinema",
+    "url": "https://lowcinema.com/checkout/17f5f3a4-5d1c-47ef-92bd-1f8d74e5017f/",
+    "city": "NYC",
+    "description": "Q&A to follow with Jem Cohen, Peter Sillen, Michael Ackerman moderated by John Wilson.",
+    "runtime": "73 min",
+    "director": "Jem Cohen and Peter Sillen"
+  },
+  {
     "title": "Minotaur",
     "date": "2026-12-07",
     "time": "6:00 PM",
@@ -9425,6 +8463,19 @@
     "director": "Mehrdad Oskouei, Soraya Akhlaghi"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-07",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-7-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-07",
     "time": "7:30 PM",
@@ -9461,19 +8512,6 @@
     "description": "FATHERLAND, 2026, Dir. Pawe\u0142 Pawlikowski, 82 Mins, MUBI, Poland/Germany/Italy/France",
     "runtime": "",
     "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-07",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-7-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -10774,6 +9812,19 @@
     "director": "Mehrdad Oskouei, Soraya Akhlaghi"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-08",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-8-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-08",
     "time": "7:30 PM",
@@ -10810,19 +9861,6 @@
     "description": "BUNKER, 2026, Dir. Florian Zeller, 126 Mins, Sony Pictures Classics, France/Spain",
     "runtime": "",
     "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-08",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-8-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -12126,6 +11164,19 @@
     "director": "Ingmar Bergman"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-09",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-9-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-09",
     "time": "7:30 PM",
@@ -12149,19 +11200,6 @@
     "description": "PROJECT HAIL MARY, 2026, Dir. Phil Lord and Christopher Miller, 156 Mins, Amazon, USA",
     "runtime": "",
     "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-09",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-9-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -13553,6 +12591,19 @@
     "director": ""
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-10",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-10-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-10",
     "time": "7:30 PM",
@@ -13590,19 +12641,6 @@
     "description": "Pink Palace presents this newly rediscovered queer gem for those of you who thought The Odyssey needed more beefcake muscle!  Originally released in 1990, the Belgian-Dutch film is a radically unconventional, non-narrative, and highly erotic reimagining of Homer\u2019s The Odyssey . Heavily inspired by t...",
     "runtime": "98 min",
     "director": "Eric de Kuyper"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-10",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-10-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "All of a Sudden",
@@ -14385,6 +13423,19 @@
     "director": "Jon Alpert & Keiko Tsuno"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-11",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-11-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-11",
     "time": "7:00 PM",
@@ -14434,19 +13485,6 @@
     "description": "Inspired by a true story, TIGHT LETTUCE is a dark comedy about Joel\u2019s steadfast love for his father, Bodo, who is battling an addiction to heroin and fentanyl. Despite Bodo\u2019s denial and the chaos his addiction brings, Joel documents his father\u2019s struggle, hoping to inspire change. As their bond deepens, Joel can choose to confront his father or cherish the time they have left together.",
     "runtime": "95 min",
     "director": "Harrison Houde",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-11",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-11-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -14710,19 +13748,6 @@
     "city": "LA"
   },
   {
-    "title": "The Thin Man",
-    "date": "2026-12-12",
-    "time": "10:00 AM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4386?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "Former detective Nick Charles and his wealthy wife Nora investigate a murder case, mostly for the fun of it.",
-    "runtime": "91 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "Cartoon Club (Holiday Edition)",
     "date": "2026-12-12",
     "time": "10:00 am",
@@ -14732,6 +13757,19 @@
     "url": "https://thenewbev.com/program/december-12-cartoon-club/",
     "description": "Calling all animation aficionados! Join us to celebrate the art and history of one of our favorite mediums with our Cartoon Club! Enjoy a feature-length assemblage of classic shorts, including rare gems unearthed from the vaults and other animated antics lovingly assembled from our large archive of film treasures.",
     "runtime": "",
+    "director": "",
+    "city": "LA"
+  },
+  {
+    "title": "The Thin Man",
+    "date": "2026-12-12",
+    "time": "10:00 AM",
+    "format": "35mm",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4386?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "Former detective Nick Charles and his wealthy wife Nora investigate a murder case, mostly for the fun of it.",
+    "runtime": "91 min",
     "director": "",
     "city": "LA"
   },
@@ -14879,6 +13917,19 @@
     "director": ""
   },
   {
+    "title": "Elf",
+    "date": "2026-12-12",
+    "time": "2:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-12-elf-family-matinee/",
+    "description": "Capture the yuletide spirit with a candy-coated holiday classic perfect for kids and adults! Will Ferrell delivers one of his best performances as Buddy the Elf, sweet natured & oversized, who travels from the North Pole to New York City on a quest to find where he belongs, unwrapping a hilarious series of adventures along the way, while finding love & family, and helping spread Christmas cheer. With stellar supporting turns from James Caan and Zooey Deschanel, plus memorable appearances by Peter Dinklage, Bob Newhart, and Ed Asner.",
+    "runtime": "97 min",
+    "director": "Jon Favreau",
+    "city": "LA"
+  },
+  {
     "title": "Wildwood",
     "date": "2026-12-12",
     "time": "2:00 pm",
@@ -14929,19 +13980,6 @@
     "description": "High school freshman Hodaka Morishima leaves his isolated island home and moves to Tokyo, but quickly finds himself in financial trouble. Living his days in isolation, he eventually lands a job writing for a shady occult magazine. Then one day, Hodaka meets Hina Amano, a bright and strong-willed you...",
     "runtime": "112 min",
     "director": "Makoto Shinkai"
-  },
-  {
-    "title": "Elf",
-    "date": "2026-12-12",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-12-elf-family-matinee/",
-    "description": "Capture the yuletide spirit with a candy-coated holiday classic perfect for kids and adults! Will Ferrell delivers one of his best performances as Buddy the Elf, sweet natured & oversized, who travels from the North Pole to New York City on a quest to find where he belongs, unwrapping a hilarious series of adventures along the way, while finding love & family, and helping spread Christmas cheer. With stellar supporting turns from James Caan and Zooey Deschanel, plus memorable appearances by Peter Dinklage, Bob Newhart, and Ed Asner.",
-    "runtime": "97 min",
-    "director": "Jon Favreau",
-    "city": "LA"
   },
   {
     "title": "Chronicle of Anna Magdalena Bach",
@@ -15230,6 +14268,19 @@
     "director": "Bob Clark"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-12",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-12-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-12",
     "time": "7:00 PM",
@@ -15293,19 +14344,6 @@
     "description": "",
     "runtime": "156 min",
     "director": ""
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-12",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-12-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "BEHEMOTH! / MICHAEL CLAYTON",
@@ -15724,6 +14762,19 @@
     "director": ""
   },
   {
+    "title": "Elf",
+    "date": "2026-12-13",
+    "time": "2:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-13-elf-family-matinee/",
+    "description": "Capture the yuletide spirit with a candy-coated holiday classic perfect for kids and adults! Will Ferrell delivers one of his best performances as Buddy the Elf, sweet natured & oversized, who travels from the North Pole to New York City on a quest to find where he belongs, unwrapping a hilarious series of adventures along the way, while finding love & family, and helping spread Christmas cheer. With stellar supporting turns from James Caan and Zooey Deschanel, plus memorable appearances by Peter Dinklage, Bob Newhart, and Ed Asner.",
+    "runtime": "97 min",
+    "director": "Jon Favreau",
+    "city": "LA"
+  },
+  {
     "title": "Kwaidan",
     "date": "2026-12-13",
     "time": "2:00 PM",
@@ -15787,19 +14838,6 @@
     "description": "After a sold-out premiere at the Rio Cinema in 2025, the short documentary celebrating the much-loved LONDISN16 was reworked and reborn as HOMEMADE. Since then, it has been handpicked by Rio Executive Director Rosie Greatorex for the cinema\u2019s 50th-anniversary programme and nominated for Best Short D...",
     "runtime": "36 min",
     "director": "Huxley Scott"
-  },
-  {
-    "title": "Elf",
-    "date": "2026-12-13",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-13-elf-family-matinee/",
-    "description": "Capture the yuletide spirit with a candy-coated holiday classic perfect for kids and adults! Will Ferrell delivers one of his best performances as Buddy the Elf, sweet natured & oversized, who travels from the North Pole to New York City on a quest to find where he belongs, unwrapping a hilarious series of adventures along the way, while finding love & family, and helping spread Christmas cheer. With stellar supporting turns from James Caan and Zooey Deschanel, plus memorable appearances by Peter Dinklage, Bob Newhart, and Ed Asner.",
-    "runtime": "97 min",
-    "director": "Jon Favreau",
-    "city": "LA"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -16125,6 +15163,19 @@
     "runtime": "144 min",
     "director": "Drew Goddard",
     "city": "LA"
+  },
+  {
+    "title": "An Evening with actor John Turturro + The Only Living Pickpocket in New York (18)",
+    "date": "2026-12-13",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/cinema",
+    "city": "London",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Empty Man",
@@ -16478,6 +15529,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-14",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-14-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-14",
     "time": "7:30 PM",
@@ -16514,19 +15578,6 @@
     "description": "An other-worldly story, set against the backdrop of Cold War era America circa 1962, where a mute janitor working at a lab falls in love with an amphibious man being held captive there and devises a plan to help him escape.",
     "runtime": "123 min",
     "director": "Guillermo del Toro",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-14",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-14-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -16829,19 +15880,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-    "date": "2026-12-15",
-    "time": "7:30 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4440?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
-    "runtime": "141 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "date": "2026-12-15",
     "time": "7:30 pm",
@@ -16852,6 +15890,19 @@
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
     "runtime": "141 min",
     "director": "David Fincher",
+    "city": "LA"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
+    "date": "2026-12-15",
+    "time": "7:30 PM",
+    "format": "35mm",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4440?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
+    "runtime": "141 min",
+    "director": "",
     "city": "LA"
   },
   {
@@ -17180,6 +16231,19 @@
     "director": ""
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-16",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-16-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-16",
     "time": "7:30 PM",
@@ -17203,19 +16267,6 @@
     "description": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
     "runtime": "160 min",
     "director": "Milo\u0161 Forman",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-16",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-16-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -17570,6 +16621,19 @@
     "director": "Ghassan Salhab"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-17",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-17-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-17",
     "time": "7:30 PM",
@@ -17607,19 +16671,6 @@
     "description": "Our Christmas film this year is the spellbinding festive tale of queer coded witchy love - Bell, Book and Candle starring Kim Novak and James Stewart. Presented in collaboration with Lobotomy Room.  It\u2019s Vertigo meets Bewitched!  Meet Gillan Holroyd, Greenwich Village's most seductive sorceress. Pow...",
     "runtime": "106 min",
     "director": "Richard Quine"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-17",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-17-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "The White Reindeer",
@@ -17804,19 +16855,6 @@
     "city": "LA"
   },
   {
-    "title": "Angel",
-    "date": "2026-12-18",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "91 min",
-    "director": ""
-  },
-  {
     "title": "The Shining",
     "date": "2026-12-18",
     "time": "2:00 pm",
@@ -17828,6 +16866,19 @@
     "runtime": "144 min",
     "director": "Stanley Kubrick",
     "city": "LA"
+  },
+  {
+    "title": "Angel",
+    "date": "2026-12-18",
+    "time": "2:00 PM",
+    "format": "DCP",
+    "venue": "ICA",
+    "venue_short": "ICA",
+    "url": "https://www.ica.art/films",
+    "city": "London",
+    "description": "",
+    "runtime": "91 min",
+    "director": ""
   },
   {
     "title": "Godzilla",
@@ -18155,6 +17206,19 @@
     "director": ""
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-18",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-18-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Coming to America",
     "date": "2026-12-18",
     "time": "7:00 pm",
@@ -18178,19 +17242,6 @@
     "description": "",
     "runtime": "97 min",
     "director": "Ernst Lubitsch",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-18",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-18-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -18480,19 +17531,6 @@
     "director": ""
   },
   {
-    "title": "New Year's Evil",
-    "date": "2026-12-18",
-    "time": "11:59 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4391?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
-    "runtime": "85 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "The Hateful Eight (Multiplex Version)",
     "date": "2026-12-18",
     "time": "11:59 pm",
@@ -18503,6 +17541,19 @@
     "description": "During a deadly snowstorm, a bounty hunter (Kurt Russell) rushes to bring his fugitive (Jennifer Jason Leigh) to justice. But losing their lead on the blizzard, they must seek refuge at Minnie\u2019s Haberdashery where the mysterious strangers inside may not be who they seem. Written & directed by Quentin Tarantino and co-starring a stunning ensemble of QT favorites and pitch-perfect additions to his troupe: Samuel L. Jackson, Walton Goggins, Demi\u00e1n Bichir, Tim Roth, Michael Madsen and Bruce Dern round out The Hateful Eight .",
     "runtime": "168 min",
     "director": "Quentin Tarantino",
+    "city": "LA"
+  },
+  {
+    "title": "New Year's Evil",
+    "date": "2026-12-18",
+    "time": "11:59 PM",
+    "format": "35mm",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4391?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
+    "runtime": "85 min",
+    "director": "",
     "city": "LA"
   },
   {
@@ -18727,6 +17778,19 @@
     "director": "Brian Henson"
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "date": "2026-12-19",
+    "time": "2:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-19-the-muppet-christmas-carol-family-matinee/",
+    "description": "Revisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he\u2019s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.",
+    "runtime": "86 min",
+    "director": "Brian Henson",
+    "city": "LA"
+  },
+  {
     "title": "St\u00e9venin: Two-Lane Blacktop",
     "date": "2026-12-19",
     "time": "2:00 PM",
@@ -18751,19 +17815,6 @@
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-19",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-19-the-muppet-christmas-carol-family-matinee/",
-    "description": "Revisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he\u2019s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.",
-    "runtime": "86 min",
-    "director": "Brian Henson",
-    "city": "LA"
   },
   {
     "title": "Dune: Part Three",
@@ -19182,6 +18233,19 @@
     "director": ""
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-19",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-19-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Married to the Mob",
     "date": "2026-12-19",
     "time": "7:00 pm",
@@ -19205,19 +18269,6 @@
     "description": "Academy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous\u2026 One of them is guilty. Which one is it?",
     "runtime": "111 min",
     "director": "Fran\u00e7ois Ozon",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-19-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -19520,19 +18571,6 @@
     "director": ""
   },
   {
-    "title": "New Year's Evil",
-    "date": "2026-12-19",
-    "time": "11:59 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4392?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
-    "runtime": "85 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "The Shining",
     "date": "2026-12-19",
     "time": "11:59 pm",
@@ -19543,6 +18581,19 @@
     "description": "All work and no play makes Jack a dull boy. Stanley Kubrick\u2019s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son\u2019s disturbing visions intensify, sanity will erode, and the gigantic lodge\u2019s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema\u2019s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.",
     "runtime": "144 min",
     "director": "Stanley Kubrick",
+    "city": "LA"
+  },
+  {
+    "title": "New Year's Evil",
+    "date": "2026-12-19",
+    "time": "11:59 PM",
+    "format": "35mm",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4392?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
+    "runtime": "85 min",
+    "director": "",
     "city": "LA"
   },
   {
@@ -20131,19 +19182,6 @@
     "director": ""
   },
   {
-    "title": "CIPR\u00cc & MARESCO PGM 2: (IN)HUMAN URGES",
-    "date": "2026-12-20",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62413",
-    "city": "NYC",
-    "description": "The body, in all its abominable candor, is one of the poetic pillars of Cipr\u00ec & Maresco\u2019s cinema. Tragically devoid of any female presence, their films frame with sardonic ridicule the violent loneliness of men. Undressed, both literally and metaphorically, the male body is the lone signifier of (in)human urges that are always frustrated, crudely demanded but never fulfilled. The appalling body and its unspeakable impulses are not so much filmed, but structure the vision and cinema of Cipr\u00ec & Maresco. The rubble they\u2019re filmed in is not mere background but an unflattering reflection of the human ruins they incarnate. In the cosmically pessimistic universe of Cipr\u00ec & Maresco, humanity is doomed, for even life already resembles death. A bitter laughter is the lapidary seal on this dejected, (post-)human landscape. [DANCE OF LIFE] Cinico TV, 1989-96, 1.5 min, video HUMANITY / L\u2019UOMO 1990, 3 min, video BEANS / PASTA E FAGIOLI 1992, 2.5 min, video [BURBS] Cinico TV, 1989-96, 4 min, video [PERFUME] Cinico TV, 1989-96, 2 min, video [LONELINESS & FRIENDSHIP] Cinico TV, 1989-96, 2.5 min, video [DICK\u2019S LIFE] Cinico TV, 1989-96, 4.5 min, video [CONDOM\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [DOG\u2019S LIFE] Cinico TV, 1989-96, 3.5 min, video [RAT\u2019S LIFE] Cinico TV, 1989-96, 3 min, video [WORM\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [LICE\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [TURD\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [INTERMISSION 3] Cinico TV, 1989-96, 1.5 min, video [PAVIGLIANITI POOPING] Cinico TV, 1989-96, 3 min, video [CRAPMAN] Cinico TV, 1989-96, 38 sec, video [TARZAN] Cinico TV, 1989-96, 2 min, video [THE HUNCHBACK OF PALERMO] Cinico TV, 1989-96, 3 min, video [SEX ED] Cinico TV, 1989-96, 3 min, video [PORN MAGAZINE] Cinico TV, 1989-96, 39 sec, video [SEX MANIAC] Cinico TV, 1989-96, 34 sec, video [THE RAPISTS] Cinico TV, 1989-96, 2.5 min, video [NEWSCAST] Cinico TV, 1989-96, 1 min, video [DESIGNER LOAFERS] Cinico TV, 1989-96, 31 sec, video [MAN ON SALE] Cinico TV, 1989-96, 2.5 min, video [SUICIDAL MAN] Cinico TV, 1989-96, 1 min, video [FUNERAL PARLOR] Cinico TV, 1989-96, 1.5 min, video [BEYOND DEATH] Cinico TV, 1989-96, 2 min, video Total running time: ca. 65 min.",
-    "runtime": "65 min",
-    "director": ""
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "date": "2026-12-20",
     "time": "6:30 pm",
@@ -20155,6 +19193,19 @@
     "runtime": "141 min",
     "director": "David Fincher",
     "city": "LA"
+  },
+  {
+    "title": "CIPR\u00cc & MARESCO PGM 2: (IN)HUMAN URGES",
+    "date": "2026-12-20",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "Anthology Film Archives",
+    "venue_short": "Anthology",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62413",
+    "city": "NYC",
+    "description": "The body, in all its abominable candor, is one of the poetic pillars of Cipr\u00ec & Maresco\u2019s cinema. Tragically devoid of any female presence, their films frame with sardonic ridicule the violent loneliness of men. Undressed, both literally and metaphorically, the male body is the lone signifier of (in)human urges that are always frustrated, crudely demanded but never fulfilled. The appalling body and its unspeakable impulses are not so much filmed, but structure the vision and cinema of Cipr\u00ec & Maresco. The rubble they\u2019re filmed in is not mere background but an unflattering reflection of the human ruins they incarnate. In the cosmically pessimistic universe of Cipr\u00ec & Maresco, humanity is doomed, for even life already resembles death. A bitter laughter is the lapidary seal on this dejected, (post-)human landscape. [DANCE OF LIFE] Cinico TV, 1989-96, 1.5 min, video HUMANITY / L\u2019UOMO 1990, 3 min, video BEANS / PASTA E FAGIOLI 1992, 2.5 min, video [BURBS] Cinico TV, 1989-96, 4 min, video [PERFUME] Cinico TV, 1989-96, 2 min, video [LONELINESS & FRIENDSHIP] Cinico TV, 1989-96, 2.5 min, video [DICK\u2019S LIFE] Cinico TV, 1989-96, 4.5 min, video [CONDOM\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [DOG\u2019S LIFE] Cinico TV, 1989-96, 3.5 min, video [RAT\u2019S LIFE] Cinico TV, 1989-96, 3 min, video [WORM\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [LICE\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [TURD\u2019S LIFE] Cinico TV, 1989-96, 2.5 min, video [INTERMISSION 3] Cinico TV, 1989-96, 1.5 min, video [PAVIGLIANITI POOPING] Cinico TV, 1989-96, 3 min, video [CRAPMAN] Cinico TV, 1989-96, 38 sec, video [TARZAN] Cinico TV, 1989-96, 2 min, video [THE HUNCHBACK OF PALERMO] Cinico TV, 1989-96, 3 min, video [SEX ED] Cinico TV, 1989-96, 3 min, video [PORN MAGAZINE] Cinico TV, 1989-96, 39 sec, video [SEX MANIAC] Cinico TV, 1989-96, 34 sec, video [THE RAPISTS] Cinico TV, 1989-96, 2.5 min, video [NEWSCAST] Cinico TV, 1989-96, 1 min, video [DESIGNER LOAFERS] Cinico TV, 1989-96, 31 sec, video [MAN ON SALE] Cinico TV, 1989-96, 2.5 min, video [SUICIDAL MAN] Cinico TV, 1989-96, 1 min, video [FUNERAL PARLOR] Cinico TV, 1989-96, 1.5 min, video [BEYOND DEATH] Cinico TV, 1989-96, 2 min, video Total running time: ca. 65 min.",
+    "runtime": "65 min",
+    "director": ""
   },
   {
     "title": "Yentl",
@@ -20755,6 +19806,19 @@
     "director": "Jonas Mekas"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-21",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-21-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Moonstruck",
     "date": "2026-12-21",
     "time": "7:30 pm",
@@ -20805,19 +19869,6 @@
     "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
     "runtime": "150 min",
     "director": "Denis Villeneuve"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-21",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-21-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "Avengers: Doomsday",
@@ -21262,6 +20313,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-22",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-22-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Dreamgirls",
     "date": "2026-12-22",
     "time": "7:30 pm",
@@ -21312,19 +20376,6 @@
     "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
     "runtime": "150 min",
     "director": "Denis Villeneuve"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-22",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-22-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "Avengers: Doomsday",
@@ -21795,6 +20846,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-23",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Female Trouble on 35mm",
     "date": "2026-12-23",
     "time": "7:30 pm",
@@ -21845,19 +20909,6 @@
     "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
     "runtime": "150 min",
     "director": "Denis Villeneuve"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-23",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-23-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
   },
   {
     "title": "Avengers: Doomsday",
@@ -22380,6 +21431,19 @@
     "director": "Frank Capra"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-24",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-24-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "BATMAN RETURNS",
     "date": "2026-12-24",
     "time": "7:00 PM",
@@ -22403,19 +21467,6 @@
     "description": "George Bailey has so many problems he is thinking about ending it all \u2013 and it\u2019s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn\u2019t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?",
     "runtime": "131 min",
     "director": "Frank Capra",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-24",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-24-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -22653,19 +21704,6 @@
     "director": ""
   },
   {
-    "title": "Bitter Christmas",
-    "date": "2026-12-25",
-    "time": "7:30 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5043991/",
-    "description": "May your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almod\u00f3var. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories.",
-    "runtime": "111 min",
-    "director": "Pedro Almod\u00f3var",
-    "city": "LA"
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "date": "2026-12-25",
     "time": "7:30 pm",
@@ -22676,6 +21714,19 @@
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
     "runtime": "141 min",
     "director": "David Fincher",
+    "city": "LA"
+  },
+  {
+    "title": "Bitter Christmas",
+    "date": "2026-12-25",
+    "time": "7:30 pm",
+    "format": "Digital",
+    "venue": "Vidiots Foundation",
+    "venue_short": "Vidiots",
+    "url": "https://vidiotsfoundation.org/purchase/5043991/",
+    "description": "May your holidays be as vibrant and heartfelt as this bittersweet gift of a film from maestro Pedro Almod\u00f3var. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest living legends of world cinema explores the limits of autofiction and stories within stories.",
+    "runtime": "111 min",
+    "director": "Pedro Almod\u00f3var",
     "city": "LA"
   },
   {
@@ -22822,19 +21873,6 @@
     "director": ""
   },
   {
-    "title": "On Her Majesty's Secret Service",
-    "date": "2026-12-26",
-    "time": "2:00 PM",
-    "format": "4K DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628426",
-    "city": "London",
-    "description": "Agent 007 (George Lazenby) and the adventurous Tracy Di Vicenzo (Diana Rigg) join forces to battle the evil SPECTRE organization in the treacherous Swiss Alps. But the group's powerful leader, Ernst Stavro Blofeld (Telly Savalas), is launching his most calamitous scheme yet: a germ warfare plot that could kill millions!",
-    "runtime": "135 min",
-    "director": "Peter R. Hunt"
-  },
-  {
     "title": "Gremlins 2: The New Batch",
     "date": "2026-12-26",
     "time": "2:00 pm",
@@ -22846,6 +21884,19 @@
     "runtime": "109 min",
     "director": "Joe Dante",
     "city": "LA"
+  },
+  {
+    "title": "On Her Majesty's Secret Service",
+    "date": "2026-12-26",
+    "time": "2:00 PM",
+    "format": "4K DCP",
+    "venue": "Prince Charles Cinema",
+    "venue_short": "PCC",
+    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628426",
+    "city": "London",
+    "description": "Agent 007 (George Lazenby) and the adventurous Tracy Di Vicenzo (Diana Rigg) join forces to battle the evil SPECTRE organization in the treacherous Swiss Alps. But the group's powerful leader, Ernst Stavro Blofeld (Telly Savalas), is launching his most calamitous scheme yet: a germ warfare plot that could kill millions!",
+    "runtime": "135 min",
+    "director": "Peter R. Hunt"
   },
   {
     "title": "The Holdovers",
@@ -23004,19 +22055,6 @@
     "city": "LA"
   },
   {
-    "title": "BATMAN: MASK OF THE PHANTASM",
-    "date": "2026-12-26",
-    "time": "7:00 PM",
-    "format": "35mm",
-    "venue": "Egyptian Theatre",
-    "venue_short": "Egyptian",
-    "url": "https://www.americancinematheque.com/now-showing/batman-mask-of-the-phantasm-12-26-2026/",
-    "description": "In this stylish animated film, Batman battles a dangerous new foe who is trying to frame the Dark Knight for the murder of a crime lord\u2013and who is mysteriously linked to Bruce Wayne\u2019s former girlfriend.",
-    "runtime": "76 min",
-    "director": "Boyd Kirkland, Frank Paur, Kevin Altieri",
-    "city": "LA"
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth",
     "date": "2026-12-26",
     "time": "7:00 pm",
@@ -23027,6 +22065,19 @@
     "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
     "runtime": "141 min",
     "director": "David Fincher",
+    "city": "LA"
+  },
+  {
+    "title": "BATMAN: MASK OF THE PHANTASM",
+    "date": "2026-12-26",
+    "time": "7:00 PM",
+    "format": "35mm",
+    "venue": "Egyptian Theatre",
+    "venue_short": "Egyptian",
+    "url": "https://www.americancinematheque.com/now-showing/batman-mask-of-the-phantasm-12-26-2026/",
+    "description": "In this stylish animated film, Batman battles a dangerous new foe who is trying to frame the Dark Knight for the murder of a crime lord\u2013and who is mysteriously linked to Bruce Wayne\u2019s former girlfriend.",
+    "runtime": "76 min",
+    "director": "Boyd Kirkland, Frank Paur, Kevin Altieri",
     "city": "LA"
   },
   {
@@ -23979,6 +23030,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-28",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-28-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Vidiots Hornyfest \u2013 Call Me by Your Name",
     "date": "2026-12-28",
     "time": "7:30 pm",
@@ -24001,19 +23065,6 @@
     "url": "https://studios.wearebraindead.com/purchase/1472260/",
     "description": "Police conduct a manhunt for the Zodiac Killer, a serial killer who terrorized the San Francisco Bay Area during the late 1960s and early 1970s, taunting police with letters, bloodstained clothing, and ciphers mailed to newspapers.",
     "runtime": "157 min",
-    "director": "David Fincher",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-28",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-28-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
     "director": "David Fincher",
     "city": "LA"
   },
@@ -24278,6 +23329,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-29",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-29-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Star Trek: First Contact",
     "date": "2026-12-29",
     "time": "7:30 pm",
@@ -24301,19 +23365,6 @@
     "description": "In 1950s London, renowned British dressmaker Reynolds Woodcock comes across Alma, a young, strong-willed woman, who soon becomes ever present in his life as his muse and lover.",
     "runtime": "130 min",
     "director": "Paul Thomas Anderson",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-29",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-29-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
     "city": "LA"
   },
   {
@@ -24564,6 +23615,19 @@
     "city": "LA"
   },
   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2026-12-30",
+    "time": "7:30 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-30-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
     "title": "Phantom Thread",
     "date": "2026-12-30",
     "time": "7:30 pm",
@@ -24586,19 +23650,6 @@
     "url": "https://studios.wearebraindead.com/purchase/1472263/",
     "description": "Mischief. Mayhem. Soap.",
     "runtime": "139 min",
-    "director": "David Fincher",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-30",
-    "time": "7:30 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-30-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
     "director": "David Fincher",
     "city": "LA"
   },
@@ -26520,7 +25571,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628673",
+    "url": "https://princecharlescinema.com/film/31617551/raise-the-red-lantern",
     "city": "London",
     "description": "Celebrating its 35th Anniversary. Raise the Red Lantern is about nineteen-year-old Songlian, a promising student whose family has been destroyed by her father\u2019s death, is forced to abandon her studies and marry into wealth, becoming the fourth and newest concubine of the aging, unseen Master Chen. Inside his walled estate, she discovers a household ruled by a merciless ritual: each night, red lanterns are lit outside the chambers of whichever wife the master chooses to visit, granting her privilege and status while the others are cast into cold irrelevance. Songlian is drawn into the orbit of her rivals, each shaped by years of fighting for the same scraps of attention. Determined at first to rise above the games, Songlian is gradually worn down by isolation and humiliation until she strikes back, trading secrets and favours to secure her place in Master Chen\u2019s hierarchy. As petty cruelty turns even more dire, Songlian is forced to confront what these desperate measures will cost her soul. \u201cAs visually striking as it is dramatically effective,\u201d Zhang Yimou\u2019s Academy Award-nominated and BAFTA-winning Raise the Red Lantern sumptuously captures 1920s China while \u201csubtly exploring the politics of power and control\u201d (Janet Maslin, The New York Times). One of international cinema\u2019s greatest stars of the era, Gong Li is \u201cnuanced and understated\u201d (Chicago Reader) as the stifled young woman forced into a repressive world of concubinage. Newly restored, the film stands as one of the defining works of Fifth Generation Chinese cinema and international film of the 1990s. The 4K restoration of Raise the Red Lantern was carried out by the Udine Far East Film Festival on the occasion of its 26th edition. The original image and sound negatives were used under the supervision of Director Zhang Yimou. The vintage positive copy, presented at the 1991 Venice International Film Festival and preserved at the Venice Biennale\u2019s Historical Archive of Contemporary Arts, was used for colour reference. The restoration was made in 2024 at L\u2019Immagine Ritrovata (Hong Kong \u2013 Bologna)",
     "runtime": "125 min",
