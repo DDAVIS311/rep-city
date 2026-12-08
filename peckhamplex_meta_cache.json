@@ -736,5 +736,17 @@
   "description": "Plot unknown",
   "runtime": "110 min",
   "format": ""
+ },
+ "https://www.peckhamplex.london/film/onslaught": {
+  "director": "Adam Wingard",
+  "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+  "runtime": "93 min",
+  "format": ""
+ },
+ "https://www.peckhamplex.london/film/i-see-buildings-fall-like-lightning": {
+  "director": "Clio Barnard",
+  "description": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach. I SEE BUILDINGS FALL LIKE LIGHTNING contains a sequence of flashing lights, which might affect viewers with photosensitive epilepsy",
+  "runtime": "109 min",
+  "format": ""
  }
 }
