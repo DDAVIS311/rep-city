@@ -1293,6 +1293,16 @@
 "director": "John Wilson",
 "runtime": "100 min"
 },
+"https://lowcinema.com/movie/the-lord-of-the-rings-the-fellowship-of-the-ring/": {
+"description": "A reluctant hobbit inherits a cursed ring and joins eight companions on a perilous quest to destroy it, then faces the object's corrupting influence alone when the fellowship fractures under pursuit and internal temptation.",
+"director": "Peter Jackson",
+"runtime": "178 min"
+},
+"https://lowcinema.com/movie/the-lord-of-the-rings-the-two-towers/": {
+"description": "While Frodo and Sam edge closer to Mordor with the help of the shifty Gollum, the divided fellowship makes a stand against Sauron's new ally, Saruman, and his hordes of Isengard.",
+"director": "Peter Jackson",
+"runtime": "179 min"
+},
 "https://lowcinema.com/movie/the-postman-always-rings-twice-1946/": {
 "description": "A married woman and a drifter fall in love and plot to murder her husband.",
 "director": "Tay Garnett",
@@ -4881,6 +4891,12 @@
 "director": "Yeon Sang-ho",
 "format": "DCP",
 "runtime": "122 min"
+},
+"https://www.ifccenter.com/films/coward/": {
+"description": "Thu Dec 17: Sneak preview + Q&A w/ director Lukas Dhont after 6:15 show! Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont\u2019s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+"director": "Lukas Dhont",
+"format": "",
+"runtime": "120 min"
 },
 "https://www.ifccenter.com/films/crimes-of-passion/": {
 "description": "Fashion designer Joanna Crane leads a double life. By night she is China Blue, a prostitute who\u2019s attracted the attention of a sexually frustrated private detective, and a psychopathic priest in possession of a murderous sex toy.",
