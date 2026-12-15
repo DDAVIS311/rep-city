@@ -952,5 +952,17 @@
   "description": "An experimental film on the legacy of collective struggle, through the lens of the 1972 night cleaners’ strike, and what life looks like post-protest.",
   "runtime": "90 min",
   "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-naza": {
+  "director": "Yuval Abraham, Rachel Szor",
+  "description": "Cloaked in darkness on the rooftops of Tel Aviv, Israeli journalist Yuval Abraham conducts shattering one-on-one interviews with Israeli soldiers and intelligence personnel.",
+  "runtime": "80 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/relaxed-screening-chao": {
+  "director": "Yasuhiro Aoki",
+  "description": "A whirlwind romance collide between a mermaid and a shy boy in a dazzling, near-future Shanghai. Bursting with neon colour and infectious energy.",
+  "runtime": "90 min",
+  "format": ""
  }
 }
