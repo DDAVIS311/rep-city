@@ -1418,6 +1418,11 @@
 "format": "35mm",
 "runtime": "139 min"
 },
+"https://metrograph.com/film/9999000109-the-damned/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
 "https://metrograph.com/film/9999000143-my-neighbor-totoro/": {
 "description": "",
 "director": "",
@@ -1710,6 +1715,11 @@
 "director": "",
 "runtime": ""
 },
+"https://metrograph.com/film/9999001280-wild-at-heart-4k-dcp/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
 "https://metrograph.com/film/9999001293-yi-yi/": {
 "description": "The last work of a master filmmaker who died far too young, the gentle, restrained, and terribly humane Yi Yi observes the interplay between three generations of an upper middle-class Taipei family. Comic when dealing in the foibles of its excellent ensemble cast and the mores of the urban bourgeoise, yet also possessed throughout by an air of unmistakable melancholy and lingering regret at missed opportunities, this feeling made all the deeper when one considers the great films Yang might still have produced. A work of epic length that avoids even a hint of bombast, dedicated instead to working its way into the hidden, niche spaces of everyday people\u2019s emotional lives, it\u2019s a film as rich and as sad as life itself. Part of Ji\u0101: Histories of Home",
 "director": "Edward Yang",
@@ -1723,6 +1733,11 @@
 "runtime": "83 min"
 },
 "https://metrograph.com/film/9999001436-a-clockwork-orange/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999001439-the-king-and-the-mockingbird/": {
 "description": "",
 "director": "",
 "runtime": ""
@@ -1900,12 +1915,22 @@
 "format": "35mm",
 "runtime": "134 min"
 },
+"https://metrograph.com/film/9999002279-written-on-the-wind/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
 "https://metrograph.com/film/9999002287-snowpiercer-35mm/": {
 "description": "",
 "director": "",
 "runtime": ""
 },
 "https://metrograph.com/film/9999002347-black-narcissus/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999002348-viridiana/": {
 "description": "",
 "director": "",
 "runtime": ""
@@ -1942,6 +1967,11 @@
 "runtime": "71 min"
 },
 "https://metrograph.com/film/9999002621-the-state-of-things/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999002623-vive-lamour/": {
 "description": "",
 "director": "",
 "runtime": ""
@@ -2065,6 +2095,11 @@
 "director": "",
 "runtime": ""
 },
+"https://metrograph.com/film/9999003349-the-godfather/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
 "https://metrograph.com/film/9999003350-the-godfather-part-ii/": {
 "description": "",
 "director": "",
@@ -2163,6 +2198,11 @@
 "director": "",
 "runtime": ""
 },
+"https://metrograph.com/film/9999003781-ran/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
 "https://metrograph.com/film/9999003788-sans-soleil/": {
 "description": "Marker's voyage through memory, history, and video games is a free-flow of images shot largely in Japan (a cat temple, sacred phalluses, horror movies, sleeping subway riders, an animatronic JFK), with detours to Guinea-Bissau, Iceland, and, for an extended homage to Vertigo, San Francisco. An alien travelog? The world\u2019s most profound home movie? There\u2019s nothing quite like it in the history of cinema. \u201cSome of Sans Soleil\u2019s trains carry dozing commuters, others travel to distant planets. The film itself moves like a ride through an ever-shifting landscape, shuttling between dreams and waking, here and there.\u201d \u2014Series curator Genevieve Yue Part of Trains: Local Routes",
 "director": "Chris Marker",
@@ -2184,6 +2224,11 @@
 "director": "Yeon Sang-ho",
 "format": "DCP",
 "runtime": "118 min"
+},
+"https://metrograph.com/film/9999003936-downtown-81-35mm/": {
+"description": "",
+"director": "",
+"runtime": ""
 },
 "https://metrograph.com/film/9999003939-the-double/": {
 "description": "Inspired by the Dostoyevsky novella of the same title, Ayoade\u2019s noir-inflected sophomore feature gives a dead game Jesse Eisenberg not one but two juicy parts as both a mousy, long-overlooked office drone, Simon James, and his new colleague, the cocksure and charismatic James Simon, who no one other than Simon seems to notice is in fact Simon\u2019s doppelg\u00e4nger, and who briskly sets about invading every aspect of Simon\u2019s life. The bleakly comic story of a man struggling to get the upper hand over himself, with Eisenberg, in his virtuoso double role, getting more than capable backup from a supporting cast that includes Mia Wasikowska, Wallace Shawn, and Cathy Moriarty. Part of The Office of Emptiness",
@@ -2292,6 +2337,11 @@
 "runtime": ""
 },
 "https://metrograph.com/film/9999004627-the-gold-rush/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999004742-raise-the-red-lantern/": {
 "description": "",
 "director": "",
 "runtime": ""
@@ -3271,6 +3321,46 @@
 "runtime": ""
 },
 "https://metrograph.com/film/9999005175-route-one-usa/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005176-basic/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005178-1900-part-1/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005179-1900-part-2/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005180-ace-presents-the-history-of-concrete/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005181-elena/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005182-loveless/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005183-paul-grimstad-presents-pink-floyd-the-wall/": {
+"description": "",
+"director": "",
+"runtime": ""
+},
+"https://metrograph.com/film/9999005184-the-banishment/": {
 "description": "",
 "director": "",
 "runtime": ""
