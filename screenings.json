@@ -3068,30 +3068,17 @@
     "director": "Jean Renoir"
   },
   {
-    "title": "ALL OF A SUDDEN",
+    "title": "THE PINK PANTHER",
     "date": "2026-12-14",
-    "time": "12:15 PM",
+    "time": "11:00 AM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/all-of-a-sudden",
+    "url": "https://filmforum.org/film/the-pink-panther-ffjr-2026",
     "city": "NYC",
-    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
-    "runtime": "196 min",
-    "director": ""
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-14",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
+    "description": "Sellers\u2019 English-mangling, incredibly maladroit Inspector Jacques Clouseau in his (and the series\u2019) debut, here in pursuit of his longtime nemesis, David Niven\u2019s suave thief \u201cThe Phantom\u201d (himself in pursuit of the eponymous priceless gem), whose partners in crime include princess Claudia Cardinale and Mrs. Clouseau, Capucine.",
+    "runtime": "115 min",
+    "director": "Blake Edwards"
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3109,7 +3096,7 @@
   {
     "title": "ACCIDENT",
     "date": "2026-12-14",
-    "time": "2:45 PM",
+    "time": "1:30 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
@@ -3118,6 +3105,19 @@
     "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
     "runtime": "105 min",
     "director": "Joseph Losey"
+  },
+  {
+    "title": "FATHERLAND",
+    "date": "2026-12-14",
+    "time": "1:30 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/fatherland",
+    "city": "NYC",
+    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
+    "runtime": "82 min",
+    "director": ""
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3146,6 +3146,32 @@
     "director": ""
   },
   {
+    "title": "ACCIDENT",
+    "date": "2026-12-14",
+    "time": "3:45 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/accident-2026",
+    "city": "NYC",
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
+  },
+  {
+    "title": "ALL OF A SUDDEN",
+    "date": "2026-12-14",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/all-of-a-sudden",
+    "city": "NYC",
+    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
+    "runtime": "196 min",
+    "director": ""
+  },
+  {
     "title": "Lola Mont\u00e8s",
     "date": "2026-12-14",
     "time": "4:00 PM",
@@ -3157,19 +3183,6 @@
     "description": "Lola Mont\u00e8s. 1955. France/West Germany. Directed by Max Ophuls. Screenplay by Ophuls, Annette Wademant. With Martine Carol, Peter Ustinov, Anton Walbrook. 2K digital restoration. In French, German, English; English subtitles. 116 min. In 2008, Max Ophuls\u2019s son, Marcel, praised the restoration of Lola Mont\u00e8s undertaken by Laurence Braunberger following the work of her father, Pierre. He welcomed the recovery of the film\u2019s original colors, format, and, above all, its remarkably innovative soundtrack. He described the restoration as a true resurrection, revealing the full originality and visionary power of his father\u2019s masterpiece. In a 1956 issue of Arts magazine, Max himself would observe, \u201cA producer once told me the life story of Lola Mont\u00e8s, and I was overcome by a wave of pity; pity for the poor Lola, pity for the director who would take on the job.[\u2026]Reading the papers, I was impressed by a series of events in the news that both directly and indirectly led me back to Lola Mont\u00e8s: Judy Garland\u2019s crises because of depression, Zsa Zsa Gabor\u2019s messy love affairs\u2014they made me reflect on the tragic and blazing speed of careers today, on the lack of \u2018stepping stones\u2019; I knew that Lola Mont\u00e8s had acted out her life story in a US theater, and that the show had been a flop: the facts represented were so numerous that people didn\u2019t believe them!....So, I was about to shoot my first film in color, which was also my first CinemaScope; this raised many issues: I looked continually at paintings by Brueghel, the great master....\u201d Jouet joyeux (Happy Toy). 1979. France. Directed by Walerian Borowczyk. DCP. No dialogue. 3 min. Best known for his erotic surrealism, the postwar Polish filmmaker Walerian Borowczyk (Blanche, Immoral Tales) got his start working on experimental animated films with Jan Lenica and Chris Marker and ultimately became an influence on Terry Gilliam, Jan \u0160vankmajer, and the Brothers Quay. His Jouet joyeux is a little jewel of a film, made in tribute to \u00c9mile Reynaud\u2019s praxinoscope and the other 19th-century optical toys and magic lanterns that gave birth to cinema.",
     "runtime": "116 min",
     "director": "Max Ophuls, Walerian Borowczyk"
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-14",
-    "time": "5:10 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3198,6 +3211,19 @@
     "director": "Luchino Visconti"
   },
   {
+    "title": "ACCIDENT",
+    "date": "2026-12-14",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/accident-2026",
+    "city": "NYC",
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
+  },
+  {
     "title": "Clarissa",
     "date": "2026-12-14",
     "time": "7:00 PM",
@@ -3222,19 +3248,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-14",
-    "time": "7:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
   },
   {
     "title": "ALL OF A SUDDEN",
@@ -3263,30 +3276,17 @@
     "director": ""
   },
   {
-    "title": "FATHERLAND",
+    "title": "ACCIDENT",
     "date": "2026-12-14",
-    "time": "8:30 PM",
+    "time": "8:15 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/fatherland",
+    "url": "https://filmforum.org/film/accident-2026",
     "city": "NYC",
-    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
-    "runtime": "82 min",
-    "director": ""
-  },
-  {
-    "title": "THE PINK PANTHER",
-    "date": "2026-12-15",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/the-pink-panther-ffjr-2026",
-    "city": "NYC",
-    "description": "Sellers\u2019 English-mangling, incredibly maladroit Inspector Jacques Clouseau in his (and the series\u2019) debut, here in pursuit of his longtime nemesis, David Niven\u2019s suave thief \u201cThe Phantom\u201d (himself in pursuit of the eponymous priceless gem), whose partners in crime include princess Claudia Cardinale and Mrs. Clouseau, Capucine.",
-    "runtime": "115 min",
-    "director": "Blake Edwards"
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3304,7 +3304,7 @@
   {
     "title": "ACCIDENT",
     "date": "2026-12-15",
-    "time": "1:30 PM",
+    "time": "1:00 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
@@ -3341,6 +3341,19 @@
     "director": ""
   },
   {
+    "title": "ACCIDENT",
+    "date": "2026-12-15",
+    "time": "3:30 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/accident-2026",
+    "city": "NYC",
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
+  },
+  {
     "title": "THE FRIEND'S HOUSE IS HERE",
     "date": "2026-12-15",
     "time": "3:30 PM",
@@ -3352,19 +3365,6 @@
     "description": "In Tehran\u2019s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life while confronting the ethical compromises and political pressures that increasingly shape their futures. Shot in secret but far removed from familiar portrayals of Iran, directors Ataei and Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
     "runtime": "96 min",
     "director": ""
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-15",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
   },
   {
     "title": "ALL OF A SUDDEN",
@@ -3419,17 +3419,17 @@
     "director": "Luchino Visconti"
   },
   {
-    "title": "ACCIDENT",
+    "title": "MADAME DUBARRY",
     "date": "2026-12-15",
     "time": "6:00 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
+    "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
     "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
+    "description": "\u201cThe film which put the German film industry on the map and consolidated Lubitsch\u2019s reputation as the foremost director of his time. His pointed, witty direction and his use of spectacle to heighten the emotional drama caused him to be dubbed a great \u2018humanizer\u2019 of history.\u201d \u2013 John Gillett A film from the holdings of the Friedrich-Wilhelm-Murnau-Stiftung in Wiesbaden.",
+    "runtime": "113 min",
+    "director": "Ernst Lubitsch"
   },
   {
     "title": "En rade (Sea Fever)",
@@ -3486,7 +3486,33 @@
   {
     "title": "ACCIDENT",
     "date": "2026-12-15",
-    "time": "8:15 PM",
+    "time": "8:30 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/accident-2026",
+    "city": "NYC",
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
+  },
+  {
+    "title": "ALL OF A SUDDEN",
+    "date": "2026-12-16",
+    "time": "12:15 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/all-of-a-sudden",
+    "city": "NYC",
+    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
+    "runtime": "196 min",
+    "director": ""
+  },
+  {
+    "title": "ACCIDENT",
+    "date": "2026-12-16",
+    "time": "12:30 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
@@ -3508,19 +3534,6 @@
     "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
     "runtime": "105 min",
     "director": ""
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-16",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
   },
   {
     "title": "Prime Time Film Screening: Crooklyn",
@@ -3549,17 +3562,17 @@
     "director": ""
   },
   {
-    "title": "FATHERLAND",
+    "title": "ACCIDENT",
     "date": "2026-12-16",
-    "time": "1:30 PM",
+    "time": "2:45 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/fatherland",
+    "url": "https://filmforum.org/film/accident-2026",
     "city": "NYC",
-    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
-    "runtime": "82 min",
-    "director": ""
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3573,19 +3586,6 @@
     "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
     "runtime": "105 min",
     "director": ""
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-16",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
   },
   {
     "title": "THE FRIEND'S HOUSE IS HERE",
@@ -3627,6 +3627,19 @@
     "director": ""
   },
   {
+    "title": "ACCIDENT",
+    "date": "2026-12-16",
+    "time": "5:10 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/accident-2026",
+    "city": "NYC",
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
+  },
+  {
     "title": "TO HOLD A MOUNTAIN",
     "date": "2026-12-16",
     "time": "5:30 PM",
@@ -3651,19 +3664,6 @@
     "description": "Philandering turn of the century Nietzschean Superman wannabe Giancarlo Giannini (70s comic star of Lina Wertm\u00fcller hits) ironically falls back in love with neglected wife Laura Antonelli when she becomes pregnant by another man \u2014 but then becomes insanely jealous of the child. Adapting Gabriele d\u2019Annunzio\u2019s steamy 1892 bestseller, Visconti directed his final film from a wheelchair, following two strokes and a broken leg, but remained as painstaking as ever, spending hours getting Antonelli\u2019s veil just so, and getting a bitingly effective performance from Summer of 42\u2019s Jennifer O\u2019Neill as the cast-off mistress. Screenplay by Visconti, Enrico Medioli and the legendary Suso Cecchi d\u2019Amico. This 4K restoration of L'INNOCENTE was conducted by Film Movement Classics in 2026 to celebrate the film\u2019s 50th anniversary. The film is presented in its original aspect ratio of 2.35:1. Black bars at the top and bottom of the screen are normal for this format. This new digital transfer was created in 4K resolution on an Arriscan film scanner from the original camera negative by Cinelab Service in Italy. Thousands of instances of dirt, debris, scratches, splices, and jitter were manually removed using Phoenix and color grading was performed shot by shot using Resolve Studio. The monaural soundtrack was remastered at 24-bit and all clicks, thumps, hum, and crackle were manually removed using isotope RX 8. All video and audio restoration was done at Heavenly Movie Corporation by Sebastian Alvarez del Castillo.",
     "runtime": "129 min",
     "director": "Luchino Visconti"
-  },
-  {
-    "title": "MADAME DUBARRY",
-    "date": "2026-12-16",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
-    "city": "NYC",
-    "description": "\u201cThe film which put the German film industry on the map and consolidated Lubitsch\u2019s reputation as the foremost director of his time. His pointed, witty direction and his use of spectacle to heighten the emotional drama caused him to be dubbed a great \u2018humanizer\u2019 of history.\u201d \u2013 John Gillett A film from the holdings of the Friedrich-Wilhelm-Murnau-Stiftung in Wiesbaden.",
-    "runtime": "113 min",
-    "director": "Ernst Lubitsch"
   },
   {
     "title": "Tire au Flanc (The Sad Sack)",
@@ -3692,17 +3692,17 @@
     "director": "James Gray"
   },
   {
-    "title": "ALL OF A SUDDEN",
+    "title": "ACCIDENT",
     "date": "2026-12-16",
-    "time": "7:45 PM",
+    "time": "7:30 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/all-of-a-sudden",
+    "url": "https://filmforum.org/film/accident-2026",
     "city": "NYC",
-    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
-    "runtime": "196 min",
-    "director": ""
+    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
+    "runtime": "105 min",
+    "director": "Joseph Losey"
   },
   {
     "title": "TO HOLD A MOUNTAIN",
@@ -3718,17 +3718,17 @@
     "director": ""
   },
   {
-    "title": "ACCIDENT",
+    "title": "FATHERLAND",
     "date": "2026-12-16",
     "time": "8:30 PM",
     "format": "DCP",
     "venue": "Film Forum",
     "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
+    "url": "https://filmforum.org/film/fatherland",
     "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
+    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
+    "runtime": "82 min",
+    "director": ""
   },
   {
     "title": "ALL OF A SUDDEN",
@@ -3780,6 +3780,19 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "FATHERLAND",
+    "date": "2026-12-17",
+    "time": "1:30 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/fatherland",
+    "city": "NYC",
+    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
+    "runtime": "82 min",
     "director": ""
   },
   {
@@ -3936,6 +3949,19 @@
     "city": "NYC",
     "description": "Make art. Meet people. Eat snacks. Explore ideas. Be yourself. MoMA Teens Open Art Space is pleased to announce monthly teen film screenings on Thursday evenings! Join us on Thursday, December 17 from 4:00 to 7:30 p.m. for a special screening of Clueless (1995). Cher Horowitz has the wardrobe, the social life, and the confidence to give anyone a makeover, but taking new student Tai under her wing shows Cher that matchmaking is trickier than it looks. A loose adaptation of Jane Austen\u2019s Emma, Clueless brings a classic story into the world of \u201990s Beverly Hills, with iconic outfits and unforgettable \u201cAs if!\u201d moments. Doors open at 4:00 p.m. for snacks and hanging out before the film starts promptly at 4:30 p.m. After the screening, stay for food, music, and a mock writers\u2019 room led by screenwriter Nialla LeBouef. Together, we\u2019ll explore adaptation: How can you take the characters, relationships, or big ideas from an existing story and make them your own? Open Art Space meets on Thursdays at MoMA\u2019s Lewis B. and Dorothy Cullman Education and Research Building, located at 4 West 54th Street, near Fifth Avenue. This program is free and open to all high school\u2013age participants. No previous art-making experience is necessary. Snacks, OMNY cards, and supplies will be provided. Register here. Email questions to momateens@moma.org or sign up for our newsletter. Nialla LeBouef is a screenwriter born and raised in Washington, DC, and based in New York. Her unwavering passion for cinema started early as a child and eventually led her to the Savannah College of Art and Design, where she minored in cinema studies and holds a BFA in film and television. Her first pilot, CHARITY HOSPITAL, introduced her to the world of writing for television and led to her first staffing job on CBS\u2019s EVIL. LeBouef\u2019s work on EVIL garnered a nomination for outstanding writing in the episodic drama category at the 2025 Writers Guild Awards. Apart from writing and watching horror films, LeBouef enjoys teaching others the basics of genre screenwriting, having lent her passion and knowledge to the MOMA Teens Film Club and Black Film Space. Her most recent feature can be found in Essence\u2019s January/February 2024 issue. Accessibility The Lewis B. and Dorothy Cullman Education and Research Building entrance has a power-assist door. Seating options include chairs with backs. Gallery stools, wheelchairs, and rollators are available by request at all Museum entrances on a first-come, first-served basis. Accessible and all-gender restrooms are located in the mezzanine level of the Lewis B. and Dorothy Cullman Education and Research Building. Guide dogs and other trained service animals are always welcome. American Sign Language (ASL) interpretation and live captioning (CART) are available for public programs upon request with two weeks\u2019 advance notice. MoMA will make every effort to provide accommodation for requests made with less than two weeks\u2019 notice. Please email momateens@moma.org or call (212) 333-6543 to make a request for these services.",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "ALL OF A SUDDEN",
+    "date": "2026-12-17",
+    "time": "7:45 PM",
+    "format": "DCP",
+    "venue": "Film Forum",
+    "venue_short": "FilmForum",
+    "url": "https://filmforum.org/film/all-of-a-sudden",
+    "city": "NYC",
+    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
+    "runtime": "196 min",
     "director": ""
   },
   {
@@ -4212,227 +4238,6 @@
     "director": ""
   },
   {
-    "title": "Saturday Morning Picture Club: The Muppet Christmas Carol",
-    "date": "2026-12-19",
-    "time": "10:15 AM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3249313.TcsSection_936",
-    "city": "London",
-    "description": "Join us from 10.15am for craft activities, before the film screening at 11am!  The Rio\u2019s beloved and historic Saturday Morning Picture Club is back for a special December screening! This month we\u2019re showing the laugh-out-loud festive favourite:  THE MUPPET CHRISTMAS CAROL, a magical musical adventur...",
-    "runtime": "85 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "\"Birds Anonymous\" / THUNDERBOLT AND LIGHTFOOT",
-    "date": "2026-12-19",
-    "time": "10:30 AM",
-    "format": "35mm",
-    "venue": "Los Feliz Theatre",
-    "venue_short": "LosFeliz",
-    "url": "https://www.americancinematheque.com/now-showing/thunderbolt-and-lightfoot-12-19-2026/",
-    "description": "Bridges was nominated for an Oscar for his role in this action-filled crime caper in which he plays Lightfoot, the na\u00efve sidekick to the veteran bank robber Thunderbolt. The two revisit an old crime site after losing the loot the first time and decide to retrieve the stash. But some of the original robbers have different plans and it soon becomes every man for himself\u2026",
-    "runtime": "115 min",
-    "director": "Michael Cimino",
-    "city": "LA"
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "date": "2026-12-19",
-    "time": "10:30 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593829~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tues Dec 15: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Weds Dec 16: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Thu Dec 17: Special introduction by Donna Reed\u2019s daughter, Mary Owen, and author Wendell Jamieson at 6:45! Fri Dec 18: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Our annual run of the holiday classic \u2014 chosen as one of Time Out New York\u2019 s \u201cNew York Essentials\u201d! Capra\u2019s paean to small-town values and the ordinary guy who does the right thing is a classic story of redemption and second chances, with James Stewart as a man who\u2019s come to the end of his rope one Christmas Eve and Donna Reed as the high-school sweetheart who became his wife. The supporting cast includes Lionel Barrymore, Beulah Bondi, Ward Bond and Gloria Grahame. IT\u2019S A WONDERFUL LIFE was the first release from Liberty Films, the pioneering independent label founded by Capra and fellow producer-directors William Wyler and George Stevens, and went on to become not just a perennial holiday favorite, but one of the most beloved of all American movies.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-19",
-    "time": "10:35 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593830~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tis the season for love, laughter and one of the most cherished stories of all time. Join Kermit the Frog, Miss Piggy and all the hilarious Muppets in this merry, magical version of Charles Dickens\u2019 classic tale. Michael Caine gives a performance that\u2019s anything but \u201cbah, humbug!\u201d as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge\u2019s eyes \u2014 and his heart \u2014 to the true meaning of Christmas. \u201cCaine\u2019s so right in the part, you can almost forgive his singing. Almost.\u201d \u2014 Empire",
-    "runtime": "85 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "Rose",
-    "date": "2026-12-19",
-    "time": "10:40 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593832~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "Possible Love",
-    "date": "2026-12-19",
-    "time": "10:45 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593831~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "",
-    "runtime": "164 min",
-    "director": "Lee Chang-dong"
-  },
-  {
-    "title": "Let's Keep This Conversation to a Minimum",
-    "date": "2026-12-19",
-    "time": "10:50 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593828~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "",
-    "runtime": "13 min",
-    "director": ""
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593018~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "A class of high schoolers travels to Pompeii to encounter ruins and bodies petrified by Vesuvius. As the force of youth meets a world frozen in time, their desires start to surface with unexpected intensity, leading them toward an irreversible fracture. \u201cA stunning coming-of-age story of young love and sexual tension.\u201d \u2013 The Guardian Additional showstimes for December 18-24 to be announced.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
-    "title": "ALL OF A SUDDEN",
-    "date": "2026-12-19",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/all-of-a-sudden",
-    "city": "NYC",
-    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
-    "runtime": "196 min",
-    "director": ""
-  },
-  {
-    "title": "Rose (Open Captioning)",
-    "date": "2026-12-19",
-    "time": "12:25 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593833~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-19",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
-  },
-  {
-    "title": "Naza",
-    "date": "2026-12-19",
-    "time": "12:35 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593835~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel\u2019s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them. We made this film out of a sense of obligation to use our position as Israeli filmmakers and journalists to examine the systems behind the mass killing of Palestinian civilians for which our country is responsible. While filming members of Israel\u2019s military on rooftops at night in Tel Aviv over the past three years, we found ourselves asking the very questions that were asked by our grandparents\u2019 generation and throughout the 20th century: how does one group of people allow the total dehumanization of another? What do the inner workings of such a system look like? Many of the revelations in the film were published almost immediately as we learned of them, in the months following the October 7th attacks, by The Guardian (one of NAZA \u2019s producers), in collaboration with reporting partners +972 Magazine and Local Call. The film lets us explore something deeper than we could in our investigative journalism alone: not only the words being said but also those that are not said, the silence. It is up to all of us to break that silence. \u2014 Yuval Abraham and Rachel Szor",
-    "runtime": "80 min",
-    "director": "Yuval Abraham, Rachel Szor"
-  },
-  {
-    "title": "TO HOLD A MOUNTAIN",
-    "date": "2026-12-19",
-    "time": "12:40 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/to-hold-a-mountain",
-    "city": "NYC",
-    "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
-    "runtime": "105 min",
-    "director": ""
-  },
-  {
-    "title": "William Greaves Documentary Shorts Program",
-    "date": "2026-12-19",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Los Feliz Theatre",
-    "venue_short": "LosFeliz",
-    "url": "https://www.americancinematheque.com/now-showing/william-greaves-documentary-shorts-program-12-19-2026/",
-    "description": "\u201cThe First World Festival of Negro Arts,\u201d 1966, Dir. William Greaves, 41 Min, Janus, USA",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "date": "2026-12-19",
-    "time": "1:15 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589480~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tues Dec 15: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Weds Dec 16: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Thu Dec 17: Special introduction by Donna Reed\u2019s daughter, Mary Owen, and author Wendell Jamieson at 6:45! Fri Dec 18: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Our annual run of the holiday classic \u2014 chosen as one of Time Out New York\u2019 s \u201cNew York Essentials\u201d! Capra\u2019s paean to small-town values and the ordinary guy who does the right thing is a classic story of redemption and second chances, with James Stewart as a man who\u2019s come to the end of his rope one Christmas Eve and Donna Reed as the high-school sweetheart who became his wife. The supporting cast includes Lionel Barrymore, Beulah Bondi, Ward Bond and Gloria Grahame. IT\u2019S A WONDERFUL LIFE was the first release from Liberty Films, the pioneering independent label founded by Capra and fellow producer-directors William Wyler and George Stevens, and went on to become not just a perennial holiday favorite, but one of the most beloved of all American movies.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
-    "title": "FATHERLAND",
-    "date": "2026-12-19",
-    "time": "1:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/fatherland",
-    "city": "NYC",
-    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
-    "runtime": "82 min",
-    "director": ""
-  },
-  {
-    "title": "THE MUPPET CHRISTMAS CAROL+ All Ages Crafts",
-    "date": "2026-12-19",
-    "time": "1:30 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3252391.TcsSection_936",
-    "city": "London",
-    "description": "The Muppet Christmas Carol plus a puppet-making seemed like too fun to keep just for kids, so we're adding in a screening for all of those young at heart and filled with Yuletide cheer. Kermit the Frog stars as Bob Cratchit, long-suffering clerk to the miserly Ebenezer Scrooge (a magnificently stone...",
-    "runtime": "85 min",
-    "director": "Brian Henson"
-  },
-  {
     "title": "Amours de minuit (The Lovers of Midnight)",
     "date": "2026-12-19",
     "time": "1:30 PM",
@@ -4446,110 +4251,6 @@
     "director": "Augusto Genina, Marc All\u00e9gret"
   },
   {
-    "title": "HEXED",
-    "date": "2026-12-19",
-    "time": "1:50 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3380569.TcsSection_1299",
-    "city": "London",
-    "description": "An impulsive and unconventional teenage girl named Billie Doe discovers secret magical abilities which, once unleashed, hurtle her out of suburbia and into a spectacle-filled journey through a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family myster...",
-    "runtime": "109 min",
-    "director": "Fawn Veerasunthorn & Jason Hand"
-  },
-  {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-19",
-    "time": "2:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-19-the-muppet-christmas-carol-family-matinee/",
-    "description": "Revisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he\u2019s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.",
-    "runtime": "86 min",
-    "director": "Brian Henson",
-    "city": "LA"
-  },
-  {
-    "title": "The Devils",
-    "date": "2026-12-19",
-    "time": "2:10 PM",
-    "format": "35mm",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593834~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "All screenings on a new 35mm print of the 4K restoration of the film. An enduring, singular masterpiece of cinema starring Academy Award-winner Vanessa Redgrave and Oliver Reed, KEN RUSSELL\u2019S THE DEVILS is a prescient epic of obsession and corruption \u2013 and a defining work of art from seminal filmmaker Ken Russell. Assembled from the original camera negative, this new 4K restoration presents Ken Russell\u2019s definitive vision of The Devils by referencing the edit he privately constructed in 2004. The film\u2019s sound has been remastered from original English Composite 35mm Mag Film, transferred at 96kHz, plus other original film elements in selected spots as needed. The Picture and Sound restoration was performed by Warner Bros. Post Production Creative Services, Water Tower Color, and Warner Bros. Sound.",
-    "runtime": "114 min",
-    "director": "Ken Russell"
-  },
-  {
-    "title": "Nuisance Bear",
-    "date": "2026-12-19",
-    "time": "2:35 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593839~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Sat Dec 5: Q&A w/ dirs. Gabriela Osio Vanden & Jack Weisman after 6:30 show! Winner of the U.S. Documentary Grand Jury Prize at the Sundance Film Festival and hailed by Werner Herzog as \u201ctruly groundbreaking\u201d, Nuisance Bear places viewers inside the world of a polar bear to deliver a cinematic pressure cooker and an urgent parable for our times. Filmmakers Gabriela Osio Vanden and Jack Weisman follow a polar bear in Churchill, Manitoba \u2014 the self-styled \u201cPolar Bear Capital of the World\u201d \u2014 forced to navigate tourists, wildlife officers and hunters as climate change pushes it into town. Guided by Inuit narrator Mike Tunalaaq Gibbons, whose perspective resists simplification, Nuisance Bear overturns the conventions of the nature documentary to ask: when a sacred predator is branded a \u201cnuisance,\u201d who truly belongs in this shared landscape? Opens Fri, Dec 4, additional showtimes to be announced.",
-    "runtime": "89 min",
-    "director": "Gabriela Osio Vanden, Jack Weisman"
-  },
-  {
-    "title": "Rose",
-    "date": "2026-12-19",
-    "time": "2:40 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593836~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "2:45 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593025~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "A class of high schoolers travels to Pompeii to encounter ruins and bodies petrified by Vesuvius. As the force of youth meets a world frozen in time, their desires start to surface with unexpected intensity, leading them toward an irreversible fracture. \u201cA stunning coming-of-age story of young love and sexual tension.\u201d \u2013 The Guardian Additional showstimes for December 18-24 to be announced.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-19",
-    "time": "2:45 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
-  },
-  {
-    "title": "TO HOLD A MOUNTAIN",
-    "date": "2026-12-19",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/to-hold-a-mountain",
-    "city": "NYC",
-    "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
-    "runtime": "105 min",
-    "director": ""
-  },
-  {
     "title": "Family Films: Bon App\u00e9tit!",
     "date": "2026-12-19",
     "time": "3:00 PM",
@@ -4560,84 +4261,6 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "La D\u00e9rive (The Drift)",
-    "date": "2026-12-19",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Academy Museum",
-    "venue_short": "Academy",
-    "url": "https://www.academymuseum.org/en/calendar",
-    "description": "",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "THE FRIEND'S HOUSE IS HERE",
-    "date": "2026-12-19",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/the-friends-house-is-here",
-    "city": "NYC",
-    "description": "In Tehran\u2019s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life while confronting the ethical compromises and political pressures that increasingly shape their futures. Shot in secret but far removed from familiar portrayals of Iran, directors Ataei and Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
-    "runtime": "96 min",
-    "director": ""
-  },
-  {
-    "title": "IT'S A WONDERFUL LIFE",
-    "date": "2026-12-19",
-    "time": "4:00 PM",
-    "format": "35mm",
-    "venue": "Los Feliz Theatre",
-    "venue_short": "LosFeliz",
-    "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-19-2026/",
-    "description": "George Bailey has so many problems he is thinking about ending it all \u2013 and it\u2019s Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence. Clarence then shows George what his town would have looked like if it hadn\u2019t been for all of his good deeds over the years. Will Clarence be able to convince George to return to his family and forget suicide?",
-    "runtime": "131 min",
-    "director": "Frank Capra",
-    "city": "LA"
-  },
-  {
-    "title": "THE MUPPET CHRISTMAS CAROL",
-    "date": "2026-12-19",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Aero Theatre",
-    "venue_short": "Aero",
-    "url": "https://www.americancinematheque.com/now-showing/the-muppet-christmas-carol-12-19-2026/",
-    "description": "The Muppets\u2019 rendition of Charles Dickens\u2019 classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge\u2019s eyes \u2014 and his heart \u2014 to the true meaning of Christmas.",
-    "runtime": "85 min",
-    "director": "Brian Henson",
-    "city": "LA"
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "date": "2026-12-19",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589481~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tues Dec 15: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Weds Dec 16: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Thu Dec 17: Special introduction by Donna Reed\u2019s daughter, Mary Owen, and author Wendell Jamieson at 6:45! Fri Dec 18: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Our annual run of the holiday classic \u2014 chosen as one of Time Out New York\u2019 s \u201cNew York Essentials\u201d! Capra\u2019s paean to small-town values and the ordinary guy who does the right thing is a classic story of redemption and second chances, with James Stewart as a man who\u2019s come to the end of his rope one Christmas Eve and Donna Reed as the high-school sweetheart who became his wife. The supporting cast includes Lionel Barrymore, Beulah Bondi, Ward Bond and Gloria Grahame. IT\u2019S A WONDERFUL LIFE was the first release from Liberty Films, the pioneering independent label founded by Capra and fellow producer-directors William Wyler and George Stevens, and went on to become not just a perennial holiday favorite, but one of the most beloved of all American movies.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
-    "title": "ALL OF A SUDDEN",
-    "date": "2026-12-19",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/all-of-a-sudden",
-    "city": "NYC",
-    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
-    "runtime": "196 min",
     "director": ""
   },
   {
@@ -4654,162 +4277,6 @@
     "director": "Christian-Jaque"
   },
   {
-    "title": "EC: GEORGE LANDOW, AKA OWEN LAND",
-    "date": "2026-12-19",
-    "time": "4:15 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62244",
-    "city": "NYC",
-    "description": "\u201cThe unique contribution of Land\u2019s work lies in the fusion of intellectual reason and, significantly, the humor that distances it from the supposedly \u2018boring\u2019 world of avant-garde film. Having explored the basic properties of the celluloid strip itself in early works such as FILM IN WHICH THERE APPEAR\u2026, his attention turned to the spectator in a series of \u2018literal\u2019 films that question the illusionary nature of cinema through the use of word play and visual ambiguity. His work often parodies experimental film itself by mimicking his contemporaries and mocking the solemn approach of film theorists and scholars.\u201d \u2013Mark Webber, TWO FILMS BY OWEN LAND FLEMING FALOON (1963, 6 min, 16mm) FILM IN WHICH THERE APPEAR EDGE LETTERING, SPROCKET HOLES, DIRT PARTICLES, ETC. (1965-66, 5 min, 16mm, silent) DIPLOTERATOLOGY (1967/78, 7 min, 16mm, silent) THE FILM THAT RISES TO THE SURFACE OF CLARIFIED BUTTER (1968, 9 min, 16mm) INSTITUTIONAL QUALITY (1969, 5 min, 16mm) REMEDIAL READING COMPREHENSION (1970, 5 min, 16mm) WHAT\u2019S WRONG WITH THIS PICTURE? (1972, 13 min, 16mm) THANK YOU JESUS FOR THE ETERNAL PRESENT (1973, 6 min, 16mm) A FILM OF THEIR 1973 SPRING TOUR COMMISSIONED BY CHRISTIAN WORLD LIBERATION FRONT OF BERKELEY, CALIFORNIA (1974, 11.5 min, 16mm) FILM IN WHICH\u2026, INSTITUTIONAL QUALITY, and FILM OF THEIR 1973 SPRING TOUR\u2026 have been preserved by Anthology Film Archives through the National Film Preservation Foundation\u2019s Avant-Garde Masters Grant program and The Film Foundation. Funding provided by the Hobson/Lucas Family Foundation. Total running time: ca. 70 min. CLICK HERE TO BOOK TICKETS NOW!",
-    "runtime": "70 min",
-    "director": ""
-  },
-  {
-    "title": "DUNE: PART 3",
-    "date": "2026-12-19",
-    "time": "4:15 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281038.TcsSection_936",
-    "city": "London",
-    "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "FILIPI\u00d1ANA",
-    "date": "2026-12-19",
-    "time": "4:25 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471837.TcsSection_1299",
-    "city": "London",
-    "description": "Isabel, a 17-year-old from the rural north of the Philippines, works at an elite country club outside Manila, lining up golf balls for powerful men. She wanders the immaculate grounds, observing members engaging in a complex dance with the doting and subservient staff. The deeper she journeys into i...",
-    "runtime": "101 min",
-    "director": "Rafael Manuel"
-  },
-  {
-    "title": "TheyDream",
-    "date": "2026-12-19",
-    "time": "4:30 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5007708/",
-    "description": "Director William D. Caballero and producer Erin Ploss-Campoamor in person at the December 14th screening!",
-    "runtime": "91 min",
-    "director": "William D. Caballero",
-    "city": "LA"
-  },
-  {
-    "title": "Josephine",
-    "date": "2026-12-19",
-    "time": "4:40 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593842~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Tatum and Chan) struggle with helping their daughter cope, while facing the moral responsibility of demanding justice in a world that\u2019s lost its innocence. Open Fri Nov 20, more showtimes to be announced.",
-    "runtime": "119 min",
-    "director": "Beth de Ara\u00fajo"
-  },
-  {
-    "title": "The History of Concrete",
-    "date": "2026-12-19",
-    "time": "4:45 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593837~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Fri, Sep 18: Q&A with dir. John Wilson, moderated by Edy Modica (actress, comedian, filmmaker), after 4:40 show! Fri, Sep 18: Q&A with dir. John Wilson, moderated by Rachel Kaly (comedian, writer, actor), after 7:15 show! Sun, Sep 20: Q&A with dir. John Wilson, moderated by Sarah Sherman after 2:10 show! Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet. After attending a workshop on how to write and sell a Hallmark movie, he attempts to apply the same formula to a documentary about concrete.",
-    "runtime": "101 min",
-    "director": "John Wilson"
-  },
-  {
-    "title": "Rose",
-    "date": "2026-12-19",
-    "time": "4:55 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593840~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-19",
-    "time": "5:10 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
-  },
-  {
-    "title": "TO HOLD A MOUNTAIN",
-    "date": "2026-12-19",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/to-hold-a-mountain",
-    "city": "NYC",
-    "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
-    "runtime": "105 min",
-    "director": ""
-  },
-  {
-    "title": "L'INNOCENTE",
-    "date": "2026-12-19",
-    "time": "5:45 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/linnocente",
-    "city": "NYC",
-    "description": "Philandering turn of the century Nietzschean Superman wannabe Giancarlo Giannini (70s comic star of Lina Wertm\u00fcller hits) ironically falls back in love with neglected wife Laura Antonelli when she becomes pregnant by another man \u2014 but then becomes insanely jealous of the child. Adapting Gabriele d\u2019Annunzio\u2019s steamy 1892 bestseller, Visconti directed his final film from a wheelchair, following two strokes and a broken leg, but remained as painstaking as ever, spending hours getting Antonelli\u2019s veil just so, and getting a bitingly effective performance from Summer of 42\u2019s Jennifer O\u2019Neill as the cast-off mistress. Screenplay by Visconti, Enrico Medioli and the legendary Suso Cecchi d\u2019Amico. This 4K restoration of L'INNOCENTE was conducted by Film Movement Classics in 2026 to celebrate the film\u2019s 50th anniversary. The film is presented in its original aspect ratio of 2.35:1. Black bars at the top and bottom of the screen are normal for this format. This new digital transfer was created in 4K resolution on an Arriscan film scanner from the original camera negative by Cinelab Service in Italy. Thousands of instances of dirt, debris, scratches, splices, and jitter were manually removed using Phoenix and color grading was performed shot by shot using Resolve Studio. The monaural soundtrack was remastered at 24-bit and all clicks, thumps, hum, and crackle were manually removed using isotope RX 8. All video and audio restoration was done at Heavenly Movie Corporation by Sebastian Alvarez del Castillo.",
-    "runtime": "129 min",
-    "director": "Luchino Visconti"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589587~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "A class of high schoolers travels to Pompeii to encounter ruins and bodies petrified by Vesuvius. As the force of youth meets a world frozen in time, their desires start to surface with unexpected intensity, leading them toward an irreversible fracture. \u201cA stunning coming-of-age story of young love and sexual tension.\u201d \u2013 The Guardian Additional showstimes for December 18-24 to be announced.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-19",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85635",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "The Sand Castle",
     "date": "2026-12-19",
     "time": "6:00 PM",
@@ -4820,45 +4287,6 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "EC: LAUREL AND HARDY: OUR RELATIONS",
-    "date": "2026-12-19",
-    "time": "6:15 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62246",
-    "city": "NYC",
-    "description": "\u201cStan Laurel and Oliver Hardy are the movies\u2019 greatest comic duo, the quintessential dumb and dumber odd couple. Though critically overshadowed by Chaplin, Keaton, and Lloyd, they were enormously popular, and proved a major influence on Abbott & Costello, Lucille Ball & Vivian Vance, and Jackie Gleason & Art Carney, not to mention Samuel Beckett (they were an inspiration for WAITING FOR GODOT), Roman Polanski (who paid homage to them in his existentialist short films FAT AND LEAN and TWO MEN AND A WARDROBE), and Ken Jacobs (whose ONTIC ANTICS deconstructs one of their films).\u201d \u2013David Mulkins Special thanks to Ken & Flo Jacobs. Harry Lachman OUR RELATIONS 1936, 73 min, 16mm \u201cAmong the finest features ever made by comedy legends Stan Laurel and Oliver Hardy, this delirious 1936 farce casts the duo in dual roles as both respectable family men and their hard-drinking sailor twins. When the brothers converge in the same city during a shore leave, a cascade of mistaken identities, misplaced suspicions, and escalating misunderstandings throws everyone into confusion.\u201d \u2013THE COLONIAL THEATRE",
-    "runtime": "73 min",
-    "director": ""
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "6:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85169",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "CIPR\u00cc & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
-    "date": "2026-12-19",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62415",
-    "city": "NYC",
-    "description": "In the \u201cCinico TV\u201d sketches and short films devoted to the Mafia and crime more generally, Cipr\u00ec & Maresco radically overturn the conventions of political and anti-Mafia cinema. Cosa Nostra does not appear as a mythical, mysterious, or invincible power, but as an ordinary and grotesque presence, immersed in the marginality of the bodies, landscapes, and characters that inhabit their Palermo. Mafia bosses, affiliates, and rituals are stripped of any aura of (anti-)heroism and returned to a dimension that is at once miserable and surreal, where violence coexists with emptiness, absurdity, and everyday degradation. Through silences, distorted dialogue, and pitch-black humor, Cipr\u00ec & Maresco dismantle the mythology surrounding the Mafia and reveal its banality as a form of power and oppression. [THE MAFIA MAKES US FREE] Cinico TV, 1989-96, 1.5 min, video [MAFIAMAN] Cinico TV, 1989-96, 2 min, video [MAFIATOUR] Cinico TV, 1989-96, 1.5 min, video [DEADMAN TALKING] Cinico TV, 1989-96, 1.5 min, video RICHETTO\u2019S FRIENDS / LORO DI PALERMO 1990, 13 min, video PASTA & POTATOES / PASTA E PATATE 1989, 4.5 min, video [THE GODFATHER] Cinico TV, 1989-96, 33 sec, video [CYNICAL NEWS] Cinico TV, 1989-96, 1 min, video THE ENLIGHTENED / ILLUMINATI 1990, 3 min, video [INTERMISSION 2] Cinico TV, 1989-96, 2 min, video DOG SHELTER / CANI 1992, 4.5 min, 35mm-to-digital HOLY MARY / SANTA MARIA 1991, 6 min, video GOOD FRIDAY / VENERD\u00cc SANTO 1992, 4 min, video EASTER SATURDAY / SABATO SANTO 1992, 2 min, video PROVIDENCE / LA PROVVIDENZA 1990, 2.5 min, video [DEATHBED] Cinico TV, 1989-96, 3.5 min, video [BURIED ALIVE] Cinico TV, 1989-96, 2.5 min, video GATTOPARDO WALTZ / IL GATTOPARVE 1995, 4.5 min, video NEVER / MAI 1989, 3.5 min, video [VINCER\u00d2] Cinico TV, 1989-96, 3.5 min, video Total running time: ca. 70 min.",
-    "runtime": "70 min",
     "director": ""
   },
   {
@@ -4873,565 +4301,6 @@
     "description": "Vingt-quatre heures de la vie d\u2019un clown (24 Hours in the Life of a Clown). 1946. France. Written and directed by Jean-Pierre Melville. With Louis Ma\u00efss, Beby, Melville. 2K digital restoration. In French; English subtitles. 18 min. Though it may seem an outlier in Jean-Pierre Melville\u2019s career of making films about resistance and betrayal (Bob le Flambeur, Le samourai, Army of Shadows), this debut comic short featuring his friend B\u00e9by, a famous French clown, has its roots in the director\u2019s lifelong love of circuses and music halls. And, owing perhaps to the black-market film stock on which it was shot in occupied France in 1942, it has the slightly sensational, slightly tawdry look of a Weegee crime photograph. Monsieur La Souris (Midnight in Paris). 1942. France. Directed by Georges Lacombe. Screenplay by Marcel Achard, based on a novel by Georges Simenon. With Raimu, Aim\u00e9 Clariond, Ren\u00e9 Bergeron. 2K digital restoration. In French; English subtitles. 90 min. Orson Welles once called him \u201cthe greatest one in the world.\u201d The legendary actor Raimu, best known for his work with Sacha Guitry and Marcel Pagnol, gives a sly, comical performance in this adaptation of a Georges Simenon crime novel, playing an eccentric old tramp (\u201cMr. Mouse\u201d) who amuses himself by outwitting the police in solving a crime involving a vanished corpse and a wallet stuffed with money. George Lacombe\u2019s Midnight in Paris offers a lighter spin on the crime genre that flourished in occupied France.",
     "runtime": "18 min",
     "director": "Jean-Pierre Melville, Georges Lacombe"
-  },
-  {
-    "title": "I SEE BUILDINGS FALL LIKE LIGHTNING",
-    "date": "2026-12-19",
-    "time": "6:35 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3471839.TcsSection_1299",
-    "city": "London",
-    "description": "Told through the alternating perspectives of five childhood friends from the same housing estate in Birmingham, it is a story about friendship, place, loss, addiction and the ways in which lives, minds, and bodies can be limited by material conditions; it also speaks powerfully to the ways in which ...",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "date": "2026-12-19",
-    "time": "6:45 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589482~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tues Dec 15: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Weds Dec 16: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Thu Dec 17: Special introduction by Donna Reed\u2019s daughter, Mary Owen, and author Wendell Jamieson at 6:45! Fri Dec 18: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Our annual run of the holiday classic \u2014 chosen as one of Time Out New York\u2019 s \u201cNew York Essentials\u201d! Capra\u2019s paean to small-town values and the ordinary guy who does the right thing is a classic story of redemption and second chances, with James Stewart as a man who\u2019s come to the end of his rope one Christmas Eve and Donna Reed as the high-school sweetheart who became his wife. The supporting cast includes Lionel Barrymore, Beulah Bondi, Ward Bond and Gloria Grahame. IT\u2019S A WONDERFUL LIFE was the first release from Liberty Films, the pioneering independent label founded by Capra and fellow producer-directors William Wyler and George Stevens, and went on to become not just a perennial holiday favorite, but one of the most beloved of all American movies.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
-    "title": "The Day She Returns",
-    "date": "2026-12-19",
-    "time": "6:45 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999005144-the-day-she-returns/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "date": "2026-12-19",
-    "time": "7:00 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-19-the-further-mis-adventures-of-cliff-booth/",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
-    "runtime": "141 min",
-    "director": "David Fincher",
-    "city": "LA"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-    "date": "2026-12-19",
-    "time": "7:00 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4455?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
-    "runtime": "141 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "8 WOMEN",
-    "date": "2026-12-19",
-    "time": "7:00 PM",
-    "format": "35mm",
-    "venue": "Los Feliz Theatre",
-    "venue_short": "LosFeliz",
-    "url": "https://www.americancinematheque.com/now-showing/8-women-12-19-2026/",
-    "description": "Academy Award nominee Catherine Deneuve, Isabelle Huppert and Fanny Ardant star in this outrageous mystery about a wealthy industrialist who has been found murdered in his home while his family gathers for the holiday season. The house is isolated in a snow storm and the phone lines have been cut. Eight women are his potential murderers: His calculating wife, his two mischievous daughters, his meddling mother-in-law, his neurotic sister-in-law, his sexy sister, the faithful family cook and the sultry new maid. Each woman is a suspect. Each has a motive. Beautiful, tempestuous, intelligent, sensual and dangerous\u2026 One of them is guilty. Which one is it?",
-    "runtime": "111 min",
-    "director": "Fran\u00e7ois Ozon",
-    "city": "LA"
-  },
-  {
-    "title": "The Devils",
-    "date": "2026-12-19",
-    "time": "7:10 PM",
-    "format": "35mm",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593841~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "All screenings on a new 35mm print of the 4K restoration of the film. An enduring, singular masterpiece of cinema starring Academy Award-winner Vanessa Redgrave and Oliver Reed, KEN RUSSELL\u2019S THE DEVILS is a prescient epic of obsession and corruption \u2013 and a defining work of art from seminal filmmaker Ken Russell. Assembled from the original camera negative, this new 4K restoration presents Ken Russell\u2019s definitive vision of The Devils by referencing the edit he privately constructed in 2004. The film\u2019s sound has been remastered from original English Composite 35mm Mag Film, transferred at 96kHz, plus other original film elements in selected spots as needed. The Picture and Sound restoration was performed by Warner Bros. Post Production Creative Services, Water Tower Color, and Warner Bros. Sound.",
-    "runtime": "114 min",
-    "director": "Ken Russell"
-  },
-  {
-    "title": "Rose",
-    "date": "2026-12-19",
-    "time": "7:15 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593844~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "Orfeo",
-    "date": "2026-12-19",
-    "time": "7:20 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5007706/",
-    "description": "Hold onto your eyeballs, because our microcinema is heading into the jaw-dropping depths of the underworld with this phenomenally creative and dazzling interpretation of the ancient myth of Orpheus. Fans of David Lynch, Dario Argento, and Jan \u0160vankmajer will swoon over this gorgeous dark mystical dream of a film. Shot entirely on 16mm film with all practical effects and an artistry and romance that will make your heart sing, you don\u2019t want to miss this timeless treasure in the theater! Since he was a child, Orpheus has imagined stories about an abandoned villa across the street from his house. A solitary and visionary pianist, during an evening at the Polypus \u2014 the club where he plays \u2014 he meets Eura\u2019s gaze. An unconditional love blossoms between them, but she\u2019s concealing a secret. Then she disappears. One evening, Orpheus sees her enter a small door on Via Saterna, in front of the villa. He follows her. Before the threshold, he encounters the Green Man, an enigmatic figure who seems to know the mysteries of that passageway. Once through the door, Orpheus enters a visionary afterlife.",
-    "runtime": "74 min",
-    "director": "Virgilio Villoresi",
-    "city": "LA"
-  },
-  {
-    "title": "The History of Concrete",
-    "date": "2026-12-19",
-    "time": "7:20 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593846~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Fri, Sep 18: Q&A with dir. John Wilson, moderated by Edy Modica (actress, comedian, filmmaker), after 4:40 show! Fri, Sep 18: Q&A with dir. John Wilson, moderated by Rachel Kaly (comedian, writer, actor), after 7:15 show! Sun, Sep 20: Q&A with dir. John Wilson, moderated by Sarah Sherman after 2:10 show! Following the finale of his TV show, filmmaker John Wilson searches for a new creative outlet. After attending a workshop on how to write and sell a Hallmark movie, he attempts to apply the same formula to a documentary about concrete.",
-    "runtime": "101 min",
-    "director": "John Wilson"
-  },
-  {
-    "title": "EYES WIDE SHUT",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "format": "35mm",
-    "venue": "Aero Theatre",
-    "venue_short": "Aero",
-    "url": "https://www.americancinematheque.com/now-showing/eyes-wide-shut-12-19-2026/",
-    "description": "Stanley Kubrick\u2019s daring last film is a bracing psychosexual journey, a riveting suspense tale and a career milestone for stars Tom Cruise and Nicole Kidman. At a Christmas party hosted by wealthy, unconventional Victor Ziegler, provocative advances and innocent flirtations arouse suspicion as high-society physician Dr. William Harford and his sexy wife, Alice watch each other from a distance. Alone later, this seemingly perfect couple confront their intimate sexual fantasies \u2014 which don\u2019t include each other. Caught between reality and illusion, jealousy and obsession, William struggles with his inner urges. Will he act on his erotic fantasies or keep them hidden deep inside? Sometimes a man can see more clearly with his EYES WIDE SHUT.",
-    "runtime": "159 min",
-    "director": "Stanley Kubrick",
-    "city": "LA"
-  },
-  {
-    "title": "ACCIDENT",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/accident-2026",
-    "city": "NYC",
-    "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
-    "runtime": "105 min",
-    "director": "Joseph Losey"
-  },
-  {
-    "title": "Hail Mary preceded by The Book of Mary",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31579",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "DUNE: PART 3",
-    "date": "2026-12-19",
-    "time": "7:40 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3281040.TcsSection_936",
-    "city": "London",
-    "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "ALL OF A SUDDEN",
-    "date": "2026-12-19",
-    "time": "7:45 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/all-of-a-sudden",
-    "city": "NYC",
-    "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
-    "runtime": "196 min",
-    "director": ""
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-19",
-    "time": "7:45 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85608",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "TO HOLD A MOUNTAIN",
-    "date": "2026-12-19",
-    "time": "7:50 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/to-hold-a-mountain",
-    "city": "NYC",
-    "description": "The highlands of Montenegro are the breathtaking setting for this story of mother Gara and teenage daughter Nada, who tend to sheep and cows, gather herbs, and make cheese every summer. The Sinjajevina plateau is a remote, sacred, ancestral pasture, yet the modern world intrudes in the form of an incongruous government plan to install a NATO military shooting range there. Filming over seven years, co-directors Tutorov and Glomazi\u0107 vividly capture the indefatigable efforts of Gara to cultivate support from her neighbors to guard the land that benefits them all, as Nada learns hard truths about her family\u2019s history.",
-    "runtime": "105 min",
-    "director": ""
-  },
-  {
-    "title": "Ghost Story",
-    "date": "2026-12-19",
-    "time": "8:00 PM",
-    "format": "DVD",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4399?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "",
-    "runtime": "92 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "EC: L\u00c9GER & MURPHY / PICABIA & CLAIR / MAN RAY & DUCHAMP",
-    "date": "2026-12-19",
-    "time": "8:15 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62247",
-    "city": "NYC",
-    "description": "Fernand L\u00e9ger & Dudley Murphy BALLET M\u00c9CANIQUE (1924, 19 min, 35mm, silent. Preserved by Anthology Film Archives.) \u201cThe two fundamental works of the graphic cinema from the 1920s made without animation were Fernand L\u00e9ger\u2019s BALLET M\u00c9CANIQUE and Marcel Duchamp\u2019s ANEMIC CINEMA. By extending a metaphor from several of his paintings into film, L\u00e9ger compared a universe of human actions and everyday objects to the functions of a machine.\u201d \u2013P. Adams Sitney, VISIONARY FILM Ren\u00e9 Clair & Francis Picabia ENTR\u2019ACTE (1924, 22 min, 35mm) One of the indisputable masterpieces of Dada cinema, ENTR\u2019ACTE was created, as its title suggests, to function as a diversion in between the two acts of Francis Picabia and Erik Satie\u2019s avant-garde ballet REL\u00c2CHE. Man Ray LE RETOUR \u00c0 LA RAISON (1923, 2 min, 16mm, silent) \u00c9TOILE DE MER (1927, 13 min, 16mm, silent) EMAK BAKIA (1927, 18 min, 35mm, silent) \u201cAll the films I have made have been improvisations. I did not write scenarios. It was automatic cinema. I worked alone. My intention was to set in motion the compositions I made in photography. As for the camera, I use it to capture something I do not want to paint. But I am not interested in producing \u2018beautiful photography\u2019 for the cinema.\u201d \u2013Man Ray, \u201cAll the Films I Have Made\u201d (1965) Marcel Duchamp & Man Ray ANEMIC CINEMA (1926, 7 min, 35mm, silent) \u201cDuchamp alternates head-on views of his illusion-producing roto-reliefs with similarly turned discs of words, elaborate French puns printed spirally, creating a fluctuation of illusory depth within a very narrow spectrum (from the slightly convex or slightly concave illusions) to the flat readings. In this, his only film, Duchamp typically crystallized the significance of the graphic film.\u201d \u2013P. Adams Sitney, VISIONARY FILM Total running time: ca. 85 min. CLICK HERE TO BOOK TICKETS NOW!",
-    "runtime": "85 min",
-    "director": ""
-  },
-  {
-    "title": "The Lord of the Rings: The Return of the King",
-    "date": "2026-12-19",
-    "time": "8:20 PM",
-    "format": "DCP",
-    "venue": "Low Cinema",
-    "venue_short": "LowCinema",
-    "url": "https://lowcinema.com/checkout/6246dcaf-3f78-4d06-8092-634e31c80c01/",
-    "city": "NYC",
-    "description": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
-    "runtime": "201 min",
-    "director": "Peter Jackson"
-  },
-  {
-    "title": "In Which Annie Gives It Those Ones",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Academy Museum",
-    "venue_short": "Academy",
-    "url": "https://www.academymuseum.org/en/calendar",
-    "description": "",
-    "runtime": "",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "FATHERLAND",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Film Forum",
-    "venue_short": "FilmForum",
-    "url": "https://filmforum.org/film/fatherland",
-    "city": "NYC",
-    "description": "From the director of IDA and COLD WAR: FATHERLAND follows Nobel Prize-winning author Thomas Mann (Hanns Zischler, KINGS OF THE ROAD) and his actress daughter Erika (Sandra H\u00fcller, ANATOMY OF A FALL) as they drive across a war-ravaged 1949 Germany. Returning home after years of exile in the U.S. and exuding a superhuman gravitas, Mann finds the Germany he knew to be gone, replaced by a country with contradictory ideologies. Erika, who acts as his travel coordinator and translator, strives to pierce his detached persona while quietly struggling with a family tragedy.",
-    "runtime": "82 min",
-    "director": ""
-  },
-  {
-    "title": "CIPR\u00cc & MARESCO PGM 4: WITH(OUT) FREEDOM",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Anthology Film Archives",
-    "venue_short": "Anthology",
-    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62418",
-    "city": "NYC",
-    "description": "For all the pessimism and cynicism that animates the cinema of Cipr\u00ec & Maresco, there is a visionary tension that prevents the lights from going off completely: a glimmer of hopeless and resplendent defiance (Carmelo Bene saw in their films \u201cthe grandiosity of the sacred\u201d). Their very art and sarcastic genius are an implicit counterpoint to the existential despair that haunts their films. Informed by an eclectic array of cultural influences, there is a vital force that invigorates every frame, a ludic folly that catches the spectators off guard and floods them with amazement. [SPRING JUMPING] Cinico TV, 1989-96, 1 min, video [ROCCO DOG] Cinico TV, 1989-96, 2 min, video [GODSENT MEAL] Cinico TV, 1989-96, 28 sec, video [TIRED TIRONE] Cinico TV, 1989-96, 4 min, video [FOUR AGAINST A WALL] Cinico TV, 1989-96, 1 min, video [DANCING IN FRONT OF A WALL] Cinico TV, 1989-96, 2.5 min, video [PASSING IN FRONT OF A WALL] Cinico TV, 1989-96, 1.5 min, video [CARLO GIORDANO\u2019S SQUALID ADVENTURES] Cinico TV, 1989-96, 10 sec, video [CARLO GIORDANO\u2019S SQUALID JOKES] Cinico TV, 1989-96, 17 sec, video [CARLO GIORDANO\u2019S SQUALID EXPERIMENTS 1] Cinico TV, 1989-96, 23 sec, video [CARLO GIORDANO\u2019S SQUALID EXPERIMENTS 2] Cinico TV, 1989-96, 20 sec, video [CARLO GIORDANO\u2019S SQUALID EXPERIMENTS 3] Cinico TV, 1989-96, 20 sec, video EASTER SUNDAY / DOMENICA DI RESURREZIONE 1992, 1.5 min, video [CARLO GIORDANO\u2019S FAKE STORIES 1] Cinico TV, 1989-96, 20 sec, video [CARLO GIORDANO\u2019S FAKE STORIES 2] Cinico TV, 1989-96, 4 min, video [ZIP] Cinico TV, 1989-96, 12 sec, video [THE RIDDLE] Cinico TV, 1989-96, 4.5 min, video [LICE] Cinico TV, 1989-96, 2 min, video [THE PILOS] Cinico TV, 1989-96, 2 min, video [BEETHOVEN] Cinico TV, 1989-96, 39 sec, video [VIOLONCELLO] Cinico TV, 1989-96, 1 min, video [LONELINESS WALTZ] Cinico TV, 1989-96, 1.5 min, video [BED-RIDDEN FLAMENCO] Cinico TV, 1989-96, 1 min, video [THE SPIT] Cinico TV, 1989-96, 1 min, video GOOD-BYE OR SEE YOU / ADDIO O ARRIVEDERCI 1991, 4 min, video [PRINCE NATALE LAURIA] Cinico TV, 1989-96, 2.5 min, video [DRUMS] Cinico TV, 1989-96, 2 min, video [JAZZ IN A FIELD] Cinico TV, 1989-96, 2.5 min, video [PAVIGLIANITI & THE FLY] Cinico TV, 1989-96, 3.5 min, video [MEDLEY PAVIGLIANITI + JAZZ] Cinico TV, 1989-96, 2.5 min, video [PAVIGLIANITI SINGING] Cinico TV, 1989-96, 3.5 min, video [CHANT OF SEDUCTION] Cinico TV, 1989-96, 2.5 min, video K. 1996, 12 min, video Total running time: ca. 75 min.",
-    "runtime": "75 min",
-    "director": ""
-  },
-  {
-    "title": "Rewind & Play",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31582",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-19",
-    "time": "8:45 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85636",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "MINOTAUR",
-    "date": "2026-12-19",
-    "time": "8:50 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3380584.TcsSection_1299",
-    "city": "London",
-    "description": "Intrigue, corruption, betrayal: the walls of the maze are closing in. C orporate executive Gleb finds himself under siege on all fronts. At home, he is haunted by suspicions that his wife is unfaithful. At work, he contends with the official demand to draft employees for the war in Ukraine. Desperat...",
-    "runtime": "142 min",
-    "director": "Andrey Zvyagintsev"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "9:15 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589588~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "A class of high schoolers travels to Pompeii to encounter ruins and bodies petrified by Vesuvius. As the force of youth meets a world frozen in time, their desires start to surface with unexpected intensity, leading them toward an irreversible fracture. \u201cA stunning coming-of-age story of young love and sexual tension.\u201d \u2013 The Guardian Additional showstimes for December 18-24 to be announced.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-19",
-    "time": "9:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85170",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Orfeo",
-    "date": "2026-12-19",
-    "time": "9:30 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5007705/",
-    "description": "Hold onto your eyeballs, because our microcinema is heading into the jaw-dropping depths of the underworld with this phenomenally creative and dazzling interpretation of the ancient myth of Orpheus. Fans of David Lynch, Dario Argento, and Jan \u0160vankmajer will swoon over this gorgeous dark mystical dream of a film. Shot entirely on 16mm film with all practical effects and an artistry and romance that will make your heart sing, you don\u2019t want to miss this timeless treasure in the theater! Since he was a child, Orpheus has imagined stories about an abandoned villa across the street from his house. A solitary and visionary pianist, during an evening at the Polypus \u2014 the club where he plays \u2014 he meets Eura\u2019s gaze. An unconditional love blossoms between them, but she\u2019s concealing a secret. Then she disappears. One evening, Orpheus sees her enter a small door on Via Saterna, in front of the villa. He follows her. Before the threshold, he encounters the Green Man, an enigmatic figure who seems to know the mysteries of that passageway. Once through the door, Orpheus enters a visionary afterlife.",
-    "runtime": "74 min",
-    "director": "Virgilio Villoresi",
-    "city": "LA"
-  },
-  {
-    "title": "It's a Wonderful Life",
-    "date": "2026-12-19",
-    "time": "9:30 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593843~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Tues Dec 15: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Weds Dec 16: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Thu Dec 17: Special introduction by Donna Reed\u2019s daughter, Mary Owen, and author Wendell Jamieson at 6:45! Fri Dec 18: Special introduction by Donna Reed\u2019s daughter, Mary Owen at 6:45! Our annual run of the holiday classic \u2014 chosen as one of Time Out New York\u2019 s \u201cNew York Essentials\u201d! Capra\u2019s paean to small-town values and the ordinary guy who does the right thing is a classic story of redemption and second chances, with James Stewart as a man who\u2019s come to the end of his rope one Christmas Eve and Donna Reed as the high-school sweetheart who became his wife. The supporting cast includes Lionel Barrymore, Beulah Bondi, Ward Bond and Gloria Grahame. IT\u2019S A WONDERFUL LIFE was the first release from Liberty Films, the pioneering independent label founded by Capra and fellow producer-directors William Wyler and George Stevens, and went on to become not just a perennial holiday favorite, but one of the most beloved of all American movies.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
-    "title": "Nuisance Bear",
-    "date": "2026-12-19",
-    "time": "9:35 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593848~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "Sat Dec 5: Q&A w/ dirs. Gabriela Osio Vanden & Jack Weisman after 6:30 show! Winner of the U.S. Documentary Grand Jury Prize at the Sundance Film Festival and hailed by Werner Herzog as \u201ctruly groundbreaking\u201d, Nuisance Bear places viewers inside the world of a polar bear to deliver a cinematic pressure cooker and an urgent parable for our times. Filmmakers Gabriela Osio Vanden and Jack Weisman follow a polar bear in Churchill, Manitoba \u2014 the self-styled \u201cPolar Bear Capital of the World\u201d \u2014 forced to navigate tourists, wildlife officers and hunters as climate change pushes it into town. Guided by Inuit narrator Mike Tunalaaq Gibbons, whose perspective resists simplification, Nuisance Bear overturns the conventions of the nature documentary to ask: when a sacred predator is branded a \u201cnuisance,\u201d who truly belongs in this shared landscape? Opens Fri, Dec 4, additional showtimes to be announced.",
-    "runtime": "89 min",
-    "director": "Gabriela Osio Vanden, Jack Weisman"
-  },
-  {
-    "title": "Rose",
-    "date": "2026-12-19",
-    "time": "9:40 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593850~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
-    "runtime": "94 min",
-    "director": "Markus Schleinzer"
-  },
-  {
-    "title": "The Devils",
-    "date": "2026-12-19",
-    "time": "9:45 PM",
-    "format": "35mm",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593845~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "All screenings on a new 35mm print of the 4K restoration of the film. An enduring, singular masterpiece of cinema starring Academy Award-winner Vanessa Redgrave and Oliver Reed, KEN RUSSELL\u2019S THE DEVILS is a prescient epic of obsession and corruption \u2013 and a defining work of art from seminal filmmaker Ken Russell. Assembled from the original camera negative, this new 4K restoration presents Ken Russell\u2019s definitive vision of The Devils by referencing the edit he privately constructed in 2004. The film\u2019s sound has been remastered from original English Composite 35mm Mag Film, transferred at 96kHz, plus other original film elements in selected spots as needed. The Picture and Sound restoration was performed by Warner Bros. Post Production Creative Services, Water Tower Color, and Warner Bros. Sound.",
-    "runtime": "114 min",
-    "director": "Ken Russell"
-  },
-  {
-    "title": "Magnolia",
-    "date": "2026-12-19",
-    "time": "9:45 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "REX: A DINOSAUR'S STORY",
-    "date": "2026-12-19",
-    "time": "10:00 PM",
-    "format": "DCP",
-    "venue": "Los Feliz Theatre",
-    "venue_short": "LosFeliz",
-    "url": "https://www.americancinematheque.com/now-showing/rex-a-dinosaurs-story-12-19-2026/",
-    "description": "",
-    "runtime": "106 min",
-    "director": "Haruki Kadokawa",
-    "city": "LA"
-  },
-  {
-    "title": "Stalker",
-    "date": "2026-12-19",
-    "time": "10:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31581",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Sorcerer",
-    "date": "2026-12-19",
-    "time": "11:40 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=594102~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "An American oil company located in a South American town is looking for drivers to haul nitroglycerine over the rugged terrain. Four expatriated men who have nothing to lose take on the job, for which they\u2019ll each be given $10,000 and the reward of legal citizenship if they live. Staff pick by Keith M, usher",
-    "runtime": "121 min",
-    "director": "William Friedkin"
-  },
-  {
-    "title": "Tokyo Godfathers",
-    "date": "2026-12-19",
-    "time": "11:45 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593851~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "In modern-day Tokyo, three homeless people\u2019s lives are changed forever when they discover a baby girl at a garbage dump on Christmas Eve. As the New Year fast approaches, these three forgotten members of society band together to solve the mystery of the abandoned child and the fate of her parents. Along the way, encounters with seemingly unrelated events and people force them to confront their own haunted pasts, as they learn to face their future, together. One of two Christmas films screening as part of Late Night Favorites: Winter 2026-2027",
-    "runtime": "92 min",
-    "director": "Satoshi Kon"
-  },
-  {
-    "title": "Black Christmas",
-    "date": "2026-12-19",
-    "time": "11:50 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593849~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "One part frosty Christmas atmosphere, one part stalk \u2018n\u2019 slash magnificence, and all parts awesome, BLACK CHRISTMAS is a timeless, terrifying, and demented holiday tradition. When sorority sisters Olivia Hussey (ROMEO & JULIET), Margot Kidder (SUPERMAN) and Andrea Martin (SCTV) are under attack from a vicious potty-mouthed killer, it\u2019s up to police chief John Saxon to even the odds. But what about Keir Dullea (2001: A SPACE ODYSSEY), the brooding art-school pianist? Could he have something to do with the Christmas rampage? Years before he crafted the ultimate comedic yuletime experience A CHRISTMAS STORY, genre pioneer Bob Clark gave us one of the most influential Hitchcockian slashers of all time. BLACK CHRISTMAS gets everything right. One of two Christmas films screening as part of Late Night Favorites: Winter 2026-2027",
-    "runtime": "98 min",
-    "director": "Bob Clark"
-  },
-  {
-    "title": "High School High",
-    "date": "2026-12-19",
-    "time": "11:55 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=594100~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "A special presentation will precede each screening. Richard Clark has just left the well-known Wellington Academy to teach at Marion Barry High School. Now, he will try to inspire the D-average students into making good grades and try to woo a fellow teacher. \u201cFor this staff pick, I tried a divination exercise to determine which movie I wanted to screen. I opened Letterboxd on my phone and put it under my pillow before going to bed. I had many vivid dreams that evening. It felt like i had lived lifetimes. I ended up sleeping 15 hours and when I woke up I had one movie visualized in my mind clearly: HIGH SCHOOL HIGH.\u201d Staff pick by Sebastian Becerra, projectionist",
-    "runtime": "86 min",
-    "director": "Hart Bochner"
-  },
-  {
-    "title": "The Shining",
-    "date": "2026-12-19",
-    "time": "11:59 pm",
-    "format": "35mm",
-    "venue": "New Beverly Cinema",
-    "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-19-the-shining-midnight-show/",
-    "description": "All work and no play makes Jack a dull boy. Stanley Kubrick\u2019s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son\u2019s disturbing visions intensify, sanity will erode, and the gigantic lodge\u2019s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema\u2019s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.",
-    "runtime": "144 min",
-    "director": "Stanley Kubrick",
-    "city": "LA"
-  },
-  {
-    "title": "New Year's Evil",
-    "date": "2026-12-19",
-    "time": "11:59 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4392?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
-    "runtime": "85 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "The Thing",
-    "date": "2026-12-19",
-    "time": "11:59 PM",
-    "format": "DCP",
-    "venue": "IFC Center",
-    "venue_short": "IFC",
-    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593847~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
-    "city": "NYC",
-    "description": "In the winter of 1982, a twelve-man research team at a remote Antarctic research station discovers an alien buried in the snow for over 100,000 years. Once unfrozen, the form-changing alien wreaks havoc, creates terror and becomes one of them.",
-    "runtime": "100 min",
-    "director": "John Carpenter"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -5557,11 +4426,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "I See Buildings Fall Like Lightning",
@@ -5921,11 +4790,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Dune: Part Three",
@@ -6454,11 +5323,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Holiday",
@@ -6961,11 +5830,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "I See Buildings Fall Like Lightning",
@@ -7260,7 +6129,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31592",
+    "url": "https://metrograph.com/film/9999000269-king-kong/",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -7416,11 +6285,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Dune: Part Three",
@@ -7650,11 +6519,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Devils",
@@ -8092,11 +6961,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Cat in the Hat",
@@ -8573,11 +7442,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Dune: Part Three",
@@ -9678,11 +8547,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -10120,11 +8989,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Dune: Part Three",
@@ -11433,11 +10302,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Bola Negra (15) (AD)",
@@ -12558,19 +11427,6 @@
     "city": "LA"
   },
   {
-    "title": "Hail Mary preceded by The Book of Mary",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31620",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Rex: A Dinosaur's Story",
     "date": "2026-12-24",
     "time": "3:00 PM",
@@ -12578,6 +11434,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Hail Mary preceded by The Book of Mary",
+    "date": "2026-12-24",
+    "time": "3:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31620",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -13084,7 +11953,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31618",
+    "url": "https://metrograph.com/film/9999002457-a-tale-of-winter/",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -13650,17 +12519,17 @@
     "city": "LA"
   },
   {
-    "title": "CatVideoFest 2026",
+    "title": "Coward (Open Captioning)",
     "date": "2026-12-26",
-    "time": "1:00 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5044012/",
-    "description": "Our fuzzy overlords return to the big screen! Vidiots is purrfectly enthralled to bring back the cutest kitty compilation ever! CatVideoFest is a compilation reel of the latest and best cat videos culled from countless hours of unique submissions and sourced animations, music videos, and classic internet powerhouses. CatVideoFest is a joyous communal experience, only available in theaters, and raises money for cats in need through partnerships with local cat charities, animal welfare organizations, and shelters to best serve cats in the area.",
-    "runtime": "70 min",
-    "director": "",
-    "city": "LA"
+    "time": "12:50 PM",
+    "format": "DCP",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593404~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+    "city": "NYC",
+    "description": "Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont\u2019s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+    "runtime": "120 min",
+    "director": "Lukas Dhont"
   },
   {
     "title": "BREWSTER MCCLOUD",
@@ -13806,6 +12675,19 @@
     "city": "LA"
   },
   {
+    "title": "Coward",
+    "date": "2026-12-26",
+    "time": "3:45 PM",
+    "format": "DCP",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593383~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+    "city": "NYC",
+    "description": "Thu Dec 17: Sneak preview + Q&A w/ director Lukas Dhont after 6:15 show! Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont\u2019s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+    "runtime": "120 min",
+    "director": "Lukas Dhont"
+  },
+  {
     "title": "The Friend\u2019s House is Here",
     "date": "2026-12-26",
     "time": "4:00 pm",
@@ -13908,6 +12790,19 @@
     "runtime": "151 min",
     "director": "Martin Scorsese",
     "city": "LA"
+  },
+  {
+    "title": "Coward",
+    "date": "2026-12-26",
+    "time": "6:40 PM",
+    "format": "DCP",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593387~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+    "city": "NYC",
+    "description": "Thu Dec 17: Sneak preview + Q&A w/ director Lukas Dhont after 6:15 show! Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont\u2019s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+    "runtime": "120 min",
+    "director": "Lukas Dhont"
   },
   {
     "title": "Bitter Christmas",
@@ -14064,6 +12959,19 @@
     "runtime": "158 min",
     "director": "Ang Lee",
     "city": "LA"
+  },
+  {
+    "title": "Coward",
+    "date": "2026-12-26",
+    "time": "9:35 PM",
+    "format": "DCP",
+    "venue": "IFC Center",
+    "venue_short": "IFC",
+    "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593391~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+    "city": "NYC",
+    "description": "Thu Dec 17: Sneak preview + Q&A w/ director Lukas Dhont after 6:15 show! Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont\u2019s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+    "runtime": "120 min",
+    "director": "Lukas Dhont"
   },
   {
     "title": "Club Kid",
@@ -14241,11 +13149,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Hudsucker Proxy",
@@ -14319,11 +13227,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Bola Negra (15) (AD)",
@@ -14436,7 +13344,7 @@
     "format": "DCP",
     "venue": "Electric Cinema Portobello",
     "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/87298",
+    "url": "https://www.electriccinema.co.uk/film/dune-part-three/",
     "city": "London",
     "description": "Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery.  As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "runtime": "150 min",
@@ -14579,11 +13487,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Bola Negra (15) (AD)",
@@ -14696,7 +13604,7 @@
     "format": "DCP",
     "venue": "Electric Cinema Portobello",
     "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/dune-part-three/",
+    "url": "https://www.electriccinema.co.uk/tickets/87299",
     "city": "London",
     "description": "Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery.  As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "runtime": "150 min",
@@ -14852,11 +13760,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Project Hail Mary",
@@ -14995,11 +13903,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Lost World",
@@ -15060,11 +13968,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Blade Runner : The Final Cut",
@@ -15242,11 +14150,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Fallen Angels",
@@ -15463,11 +14371,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Nirvanna the Band the Show the Movie",
@@ -15788,11 +14696,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Preview: Paper Tiger (15) (AD)",
@@ -16009,11 +14917,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "I SEE BUILDINGS FALL LIKE LIGHTNING",
@@ -16360,11 +15268,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Preview: Paper Tiger (15) (AD)",
@@ -16594,11 +15502,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Invite",
@@ -16802,11 +15710,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Parasite",
@@ -17036,11 +15944,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Trading Places",
@@ -17647,11 +16555,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Pink Flamingos",
@@ -18421,6 +17329,19 @@
     "city": "LA"
   },
   {
+    "title": "2001: A SPACE ODYSSEY in 70mm",
+    "date": "2027-01-02",
+    "time": "7:00 PM",
+    "format": "70mm",
+    "venue": "Aero Theatre",
+    "venue_short": "Aero",
+    "url": "https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-01-02-2027/",
+    "description": "With 2001: A SPACE ODYSSEY, director Stanley Kubrick redefined the limits of filmmaking in this classic science fiction masterpiece. To begin his voyage into the future, Kubrick visits our prehistoric ape-ancestry past, then leaps millennia into colonized space, and ultimately whisks astronaut Bowman into uncharted realms of space, perhaps even into immortality.",
+    "runtime": "149 min",
+    "director": "Stanley Kubrick",
+    "city": "LA"
+  },
+  {
     "title": "EC: MARIE MENKEN",
     "date": "2027-01-02",
     "time": "7:45 PM",
@@ -18440,11 +17361,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Kingdom of Heaven: Director's Cut",
@@ -19428,11 +18349,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "Paris, Texas",
@@ -20000,11 +18921,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Gradiva (15)",
@@ -20442,11 +19363,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Gradiva (15)",
@@ -20884,11 +19805,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Gradiva (15)",
@@ -21339,11 +20260,11 @@
     "format": "DCP",
     "venue": "Barbican",
     "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/parent-baby-screening-dune-part-three",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
     "city": "London",
     "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Gradiva (15)",
@@ -35634,6 +34555,19 @@
     "director": "Aaron Brookner & Rodrigo Areias"
   },
   {
+    "title": "IN CASE WE NEVER MEET AGAIN",
+    "date": "2027-02-24",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "Anthology Film Archives",
+    "venue_short": "Anthology",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=02&year=2027#showing-62805",
+    "city": "NYC",
+    "description": "NEW YORK CITY PREMIERE! Shot over the course of several years in Ukraine, IN CASE WE NEVER MEET AGAIN takes a distinctly singular approach to capturing the experience of life during wartime. Focusing on a couple whose lives and relationship are upended by the conflict, and on their children, friends, neighbors, and colleagues, the film provides a revealing and moving glimpse into their daily lives. But the documentary\u2019s aim extends far beyond straightforward war reportage. The ambition of the filmmakers \u2013 director Noaz Deshe (WHITE SHADOW), writer and director Beau Willimon (HOUSE OF CARDS, MARY QUEEN OF SCOTS), and artist and activist Pyotr Verzilov \u2013 is to chart the impact of the war on Ukrainians\u2019 inner lives and psyches. They realize this goal partly by adopting an unusually intimate, impressionistic visual style, partly by documenting the ways in which the conflict manifests in the games of the children who are living through it, and above all by exploring their protagonists\u2019 dream lives. IN CASE WE NEVER MEET AGAIN departs most radically from the conventions of war documentaries by reenacting its subjects\u2019 dreams on-set, surreal recreations that conjure a kind of counter-narrative demonstrating not only the literal texture of war, but its subconscious and imaginative manifestations. IN CASE WE NEVER MEET AGAIN delves deeply and sensitively into a dimension of warfare that most documentaries only touch on. \u201cIN CASE WE NEVER MEET AGAIN shows us that when the present feels surreal, dreams become all the more real. [\u2026] Through its hybrid approach, the painful proximity of the camera, and an associative narrative structure, the film creates a poetic and powerful portrait of war that resonates long after it ends.\u201d \u2013LICHTER FILMFEST FRANKFURT INTERNATIONAL jury statement Co-director, writer, and producer Beau Willimon in person!",
+    "runtime": "99 min",
+    "director": "Noaz Deshe, Beau Willimon, and Pyotr Verzilov"
+  },
+  {
     "title": "2046",
     "date": "2027-02-24",
     "time": "8:15 PM",
@@ -36148,6 +35082,19 @@
     "director": "Wong Kar Wai"
   },
   {
+    "title": "CINEMAS OF WITNESS: ANIMATED AND LIVE-ACTION DOCUMENTARY SHORT FILMS",
+    "date": "2027-02-27",
+    "time": "2:30 PM",
+    "format": "DCP",
+    "venue": "Anthology Film Archives",
+    "venue_short": "Anthology",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=02&year=2027#showing-62807",
+    "city": "NYC",
+    "description": "Co-curated by Olga Blackledge. Sofiia Melnyk MARIUPOL: 100 NIGHTS (2023, 8 min, digital) Mila Zhluktenko & Daniel Asadi Faezi WAKING UP IN SILENCE (2022, 17 min, digital) Alexandra Dzhiganskaya UNDER THE ENDLESS SKY (2022, 4 min, digital) Oleksiy Radynski WHERE RUSSIA ENDS (2024, 25 min, digital) Anna Dudko MOKOSH (2023, 5 min, digital) Polina Buchak SUNFLOWER FIELD (2023, 5 min, digital) Olha Havrylova THE WAR THAT CHANGED RONDO (2020, 15.5 min, digital) Total running time: ca. 85 min.",
+    "runtime": "85 min",
+    "director": ""
+  },
+  {
     "title": "Conan the Barbarian [1982]",
     "date": "2027-02-27",
     "time": "2:45 PM",
@@ -36172,6 +35119,19 @@
     "runtime": "",
     "director": "",
     "city": "LA"
+  },
+  {
+    "title": "CINEMAS OF WITNESS: PANEL DISCUSSION + RECEPTION (FREE!)",
+    "date": "2027-02-27",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "Anthology Film Archives",
+    "venue_short": "Anthology",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=02&year=2027#showing-62809",
+    "city": "NYC",
+    "description": "PANEL DISCUSSION: THE ARTS IN WARTIME With Elena Siyanko (Ukrainian Museum), Viktoria Paranyuk (Pace University), and Masha Shpolberg (Bard College). Sat, Feb 27 from 4:00-5:00. Free of charge! Followed by a reception from 5:15-6:00!",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "The Last Waltz",
@@ -36211,6 +35171,19 @@
     "description": "In remote Antarctica, a group of American research scientists are disturbed at their base camp by a helicopter shooting at a sled dog. When they take in the dog, it brutally attacks both human beings and canines in the camp and they discover that the beast can assume the shape of its victims. A resourceful helicopter pilot (Kurt Russell) and the camp doctor (Richard Dysart) lead the camp crew in a desperate, gory battle against the vicious creature before it picks them all off, one by one.",
     "runtime": "108 min",
     "director": "John Carpenter"
+  },
+  {
+    "title": "PORCELAIN WAR",
+    "date": "2027-02-27",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "Anthology Film Archives",
+    "venue_short": "Anthology",
+    "url": "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&month=02&year=2027#showing-62811",
+    "city": "NYC",
+    "description": "Amidst the chaos and destruction of the brutal Russian invasion of Ukraine, three artists defiantly find inspiration and beauty as they defend their culture and their country. In a war waged by professional soldiers against ordinary civilians, Slava Leontyev, Anya Stasenko, and Andrey Stefanov choose to stay behind, armed with their art, their cameras, and, for the first time in their lives, their guns. Despite daily shelling, Anya finds resistance and purpose in her art, Andrey takes the dangerous journey to get his young family to safety abroad, and Slava becomes a weapons instructor for ordinary people who have become unlikely soldiers. As the war intensifies, Andrey picks up his camera to film their story, while on tiny porcelain figurines, Anya and Slava capture their idyllic past, uncertain present, and hope for the future. Followed by a Q&A with the directors!",
+    "runtime": "87 min",
+    "director": "Slava Leontyev & Brendan Bellomo"
   },
   {
     "title": "LAMAR ALFORD: THOUGHTS",
@@ -38356,5 +37329,57 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "date": "2027-12-19",
+    "time": "2:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-19-the-muppet-christmas-carol-family-matinee/",
+    "description": "Revisit the timeless Dickens tale with your prized puppet pals in The Muppet Christmas Carol ! Ebenezer Scrooge (Michael Caine) is the greediest grump in all of London until he\u2019s taken on a mystical journey of self-discovery by the Ghosts of Christmas Past, Present and Yet to Come. Utterly charming and filled with heart, humor, and all your favorite felt-lined friends (plus unforgettable Paul Williams songs!), this beloved family classic is sensational, inspirational, celebrational, and perfectly muppetational, while also surprisingly faithful to the source material.",
+    "runtime": "86 min",
+    "director": "Brian Henson",
+    "city": "LA"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "date": "2027-12-19",
+    "time": "7:00 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-19-the-further-mis-adventures-of-cliff-booth/",
+    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller. (Netflix)",
+    "runtime": "141 min",
+    "director": "David Fincher",
+    "city": "LA"
+  },
+  {
+    "title": "The Shining",
+    "date": "2027-12-19",
+    "time": "11:59 pm",
+    "format": "35mm",
+    "venue": "New Beverly Cinema",
+    "venue_short": "NewBev",
+    "url": "https://thenewbev.com/program/december-19-the-shining-midnight-show/",
+    "description": "All work and no play makes Jack a dull boy. Stanley Kubrick\u2019s foreboding masterpiece of psychological terror is an icy Stephen King scare-fest best experienced on screen. Determined to make a new start for his family, Jack Torrance accepts a winter job as caretaker at the remote, snowbound Overlook Hotel to make headway with his frustrated writing career. But as isolation grows and his young son\u2019s disturbing visions intensify, sanity will erode, and the gigantic lodge\u2019s sinister secrets will be revealed. Jack Nicholson, Shelley Duvall, and Danny Lloyd are stellar in one of cinema\u2019s all-time great nightmares, with Scatman Crothers, Joe Turkel, and Philip Stone doing superior work in key supporting roles.",
+    "runtime": "144 min",
+    "director": "Stanley Kubrick",
+    "city": "LA"
+  },
+  {
+    "title": "New Year's Evil",
+    "date": "2027-12-19",
+    "time": "11:59 PM",
+    "format": "35mm",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "During a New Year's Eve celebration, a Los Angeles disc jockey receives a phone call saying that when New Year's strikes in each time zone, someone will be murdered - and she will be the last one.",
+    "runtime": "85 min",
+    "director": "",
+    "city": "LA"
   }
 ]
