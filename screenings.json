@@ -4303,19 +4303,6 @@
     "director": "Jean-Pierre Melville, Georges Lacombe"
   },
   {
-    "title": "National Lampoon's Christmas Vacation",
-    "date": "2026-12-20",
-    "time": "10:00 AM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4394?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
-    "runtime": "97 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
     "title": "It's a Wonderful Life",
     "date": "2026-12-20",
     "time": "10:30 AM",
@@ -4420,32 +4407,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "La Gradiva",
-    "date": "2026-12-20",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85171",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-20",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85609",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Rose",
     "date": "2026-12-20",
     "time": "12:25 PM",
@@ -4511,19 +4472,6 @@
     "city": "LA"
   },
   {
-    "title": "Fatherland",
-    "date": "2026-12-20",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84774/85626",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Gertrud",
     "date": "2026-12-20",
     "time": "1:00 PM",
@@ -4563,19 +4511,6 @@
     "director": "Frank Capra"
   },
   {
-    "title": "You Can See Everything",
-    "date": "2026-12-20",
-    "time": "1:30 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18642/",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "runtime": "174 min",
-    "director": "Nathan Fielder, Lance Oppenheimer"
-  },
-  {
     "title": "Cosy Crafts: THE NIGHTMARE BEFORE CHRISTMAS",
     "date": "2026-12-20",
     "time": "1:30 PM",
@@ -4587,19 +4522,6 @@
     "description": "This stop-motion animated delight follows Jack Skellington, Halloweentown's beloved pumpkin king, who has become bored with the same annual routine of frightening people in the \"real world.\" When Jack accidentally stumbles on Christmastown, all bright colors and warm spirits, he gets a new lease on ...",
     "runtime": "76 min",
     "director": "Tim Burton"
-  },
-  {
-    "title": "It\u2019s a Wonderful Life",
-    "date": "2026-12-20",
-    "time": "1:30 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/its-a-wonderful-life-2/",
-    "city": "London",
-    "description": "The ultimate Christmas comforter is welcomed back to the Electric for our seasonal trip to the town of Bedford Falls. This year, celebrating it's 80th anniversary.\r\n\r\nGeorge Bailey, a popular member of the community, is pushed to the edge before the arrival of angel Clarence shows him just what he\u2019ll be missing in life.",
-    "runtime": "131 min",
-    "director": "Frank Capra"
   },
   {
     "title": "Le temps des nababs (Episode 2 - Les Tenaces)[excerpt]",
@@ -4615,19 +4537,6 @@
     "director": "Florence Strauss, St\u00e9phane Ragot"
   },
   {
-    "title": "Dune: Part Three",
-    "date": "2026-12-20",
-    "time": "1:45 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18500/",
-    "city": "London",
-    "description": "Villeneuve\u2019s impressive take on Frank Herbert\u2019s space saga reaches its conclusion. Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul faces the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
     "title": "The Muppet Christmas Carol",
     "date": "2026-12-20",
     "time": "2:00 pm",
@@ -4639,19 +4548,6 @@
     "runtime": "86 min",
     "director": "Brian Henson",
     "city": "LA"
-  },
-  {
-    "title": "Off-Circuit: My Wife Cries",
-    "date": "2026-12-20",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/off-circuit-my-wife-cries",
-    "city": "London",
-    "description": "A phone call brings Thomas to a hospital, where he finds his wife Carla in tears. As the circumstances of her accident come into focus, so too does a relationship whose familiar terms suddenly seem uncertain. From this deceptively simple premise, Angela Schanelec constructs a relationship drama that resists the conventions of the genre in favour of something decidedly more elliptical. As conversations circle what remains unspoken; gestures and silences come increasingly to the fore with a spellbinding intensity. My Wife Cries is at once formally audacious and acutely attentive to the emotional lives of its characters and how quickly intimacy can give way to estrangement. The screening on Friday 20 November will be followed by an in-person Q&A with Angela Schanelec.",
-    "runtime": "93 min",
-    "director": "Angela Schanelec"
   },
   {
     "title": "HEXED",
@@ -4706,19 +4602,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "It's A Wonderful Life",
-    "date": "2026-12-20",
-    "time": "2:25 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/115300/its-a-wonderful-life/",
-    "city": "London",
-    "description": "Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge \u00ad but Clarence, his guardian angel, intervenes and shows George what his beloved hometown of Bedford Falls would be like without him.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
-  },
-  {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
     "date": "2026-12-20",
     "time": "2:30 PM",
@@ -4730,19 +4613,6 @@
     "runtime": "141 min",
     "director": "",
     "city": "LA"
-  },
-  {
-    "title": "La Bola Negra (15) (AD)",
-    "date": "2026-12-20",
-    "time": "2:30 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/la-bola-negra",
-    "city": "London",
-    "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico Garc\u00eda Lorca.",
-    "runtime": "155 min",
-    "director": "Javier Ambrossi, Javier Calvo"
   },
   {
     "title": "Nuisance Bear",
@@ -4784,19 +4654,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-20",
-    "time": "2:45 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
     "title": "The Exorcist",
     "date": "2026-12-20",
     "time": "3:00 PM",
@@ -4834,19 +4691,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-12-20",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
   },
   {
     "title": "The Cat in the Hat",
@@ -4888,19 +4732,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "Disney's Hexed",
-    "date": "2026-12-20",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85458?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
     "title": "The Day He Arrives",
     "date": "2026-12-20",
     "time": "3:30 PM",
@@ -4914,17 +4745,17 @@
     "director": ""
   },
   {
-    "title": "SUNDAY SABBATH - MYSTERY HORROR MATINEE",
+    "title": "Disney's Hexed",
     "date": "2026-12-20",
-    "time": "3:35 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/897",
+    "time": "3:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85458?siteToken=f3d16dvfdem7nzemve42hxwj68",
     "city": "London",
-    "description": "Give your Sunday afternoon to something unsettling. Sunday Sabbath uncovers secret selections from horror\u2019s less-travelled roads: neglected masterpieces, regional nightmares and strange little films that found their own way to get under the skin.\nThe title remains undisclosed until showtime. It might be a Gothic chill, a creature feature, a psychological trap or something that refuses the usual categories. Come for the surprise; stay for the discovery you could not have chosen from a familiar poster.\nAdults only.",
-    "runtime": "",
-    "director": ""
+    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
+    "runtime": "109 min",
+    "director": "Josie Trinidad, Jason Hand"
   },
   {
     "title": "Ebenezer: A Christmas Carol",
@@ -4990,19 +4821,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Magellan",
-    "date": "2026-12-20",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films/magellan",
-    "city": "London",
-    "description": "At the dawn of the modern era, Portuguese explorer Ferdinand Magellan leads an expedition under the Spanish crown in search of the first westward route to the Spice Islands. He embarks on a perilous journey across the uncharted Pacific, where his fleet faces starvation, mutiny, and the psychological toll of endless seas. Upon reaching the shores of Cebu, Magellan is pulled into a fatal conflict with the natives by his drive to spread Catholicism, culminating in his tragic doom.",
-    "runtime": "164 min",
-    "director": "Lav Diaz"
   },
   {
     "title": "Fran\u00e7ois Reichenbach, Pioneerof the French New Wave",
@@ -5083,32 +4901,6 @@
     "director": "John Wilson"
   },
   {
-    "title": "Dune: Part Three (12A) (AD)",
-    "date": "2026-12-20",
-    "time": "4:45 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/dune-part-three",
-    "city": "London",
-    "description": "The epic conclusion to Denis Villeneuve's adaptation of the beloved sci-fi novels, where an all-powerful Timoth\u00e9e Chalamet faces up against the universe.",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Holiday",
-    "date": "2026-12-20",
-    "time": "4:45 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/the-holiday-2/",
-    "city": "London",
-    "description": "Two girls from different countries swap homes for the holidays to get away from their relationship issues. However, their lives change unexpectedly when they meet and fall in love with two local guys.",
-    "runtime": "130 min",
-    "director": "Nancy Meyers"
-  },
-  {
     "title": "Dune: Part Three",
     "date": "2026-12-20",
     "time": "4:50 PM",
@@ -5148,19 +4940,6 @@
     "director": "Frank Capra"
   },
   {
-    "title": "Wild Horse Nine",
-    "date": "2026-12-20",
-    "time": "5:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85482?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Set in 1973, during the US\u2019s attempt to overthrow the Chilean government, a hitman for the US government with connections to the JFK assassination suddenly realizes that his own people have put a hit on him to cover up the mess.",
-    "runtime": "117 min",
-    "director": "Martin McDonagh"
-  },
-  {
     "title": "From Russia with Love",
     "date": "2026-12-20",
     "time": "5:00 PM",
@@ -5172,6 +4951,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Wild Horse Nine",
+    "date": "2026-12-20",
+    "time": "5:00 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85482?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "Set in 1973, during the US\u2019s attempt to overthrow the Chilean government, a hitman for the US government with connections to the JFK assassination suddenly realizes that his own people have put a hit on him to cover up the mess.",
+    "runtime": "117 min",
+    "director": "Martin McDonagh"
   },
   {
     "title": "Dune: Part Three",
@@ -5187,32 +4979,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "Home Alone",
-    "date": "2026-12-20",
-    "time": "5:25 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13537438/home-alone/",
-    "city": "London",
-    "description": "When bratty 8-year-old Kevin McCallister (Macaulay Culkin) acts out the night before a family trip to Paris, his mother (Catherine O'Hara) makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men (Joe Pesci, Daniel Stern) plan to rob the McCallister residence, and that he alone must protect the family home.",
-    "runtime": "103 min",
-    "director": "Chris Columbus"
-  },
-  {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-20",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85378?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "The Day She Returns",
     "date": "2026-12-20",
     "time": "5:30 PM",
@@ -5226,30 +4992,17 @@
     "director": ""
   },
   {
-    "title": "The Muppet Christmas Carol",
+    "title": "The Cat in the Hat",
     "date": "2026-12-20",
-    "time": "5:45 PM",
+    "time": "5:30 PM",
     "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85378?siteToken=f3d16dvfdem7nzemve42hxwj68",
     "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
-    "title": "BLAST OF SILENCE",
-    "date": "2026-12-20",
-    "time": "5:50 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/930",
-    "city": "London",
-    "description": "A hired killer comes to New York at Christmas to carry out a routine assignment. Buying a gun and watching his target should be simple enough, but an encounter with an old acquaintance begins to disturb his carefully maintained isolation. The city carries on celebrating around him.\nAllen Baron\u2019s lean independent noir turns real Manhattan streets into a landscape of loneliness and approaching violence. Lionel Stander\u2019s gravelly narration needles the killer from inside his own head, while the rough location photography catches a city no studio could reproduce. A bitter Christmas postcard from the gutter, with every ounce of sentiment squeezed out.",
-    "runtime": "77 min",
-    "director": "Allen Baron"
+    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
+    "runtime": "107 min",
+    "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
     "title": "La Gradiva",
@@ -5302,19 +5055,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Behemoth! (15) (AD)",
-    "date": "2026-12-20",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/behemoth",
-    "city": "London",
-    "description": "Pedro Pascal is a cellist recomposing his fractured life in this witty, graceful American drama, that marks Tony Gilroy 's ( Michael Clayton ) big screen return.",
-    "runtime": "127 min",
-    "director": "Tony Gilroy"
   },
   {
     "title": "Wicker",
@@ -5681,19 +5421,6 @@
     "director": "Joe Dante"
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-12-20",
-    "time": "8:15 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85477?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
     "title": "Love Actually",
     "date": "2026-12-20",
     "time": "8:15 PM",
@@ -5705,6 +5432,19 @@
     "description": "The story of eight couples, of mix-bag ages and walks of life, who encounter love in their own special ways; all this in the beautiful days leading up to Christmas in London.",
     "runtime": "135 min",
     "director": "Richard Curtis"
+  },
+  {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "date": "2026-12-20",
+    "time": "8:15 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85477?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
+    "runtime": "158 min",
+    "director": "John Patton Ford"
   },
   {
     "title": "CIPR\u00cc & MARESCO PGM 3: CRIMINAL (DIS)ORGANIZATION",
@@ -5778,7 +5518,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
+    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628162/",
     "city": "London",
     "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
     "runtime": "89 min",
@@ -6474,19 +6214,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "The Angry Birds Movie 3",
-    "date": "2026-12-21",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85461?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
-    "runtime": "98 min",
-    "director": "John Rice"
-  },
-  {
     "title": "Poetry",
     "date": "2026-12-21",
     "time": "3:30 PM",
@@ -6498,6 +6225,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "The Angry Birds Movie 3",
+    "date": "2026-12-21",
+    "time": "3:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85461?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
+    "runtime": "98 min",
+    "director": "John Rice"
   },
   {
     "title": "Home Alone",
@@ -7072,19 +6812,6 @@
     "director": "Lance Oppenheim, Nathan Fielder"
   },
   {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-21",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/83659?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
     "title": "Wolf's Hole",
     "date": "2026-12-21",
     "time": "8:00 PM",
@@ -7095,6 +6822,19 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "date": "2026-12-21",
+    "time": "8:00 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/83659?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
+    "runtime": "165 min",
     "director": ""
   },
   {
@@ -7182,7 +6922,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628191/",
+    "url": "https://princecharlescinema.com/film/114222/die-hard-is-a-christmas-movie/",
     "city": "London",
     "description": "New York City policeman John McClane (Bruce Willis) is visiting his estranged wife (Bonnie Bedelia) and two daughters on Christmas Eve. He joins her at a holiday party in the headquarters of the Japanese-owned business she works for. But the festivities are interrupted by a group of terrorists who take over the exclusive high-rise, and everyone in it. Very soon McClane realizes that there's no one to save the hostages -- but him.",
     "runtime": "131 min",
@@ -7995,19 +7735,6 @@
     "director": "John Rice"
   },
   {
-    "title": "Ebenezer: A Christmas Carol",
-    "date": "2026-12-22",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85440?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "runtime": "116 min",
-    "director": "Ti West"
-  },
-  {
     "title": "A Separation",
     "date": "2026-12-22",
     "time": "3:45 PM",
@@ -8032,6 +7759,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Ebenezer: A Christmas Carol",
+    "date": "2026-12-22",
+    "time": "3:45 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85440?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+    "runtime": "116 min",
+    "director": "Ti West"
   },
   {
     "title": "Godzilla Minus Zero",
@@ -8229,19 +7969,6 @@
     "director": ""
   },
   {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-22",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85381?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "Home Alone",
     "date": "2026-12-22",
     "time": "5:30 PM",
@@ -8253,6 +7980,19 @@
     "description": "Every parent\u2019s nightmare gets turned into every child\u2019s fantasy in this much-loved 90s classic. Waking to find a deserted home, Kevin McAllister swiftly goes about having the time of his life. Supermarket trips are reinvented as riotous affairs, an empty mansion becomes the ideal playground, and everyday household items turn into the ideal deterrent for a pair of bumbling crooks with their eyes on the abandoned house.",
     "runtime": "103 min",
     "director": "Chris Columbus"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "date": "2026-12-22",
+    "time": "5:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85381?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
+    "runtime": "107 min",
+    "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
     "title": "Dune: Part Three (12A) (AD)",
@@ -8710,19 +8450,6 @@
     "director": ""
   },
   {
-    "title": "Dune: Part Three",
-    "date": "2026-12-22",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84624?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "runtime": "140 min",
-    "director": "Denis Villeneuve"
-  },
-  {
     "title": "Edward Scissorhands",
     "date": "2026-12-22",
     "time": "8:30 PM",
@@ -8734,6 +8461,19 @@
     "description": "In a castle high on top of a hill lives an inventor's greatest creation - Edward, a near-complete person. The creator died before he could finish Edward's hands; instead, he is left with metal scissors for hands. Since then, he has lived alone, until a kind lady called Peg discovers him and welcomes him into her home. At first, everyone welcomes him into the community, but soon things begin to take a change for the worse.",
     "runtime": "105 min",
     "director": "Tim Burton"
+  },
+  {
+    "title": "Dune: Part Three",
+    "date": "2026-12-22",
+    "time": "8:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/84624?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "runtime": "140 min",
+    "director": "Denis Villeneuve"
   },
   {
     "title": "Love Actually",
@@ -9483,7 +9223,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628171/",
+    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
     "city": "London",
     "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
     "runtime": "89 min",
@@ -9789,19 +9529,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-23",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85384?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "Home Alone",
     "date": "2026-12-23",
     "time": "5:30 PM",
@@ -9813,6 +9540,19 @@
     "description": "Every parent\u2019s nightmare gets turned into every child\u2019s fantasy in this much-loved 90s classic. Waking to find a deserted home, Kevin McAllister swiftly goes about having the time of his life. Supermarket trips are reinvented as riotous affairs, an empty mansion becomes the ideal playground, and everyday household items turn into the ideal deterrent for a pair of bumbling crooks with their eyes on the abandoned house.",
     "runtime": "103 min",
     "director": "Chris Columbus"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "date": "2026-12-23",
+    "time": "5:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85384?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
+    "runtime": "107 min",
+    "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
     "title": "It's A Wonderful Life",
@@ -10426,19 +10166,6 @@
     "director": "Nathan Fielder, Lance Oppenheimer"
   },
   {
-    "title": "Jumanji: Open World",
-    "date": "2026-12-23",
-    "time": "8:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85414?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Die Hard",
     "date": "2026-12-23",
     "time": "8:45 PM",
@@ -10450,6 +10177,19 @@
     "description": "One man, one vest, one alternative Christmas classic. NYDP officer John McClane\u2019s return to LA coincides with an organisation\u2019s attack on his wife\u2019s towering workplace, right in the middle of their office party. Bruce Willis single-handedly takes on a fleet of German terrorists \u2013 led by Alan Rickman\u2019s imperious Hans Gruber \u2013 in a seasonally tinged action movie. Yippee ki-yay indeed!",
     "runtime": "132 min",
     "director": "John McTiernan"
+  },
+  {
+    "title": "Jumanji: Open World",
+    "date": "2026-12-23",
+    "time": "8:45 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85414?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "SILENT NIGHT, DEADLY NIGHT",
@@ -10920,19 +10660,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "The Angry Birds Movie 3",
-    "date": "2026-12-24",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85468?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
-    "runtime": "98 min",
-    "director": "John Rice"
-  },
-  {
     "title": "The Muppet Christmas Carol",
     "date": "2026-12-24",
     "time": "1:00 PM",
@@ -10970,6 +10697,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "The Angry Birds Movie 3",
+    "date": "2026-12-24",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85468?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
+    "runtime": "98 min",
+    "director": "John Rice"
   },
   {
     "title": "Ebenezer: A Christmas Carol",
@@ -11180,32 +10920,6 @@
     "director": "Brian Henson"
   },
   {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/84632?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85386?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim, Nathan Fielder"
-  },
-  {
     "title": "Rex: A Dinosaur's Story",
     "date": "2026-12-24",
     "time": "3:00 PM",
@@ -11230,6 +10944,32 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "date": "2026-12-24",
+    "time": "3:00 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/84632?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
+    "runtime": "165 min",
+    "director": ""
+  },
+  {
+    "title": "You Can See Everything",
+    "date": "2026-12-24",
+    "time": "3:00 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85386?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
+    "runtime": "174 min",
+    "director": "Lance Oppenheim, Nathan Fielder"
   },
   {
     "title": "Die Hard",
@@ -11284,6 +11024,19 @@
     "city": "LA"
   },
   {
+    "title": "It\u2019s a Wonderful Life",
+    "date": "2026-12-24",
+    "time": "3:30 PM",
+    "format": "DCP",
+    "venue": "Electric Cinema Portobello",
+    "venue_short": "Electric",
+    "url": "https://www.electriccinema.co.uk/film/its-a-wonderful-life-2/",
+    "city": "London",
+    "description": "The ultimate Christmas comforter is welcomed back to the Electric for our seasonal trip to the town of Bedford Falls. This year, celebrating it's 80th anniversary.\r\n\r\nGeorge Bailey, a popular member of the community, is pushed to the edge before the arrival of angel Clarence shows him just what he\u2019ll be missing in life.",
+    "runtime": "131 min",
+    "director": "Frank Capra"
+  },
+  {
     "title": "Dune: Part Three",
     "date": "2026-12-24",
     "time": "3:30 PM",
@@ -11308,19 +11061,6 @@
     "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
     "runtime": "98 min",
     "director": "John Rice"
-  },
-  {
-    "title": "It\u2019s a Wonderful Life",
-    "date": "2026-12-24",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/its-a-wonderful-life-2/",
-    "city": "London",
-    "description": "The ultimate Christmas comforter is welcomed back to the Electric for our seasonal trip to the town of Bedford Falls. This year, celebrating it's 80th anniversary.\r\n\r\nGeorge Bailey, a popular member of the community, is pushed to the edge before the arrival of angel Clarence shows him just what he\u2019ll be missing in life.",
-    "runtime": "131 min",
-    "director": "Frank Capra"
   },
   {
     "title": "I See Buildings Fall Like Lightning",
