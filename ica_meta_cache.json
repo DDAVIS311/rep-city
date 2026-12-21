@@ -916,5 +916,17 @@
   "description": "Portuguese director Paolo Marinou-Blanco's satirical black comedy follows Gilda who is terminally ill. Her only wish is to die without pain, and as all her suicide attempts comically fail, she decides to seek professional help.",
   "runtime": "88 min",
   "format": ""
+ },
+ "https://www.ica.art/films/balane-3": {
+  "director": "Ico Costa",
+  "description": "Balane 3 is a neighbourhood in Inhambane. Inhambane is a city in Mozambique. Mozambique is a country in Africa. Africa is not just what you see on TV. In other words, Balane 3 is a documentary about the lives and times of the inhabitants of Inhambane, a city in the south of Mozambique. Like any other people in the world, the characters in this film work as car washers, fishermend or butchers, they go to school, hospitals, barbershops and street markets, they drink and dance at night, they talk about diseases, politics, friends, love and sex. They talk a lot about sex.",
+  "runtime": "98 min",
+  "format": ""
+ },
+ "https://www.ica.art/films/paraiso": {
+  "director": "Daniel Mota",
+  "description": "In the early 90s, Portugal experienced its own dance music explosion. Raves of epic proportions and a new sound shaped what was then called: “Underground house music from a paradise called Portugal”. Featuring exclusive footage and interviews with DJs, producers, dancers, and promoters, the story unfolds to reveal the birth and evolution of Portuguese rave culture and its lasting influence on electronic music worldwide.",
+  "runtime": "82 min",
+  "format": ""
  }
 }
