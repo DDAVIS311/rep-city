@@ -424,6 +424,11 @@
 "director": "",
 "runtime": ""
 },
+"https://www.americancinematheque.com/now-showing/bob-carol-ted-alice-01-10-2027/": {
+"description": "Paul Mazursky\u2019s hit dramedy features Elliot Gould and Natalie Wood as members of two sophisticated Valley couples trying to rejuvenate their relationships through swinging. Bob and Carol (Wood) seek to convince Alice and Ted (Gould) of the benefits of mutual affairs, and the quartet travels from LA to Vegas in the hopes of freeing their minds (and bodies) together. One of the highest-grossing films of 1969, BOB & CAROL & TED & ALICE takes a compassionate, if cynical, look at the interpersonal anxieties bourgeois society would prefer to shove under the bed.",
+"director": "Paul Mazursky",
+"runtime": "105 min"
+},
 "https://www.americancinematheque.com/now-showing/body-bags-12-14-2026/": {
 "description": "A horror anthology containing three stories: a female college student is terrorized at work by a serial killer; a hair transplant goes horribly wrong; and a baseball player loses an eye and gets a new one from a recently executed murderer.",
 "director": "John Carpenter, Larry Sulkis, Tobe Hooper",
@@ -3254,10 +3259,20 @@
 "director": "",
 "runtime": "60 min"
 },
+"https://www.americancinematheque.com/now-showing/the-invite-01-08-2027/": {
+"description": "Joe and Angela\u2019s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+"director": "Olivia Wilde",
+"runtime": "107 min"
+},
 "https://www.americancinematheque.com/now-showing/the-invite-09-19-2026/": {
 "description": "Joe and Angela\u2019s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
 "director": "Olivia Wilde",
 "runtime": "107 min"
+},
+"https://www.americancinematheque.com/now-showing/the-invite-in-35mm-whos-afraid-of-virginia-woolf-01-09-2027/": {
+"description": "Joe and Angela\u2019s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+"director": "",
+"runtime": ""
 },
 "https://www.americancinematheque.com/now-showing/the-ipcress-file-01-26-2027/": {
 "description": "London\u2019s top intelligence officials enlist dauntless agent Harry Palmer to solve the kidnapping and brainwashing of prominent scientists. Tensions mount as Palmer sidesteps and outwits double agents and rogue CIA agents to prevent the documentation of these \u201cbrain-drainings\u201d from being sold to corrupt foreign powers.",
