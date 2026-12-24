@@ -4069,32 +4069,6 @@
     "director": "Howard Hawks"
   },
   {
-    "title": "Beauty and the Beast",
-    "date": "2026-12-24",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31611",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Land Before Time",
-    "date": "2026-12-24",
-    "time": "11:15 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "La Gradiva",
     "date": "2026-12-24",
     "time": "11:30 AM",
@@ -4119,45 +4093,6 @@
     "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
     "runtime": "196 min",
     "director": ""
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-24",
-    "time": "12:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85187",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-24",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85621",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Club Kid",
-    "date": "2026-12-24",
-    "time": "12:30 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5043989/",
-    "description": "The hottest club in the city is our microcinema as we bring you Jordan Firstman\u2019s joyously heartfelt queer triumph to cure your holiday blues! A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. An authentic gem that will give you all the feels, fun, and festivity you could want for these long wintry nights!",
-    "runtime": "122 min",
-    "director": "Jordan Firstman",
-    "city": "LA"
   },
   {
     "title": "Naza",
@@ -4197,45 +4132,6 @@
     "description": "We only imagine and invent ourselves. Oscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film. In 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning. Meticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman. Official Austrian submission, Academy Awards.",
     "runtime": "94 min",
     "director": "Markus Schleinzer"
-  },
-  {
-    "title": "The Thin Man",
-    "date": "2026-12-24",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Gold Rush",
-    "date": "2026-12-24",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Fatherland",
-    "date": "2026-12-24",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84774/85630",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "DUNE: PART 3",
@@ -4283,7 +4179,7 @@
     "format": "35mm",
     "venue": "New Beverly Cinema",
     "venue_short": "NewBev",
-    "url": "https://thenewbev.com/program/december-24-die-hard/",
+    "url": "https://thenewbev.com/program/december-24-die-hard-2/",
     "description": "40 stories of sheer adventure best experienced projected in 35mm! John McTiernan\u2019s Die Hard is a stone cold action classic, igniting a blockbuster film franchise and decades of imitators. Bruce Willis is New York City detective John McLane, the lone hope for a Los Angeles high-rise of hostages seized by terrorists on Christmas Eve. The odds are against him and that\u2019s just the way he likes it.",
     "runtime": "132 min",
     "director": "John McTiernan",
@@ -4314,19 +4210,6 @@
     "description": "All screenings on a new 35mm print of the 4K restoration of the film. An enduring, singular masterpiece of cinema starring Academy Award-winner Vanessa Redgrave and Oliver Reed, KEN RUSSELL\u2019S THE DEVILS is a prescient epic of obsession and corruption \u2013 and a defining work of art from seminal filmmaker Ken Russell. Assembled from the original camera negative, this new 4K restoration presents Ken Russell\u2019s definitive vision of The Devils by referencing the edit he privately constructed in 2004. The film\u2019s sound has been remastered from original English Composite 35mm Mag Film, transferred at 96kHz, plus other original film elements in selected spots as needed. The Picture and Sound restoration was performed by Warner Bros. Post Production Creative Services, Water Tower Color, and Warner Bros. Sound.",
     "runtime": "114 min",
     "director": "Ken Russell"
-  },
-  {
-    "title": "Dune: Part Three",
-    "date": "2026-12-24",
-    "time": "2:15 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18514/",
-    "city": "London",
-    "description": "Villeneuve\u2019s impressive take on Frank Herbert\u2019s space saga reaches its conclusion. Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul faces the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
   },
   {
     "title": "HEXED",
@@ -4394,71 +4277,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4452?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
-    "runtime": "141 min",
-    "director": "",
-    "city": "LA"
-  },
-  {
-    "title": "Rex: A Dinosaur's Story",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Hail Mary preceded by The Book of Mary",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999005148-hail-mary-preceded-by-the-book-of-mary/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85188",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-24",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85649",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "ACCIDENT",
     "date": "2026-12-24",
     "time": "3:10 PM",
@@ -4470,32 +4288,6 @@
     "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
     "runtime": "105 min",
     "director": "Joseph Losey"
-  },
-  {
-    "title": "Die Hard",
-    "date": "2026-12-24",
-    "time": "3:15 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18660/",
-    "city": "London",
-    "description": "It's Christmas time in L.A., and there's an employee party in progress on the 30th floor of the Nakatomi Corporation building. The revelry comes to a violent end when the partygoers are taken hostage by a group of terrorists headed by Hans Gruber (Alan Rickman), who plan to steal the 600 million dollars locked in Nakatomi's high-tech safe. In truth, Gruber and his henchmen are only pretending to be politically motivated to throw the authorities off track; also in truth, Gruber has no intention of allowing anyone to get out of the building alive. Meanwhile, New York cop John McClane (Bruce Willis) has come to L.A. to visit his estranged wife, Holly (Bonnie Bedelia), who happens to be one of the hostages. Disregarding the orders of the authorities surrounding the building, McClane, who fears nothing (except heights), takes on the villains, armed with one handgun and plenty of chutzpah.",
-    "runtime": "131 min",
-    "director": "John McTiernan"
-  },
-  {
-    "title": "Godzilla Minus Zero",
-    "date": "2026-12-24",
-    "time": "3:30 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5043986/",
-    "description": "The King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action! War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here. What better way to spend your holiday break than watching giant monsters destroy Tokyo!",
-    "runtime": "135 min",
-    "director": "Takashi Yamazaki",
-    "city": "LA"
   },
   {
     "title": "The Phantom of the Opera",
@@ -4511,45 +4303,6 @@
     "city": "LA"
   },
   {
-    "title": "Dune: Part Three",
-    "date": "2026-12-24",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85360?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "runtime": "140 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "The Angry Birds Movie 3",
-    "date": "2026-12-24",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85469?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
-    "runtime": "98 min",
-    "director": "John Rice"
-  },
-  {
-    "title": "It\u2019s a Wonderful Life",
-    "date": "2026-12-24",
-    "time": "3:30 PM",
-    "format": "DCP",
-    "venue": "Electric Cinema Portobello",
-    "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/film/its-a-wonderful-life-2/",
-    "city": "London",
-    "description": "The ultimate Christmas comforter is welcomed back to the Electric for our seasonal trip to the town of Bedford Falls. This year, celebrating it's 80th anniversary.\r\n\r\nGeorge Bailey, a popular member of the community, is pushed to the edge before the arrival of angel Clarence shows him just what he\u2019ll be missing in life.",
-    "runtime": "131 min",
-    "director": "Frank Capra"
-  },
-  {
     "title": "ALL OF A SUDDEN",
     "date": "2026-12-24",
     "time": "3:40 PM",
@@ -4563,19 +4316,6 @@
     "director": ""
   },
   {
-    "title": "I See Buildings Fall Like Lightning",
-    "date": "2026-12-24",
-    "time": "3:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85491?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they\u2019re thirty, and the future they imagined is slipping quietly out of reach. I SEE BUILDINGS FALL LIKE LIGHTNING contains a sequence of flashing lights, which might affect viewers with photosensitive epilepsy",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
-  },
-  {
     "title": "HOME ALONE",
     "date": "2026-12-24",
     "time": "4:00 PM",
@@ -4587,19 +4327,6 @@
     "runtime": "103 min",
     "director": "Chris Columbus",
     "city": "LA"
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-24",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85622",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "It's a Wonderful Life",
@@ -4693,45 +4420,6 @@
     "director": "Markus Schleinzer"
   },
   {
-    "title": "Black Narcissus",
-    "date": "2026-12-24",
-    "time": "5:10 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Umbrellas of Cherbourg",
-    "date": "2026-12-24",
-    "time": "5:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Dune: Part Three",
-    "date": "2026-12-24",
-    "time": "5:30 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18515/",
-    "city": "London",
-    "description": "Villeneuve\u2019s impressive take on Frank Herbert\u2019s space saga reaches its conclusion. Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul faces the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
     "title": "TROUBLE IN PARADISE",
     "date": "2026-12-24",
     "time": "5:40 PM",
@@ -4758,19 +4446,6 @@
     "director": ""
   },
   {
-    "title": "The Muppet Christmas Carol",
-    "date": "2026-12-24",
-    "time": "5:45 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/13427144/the-muppet-christmas-carol/",
-    "city": "London",
-    "description": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale. Academy Award\u00ae winner Michael Caine (Best Supporting Actor) gives a performance that's anything but \"bah, humbug!\" as greedy, penny-pinching Ebenezer Scrooge. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present, and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes -- and his heart -- to the true meaning of Christmas. Filled with original music and dazzling special effects, THE MUPPET CHRISTMAS CAROL will become a holiday tradition your family will treasure all the days of the year. Featuring the film\u2019s famous long-lost song \u2018When Love is Gone\u2019! ------ As always you can expect SING ALONG performances of this new version of THE MUPPET CHRISTMAS CAROL this Christmas - and now we don't need to pretend that we weren't going to just play the lost scene regardless! Performances will feature a Hosted Pre-Show with our very own Father Christmas, where you will be prepped on what to do throughout the film. Costumes aren't mandatory, but 'Tis the season, and we love seeing you dressed up in your favourite Christmas Jumpers! All this, and a few more surprises up our sleeves, makes this one of the must-see events this Christmas! If you're wanting to Sing Along with The Muppet Christmas Carol, simply book for the performances marked SING ALONG [it's next to the start time]. All other screenings will be regular performances, and nothing will be written next to the start time.",
-    "runtime": "89 min",
-    "director": "Brian Henson"
-  },
-  {
     "title": "La Gradiva",
     "date": "2026-12-24",
     "time": "6:00 PM",
@@ -4782,58 +4457,6 @@
     "description": "A class of high schoolers travels to Pompeii to encounter ruins and bodies petrified by Vesuvius. As the force of youth meets a world frozen in time, their desires start to surface with unexpected intensity, leading them toward an irreversible fracture. \u201cA stunning coming-of-age story of young love and sexual tension.\u201d \u2013 The Guardian Additional showstimes for December 18-24 to be announced.",
     "runtime": "145 min",
     "director": "Marine Atlan"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-24",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85189",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Minotaur",
-    "date": "2026-12-24",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85650",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Love Actually",
-    "date": "2026-12-24",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18661/",
-    "city": "London",
-    "description": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England.",
-    "runtime": "135 min",
-    "director": "Richard Curtis"
-  },
-  {
-    "title": "It's A Wonderful Life",
-    "date": "2026-12-24",
-    "time": "6:05 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628177/",
-    "city": "London",
-    "description": "Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge \u00ad but Clarence, his guardian angel, intervenes and shows George what his beloved hometown of Bedford Falls would be like without him.",
-    "runtime": "130 min",
-    "director": "Frank Capra"
   },
   {
     "title": "FATHERLAND",
@@ -5200,19 +4823,6 @@
     "director": "Los Javis"
   },
   {
-    "title": "The Land Before Time",
-    "date": "2026-12-25",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "The Muppet Christmas Carol",
     "date": "2026-12-25",
     "time": "11:00 AM",
@@ -5220,6 +4830,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://metrograph.com/film/9999001223-the-muppet-christmas-carol/",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "The Land Before Time",
+    "date": "2026-12-25",
+    "time": "11:00 AM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -5427,7 +5050,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999000223-imitation-of-life/",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31624",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -6883,7 +6506,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628572/",
+    "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
     "city": "London",
     "description": "On Wednesday 6th January, Director John Wilson joins us for a Q&A at 18:00 and an Extended Intro at 21:00. Following the finale of his TV series, filmmaker John Wilson looks to the bedrock of his beloved New York City for inspiration and structure. Concrete, the world's most widely used building material, appears as an ever-present life force, and John sets out to make the definitive documentary on the matter. To tell this seemingly drab story, he decides to use the industry-approved Hallmark formula to increase his movie's appeal. But his foundation soon begins to crumble \u2013 literally and figuratively \u2013 as he struggles to balance artistic freedom with the realities of the modern film industry.",
     "runtime": "101 min",
@@ -6896,7 +6519,7 @@
     "format": "35mm",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628568/",
+    "url": "https://princecharlescinema.com/film/1870384/amelie-25th-anniversary/",
     "city": "London",
     "description": "23-year-old Am\u00e9lie is lonely. After an isolating childhood, she moves to Paris and becomes a waitress at the Caf\u00e9 des Deux Moulins, a bar restaurant filled with a colourful cast of diners and employees. One night, Am\u00e9lie happens across a box of treasures hidden in her apartment, left by a little boy in the Fifties, that changes the course of her life. Henceforth, she dedicates herself to giving back to her community, tracking down the owner of these keepsakes, consoling a widowed neighbour and befriending a reclusive artist. When completing these good deeds, she crosses paths with Nino, a photobooth collagist who shares her oddball sensibilities. She quickly falls in love with him.",
     "runtime": "123 min",
@@ -9171,7 +8794,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31652",
+    "url": "https://metrograph.com/film/9999002347-black-narcissus/",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -19292,6 +18915,19 @@
     "director": ""
   },
   {
+    "title": "Once Upon A Time In The West",
+    "date": "2027-01-06",
+    "time": "1:15 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31885",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Coward",
     "date": "2027-01-06",
     "time": "1:15 PM",
@@ -19316,6 +18952,19 @@
     "description": "A phone call brings Thomas to a hospital, where he finds his wife Carla in tears. As the circumstances of her accident come into focus, so too does a relationship whose familiar terms suddenly seem uncertain. From this deceptively simple premise, Angela Schanelec constructs a relationship drama that resists the conventions of the genre in favour of something decidedly more elliptical. As conversations circle what remains unspoken; gestures and silences come increasingly to the fore with a spellbinding intensity. My Wife Cries is at once formally audacious and acutely attentive to the emotional lives of its characters and how quickly intimacy can give way to estrangement. The screening on Friday 20 November will be followed by an in-person Q&A with Angela Schanelec.",
     "runtime": "93 min",
     "director": "Angela Schanelec"
+  },
+  {
+    "title": "Phantom Thread [35mm]",
+    "date": "2027-01-06",
+    "time": "1:30 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31878",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La bola negra",
@@ -19403,6 +19052,32 @@
     "venue": "Film at Lincoln Center",
     "venue_short": "FilmLinc",
     "url": "https://purchase.filmlinc.org/85810/85847",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "The Grandmaster [Extended Hong Kong Cut]",
+    "date": "2027-01-06",
+    "time": "4:10 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31879",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Gertrud",
+    "date": "2027-01-06",
+    "time": "4:30 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31884",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -19563,6 +19238,32 @@
     "description": "One of the most relentlessly sadistic and controversial films ever made, this regional Texas production cast a long, apocalyptic shadow of nihilistic horror over a wake of influence that continues unabated today. Ostensibly a simple story of a few young people who get stranded in an unpleasant place, it builds to an unfathomable nightmare of looping, inescapable compulsions. Despite its grungy origins (and mob funding), CHAIN SAW crawled out of the grindhouse ghetto of 42nd St. and into the hallowed halls of the Museum of Modern Art, buoyed by an array of unlikely critics and cinephile enthusiasts, including Susan Sontag, who described it as \u201cthe most important American film of the 1970s.\u201d In its worldview, Hooper\u2019s film completely displaced the utopian aspirations of the previous decade with a spectacular flurry of screaming absurdism, atmospheric abstraction, and inexplicable, immersive violence. \u201cWithout shame, I can honestly tell you it is the most horrifying motion picture I have ever seen. [\u2026] This film is positively ruthless in its attempt to drive you right out of your mind and it accomplishes everything it sets out to do with brilliance and unparalleled terror. THE TEXAS CHAIN SAW MASSACRE makes PSYCHO look like a nursery rhyme and THE EXORCIST like a comedy.\u201d \u2013Rex Reed",
     "runtime": "83 min",
     "director": "Tobe Hooper"
+  },
+  {
+    "title": "Chronovisor",
+    "date": "2027-01-06",
+    "time": "6:50 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31881",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Calamity",
+    "date": "2027-01-06",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31883",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "All of a Sudden",
@@ -19734,6 +19435,19 @@
     "director": "Tobe Hooper"
   },
   {
+    "title": "Eyes Wide Shut",
+    "date": "2027-01-06",
+    "time": "9:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31880",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "The History of Concrete",
     "date": "2027-01-06",
     "time": "9:00 PM",
@@ -19745,6 +19459,19 @@
     "description": "On Wednesday 6th January, Director John Wilson joins us for a Q&A at 18:00 and an Extended Intro at 21:00. Following the finale of his TV series, filmmaker John Wilson looks to the bedrock of his beloved New York City for inspiration and structure. Concrete, the world's most widely used building material, appears as an ever-present life force, and John sets out to make the definitive documentary on the matter. To tell this seemingly drab story, he decides to use the industry-approved Hallmark formula to increase his movie's appeal. But his foundation soon begins to crumble \u2013 literally and figuratively \u2013 as he struggles to balance artistic freedom with the realities of the modern film industry.",
     "runtime": "101 min",
     "director": "John Wilson"
+  },
+  {
+    "title": "Tainted Horseplay",
+    "date": "2027-01-06",
+    "time": "9:15 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31882",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "La Gradiva",
