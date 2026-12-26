@@ -4277,32 +4277,6 @@
     "director": ""
   },
   {
-    "title": "Batman Returns",
-    "date": "2026-12-25",
-    "time": "7:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999003758-batman-returns/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "A Tale of Winter",
-    "date": "2026-12-25",
-    "time": "7:20 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999002457-a-tale-of-winter/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "TROUBLE IN PARADISE",
     "date": "2026-12-25",
     "time": "7:30 PM",
@@ -4353,45 +4327,6 @@
     "description": "In Tehran\u2019s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life while confronting the ethical compromises and political pressures that increasingly shape their futures. Shot in secret but far removed from familiar portrayals of Iran, directors Ataei and Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
     "runtime": "96 min",
     "director": ""
-  },
-  {
-    "title": "Thief",
-    "date": "2026-12-25",
-    "time": "9:45 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999000974-thief/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Eyes Wide Shut",
-    "date": "2026-12-25",
-    "time": "9:50 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999000045-eyes-wide-shut/",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Meet Me in St. Louis",
-    "date": "2026-12-26",
-    "time": "10:00 AM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4395?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "In the year leading up to the 1904 St. Louis World's Fair, the four Smith daughters learn lessons of life and love, even as they prepare for a reluctant move to New York.",
-    "runtime": "113 min",
-    "director": "",
-    "city": "LA"
   },
   {
     "title": "Coward",
@@ -4446,19 +4381,6 @@
     "director": "Markus Schleinzer"
   },
   {
-    "title": "Fantasia",
-    "date": "2026-12-26",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31633",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "La Gradiva",
     "date": "2026-12-26",
     "time": "11:30 AM",
@@ -4472,19 +4394,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "Black Narcissus",
-    "date": "2026-12-26",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31634",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "ALL OF A SUDDEN",
     "date": "2026-12-26",
     "time": "12:15 PM",
@@ -4495,32 +4404,6 @@
     "city": "NYC",
     "description": "In the latest film by Oscar\u00ae-winning director Ry\u00fbsuke Hamaguchi (DRIVE MY CAR), Virginie Efira (BENEDETTA) stars as Marie-Lou, the progressive director of a nursing home in the Parisian suburbs. Her life changes when she meets Mari (Tao Okamoto), Japanese playwright. As the two women reckon with the lives they have lived, they find new ways to make sense of the time that remains. Following caregivers as they navigate the tensions between idealism and pragmatism, Hamaguchi crafts a film that rests fully in the present, attentive to the delicate unfolding of thought, feeling, and human connection.",
     "runtime": "196 min",
-    "director": ""
-  },
-  {
-    "title": "All of a Sudden",
-    "date": "2026-12-26",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85764",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-26",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85786",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
     "director": ""
   },
   {
@@ -4615,45 +4498,6 @@
     "director": "Markus Schleinzer"
   },
   {
-    "title": "Fatherland",
-    "date": "2026-12-26",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84774/85734",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Tree of Life",
-    "date": "2026-12-26",
-    "time": "1:35 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31635",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Train",
-    "date": "2026-12-26",
-    "time": "1:40 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31638",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Gremlins 2: The New Batch",
     "date": "2026-12-26",
     "time": "2:00 pm",
@@ -4691,19 +4535,6 @@
     "description": "All screenings on a new 35mm print of the 4K restoration of the film. An enduring, singular masterpiece of cinema starring Academy Award-winner Vanessa Redgrave and Oliver Reed, KEN RUSSELL\u2019S THE DEVILS is a prescient epic of obsession and corruption \u2013 and a defining work of art from seminal filmmaker Ken Russell. Assembled from the original camera negative, this new 4K restoration presents Ken Russell\u2019s definitive vision of The Devils by referencing the edit he privately constructed in 2004. The film\u2019s sound has been remastered from original English Composite 35mm Mag Film, transferred at 96kHz, plus other original film elements in selected spots as needed. The Picture and Sound restoration was performed by Warner Bros. Post Production Creative Services, Water Tower Color, and Warner Bros. Sound.",
     "runtime": "114 min",
     "director": "Ken Russell"
-  },
-  {
-    "title": "The Further Mis-Adventures of Cliff Booth 35mm",
-    "date": "2026-12-26",
-    "time": "2:30 PM",
-    "format": "35mm",
-    "venue": "Vista Theater",
-    "venue_short": "Vista",
-    "url": "https://ticketing.uswest.veezi.com/purchase/4458?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
-    "description": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth, only this time it\u2019s 1977 and it\u2019s a very different Hollywood. Directed by David Fincher from a screenplay by Quentin Tarantino, the film also stars Elizabeth Debicki, Scott Caan, Carla Gugino, Yahya Abdul-Mateen II and Peter Weller.",
-    "runtime": "141 min",
-    "director": "",
-    "city": "LA"
   },
   {
     "title": "Nuisance Bear",
@@ -4758,19 +4589,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-26",
-    "time": "2:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85525?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "Luca in 3D",
     "date": "2026-12-26",
     "time": "3:00 PM",
@@ -4797,45 +4615,6 @@
     "city": "LA"
   },
   {
-    "title": "Minotaur",
-    "date": "2026-12-26",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85743",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Coward",
-    "date": "2026-12-26",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18665/",
-    "city": "London",
-    "description": "Two soldiers fall in love while putting on a show for their regiment during the First World War in this French romantic drama.",
-    "runtime": "127 min",
-    "director": "Lukas Dhont"
-  },
-  {
-    "title": "Ebenezer: A Christmas Carol",
-    "date": "2026-12-26",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85528?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-    "runtime": "116 min",
-    "director": "Ti West"
-  },
-  {
     "title": "ACCIDENT",
     "date": "2026-12-26",
     "time": "3:10 PM",
@@ -4849,32 +4628,6 @@
     "director": "Joseph Losey"
   },
   {
-    "title": "Dune: Part Three",
-    "date": "2026-12-26",
-    "time": "3:10 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18664/",
-    "city": "London",
-    "description": "Villeneuve\u2019s impressive take on Frank Herbert\u2019s space saga reaches its conclusion. Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul faces the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "Jumanji: Open World",
-    "date": "2026-12-26",
-    "time": "3:10 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85526?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Rose (Open Captioning)",
     "date": "2026-12-26",
     "time": "3:15 PM",
@@ -4886,32 +4639,6 @@
     "description": "",
     "runtime": "94 min",
     "director": "Markus Schleinzer"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-26",
-    "time": "3:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85787",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "The Angry Birds Movie 3",
-    "date": "2026-12-26",
-    "time": "3:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85527?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
-    "runtime": "98 min",
-    "director": "John Rice"
   },
   {
     "title": "Coward",
@@ -4953,45 +4680,6 @@
     "director": ""
   },
   {
-    "title": "All of a Sudden",
-    "date": "2026-12-26",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84866/85765",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-26",
-    "time": "4:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85529?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
-    "title": "Ikiru",
-    "date": "2026-12-26",
-    "time": "4:20 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31636",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "TROUBLE IN PARADISE",
     "date": "2026-12-26",
     "time": "4:30 PM",
@@ -5003,19 +4691,6 @@
     "description": "\u201cYou are a crook. I want you as a crook. I love you as a crook. I worship you as a crook.\u201d Partners in crime and romance, Herbert Marshall (Gaston) and Miriam Hopkins (Lily) hatch a plan to rob perfume executive Kay Francis (Mariette), sending Gaston in as personal secretary to their employer. The plan is afoot and the joint is cased... until Gaston falls in love with Mariette and is forced to choose in a film that pairs grace and elegance with swindling and social vulgarities.",
     "runtime": "83 min",
     "director": "Ernst Lubitsch"
-  },
-  {
-    "title": "Thief",
-    "date": "2026-12-26",
-    "time": "4:30 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31637",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "The History of Concrete",
@@ -5057,58 +4732,6 @@
     "director": ""
   },
   {
-    "title": "Dune: Part Three",
-    "date": "2026-12-26",
-    "time": "4:55 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85530?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "runtime": "140 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "The History of Concrete",
-    "date": "2026-12-26",
-    "time": "5:00 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
-    "city": "London",
-    "description": "On Wednesday 6th January, Director John Wilson joins us for a Q&A at 18:00 and an Extended Intro at 21:00. Following the finale of his TV series, filmmaker John Wilson looks to the bedrock of his beloved New York City for inspiration and structure. Concrete, the world's most widely used building material, appears as an ever-present life force, and John sets out to make the definitive documentary on the matter. To tell this seemingly drab story, he decides to use the industry-approved Hallmark formula to increase his movie's appeal. But his foundation soon begins to crumble \u2013 literally and figuratively \u2013 as he struggles to balance artistic freedom with the realities of the modern film industry.",
-    "runtime": "101 min",
-    "director": "John Wilson"
-  },
-  {
-    "title": "Amelie - 25th Anniversary",
-    "date": "2026-12-26",
-    "time": "5:15 PM",
-    "format": "35mm",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/1870384/amelie-25th-anniversary/",
-    "city": "London",
-    "description": "23-year-old Am\u00e9lie is lonely. After an isolating childhood, she moves to Paris and becomes a waitress at the Caf\u00e9 des Deux Moulins, a bar restaurant filled with a colourful cast of diners and employees. One night, Am\u00e9lie happens across a box of treasures hidden in her apartment, left by a little boy in the Fifties, that changes the course of her life. Henceforth, she dedicates herself to giving back to her community, tracking down the owner of these keepsakes, consoling a widowed neighbour and befriending a reclusive artist. When completing these good deeds, she crosses paths with Nino, a photobooth collagist who shares her oddball sensibilities. She quickly falls in love with him.",
-    "runtime": "123 min",
-    "director": "Jean-Pierre Jeunet"
-  },
-  {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-26",
-    "time": "5:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85531?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "Rose",
     "date": "2026-12-26",
     "time": "5:30 PM",
@@ -5135,45 +4758,6 @@
     "director": ""
   },
   {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "date": "2026-12-26",
-    "time": "5:40 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85534?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-    "runtime": "158 min",
-    "director": "John Patton Ford"
-  },
-  {
-    "title": "La Gradiva",
-    "date": "2026-12-26",
-    "time": "5:45 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18666/",
-    "city": "London",
-    "description": "Marine Atlan's evocative coming-of-age drama, in which a school trip to Pompeii becomes an exploration of adolescent desire, sexuality and self-discovery.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
-    "title": "The Angry Birds Movie 3",
-    "date": "2026-12-26",
-    "time": "5:50 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85532?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
-    "runtime": "98 min",
-    "director": "John Rice"
-  },
-  {
     "title": "La Gradiva",
     "date": "2026-12-26",
     "time": "6:00 PM",
@@ -5187,32 +4771,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "Minotaur",
-    "date": "2026-12-26",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/84896/85744",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Jumanji: Open World",
-    "date": "2026-12-26",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85533?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "La Gradiva",
     "date": "2026-12-26",
     "time": "6:15 PM",
@@ -5224,19 +4782,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Paper Tiger",
-    "date": "2026-12-26",
-    "time": "6:15 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18667/",
-    "city": "London",
-    "description": "In James Gray\u2019s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
-    "runtime": "115 min",
-    "director": "James Gray"
   },
   {
     "title": "THE DEPARTED",
@@ -5434,32 +4979,6 @@
     "director": ""
   },
   {
-    "title": "Heat",
-    "date": "2026-12-26",
-    "time": "7:45 PM",
-    "format": "35mm",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628531/",
-    "city": "London",
-    "description": "A group of high-end professional thieves start to feel the heat from the LAPD when they unknowingly leave a verbal clue at their latest heist. Original Cut from a 35mm print.",
-    "runtime": "171 min",
-    "director": "Michael Mann"
-  },
-  {
-    "title": "You Can See Everything",
-    "date": "2026-12-26",
-    "time": "7:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85535?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Thirty-four days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-    "runtime": "174 min",
-    "director": "Lance Oppenheim, Nathan Fielder"
-  },
-  {
     "title": "Entrapment",
     "date": "2026-12-26",
     "time": "8:00 PM",
@@ -5484,45 +5003,6 @@
     "description": "A country home on a warm summer night; the sound of a sickening car crash; a startled horse; a white-clad woman with a feathery boa; a curious dog. A long Sunday that begins with guests, expected and unexpected, arriving for lunch, and then staying for supper, and then overnight; interspersed with clumsy tennis, near-silent walks through an idyllic countryside, drinkers upending their beer glasses to clear for the whiskey, and... \u201cWhat room is everybody in?\u201d Oxford don Dirk Bogarde\u2019s mid-life crisis, struggling with the tensions, rivalries, lusts and distrusts shared with his students Michael York and Jacqueline Sassard, pregnant wife Vivien Merchant, and unpleasant bespectacled colleague Stanley Baker, as the flashbacks unfold a\u0300 la Alain Resnais, including a wispy, dreamlike reunion with old flame Delphine Seyrig (Last Year at Marienbad).",
     "runtime": "105 min",
     "director": "Joseph Losey"
-  },
-  {
-    "title": "Wings of Desire [Der Himmel \u00fcber Berlin]",
-    "date": "2026-12-26",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/3646102/wings-of-desire-der-himmel-ber-berlin/",
-    "city": "London",
-    "description": "Two angels, Damiel (Bruno Ganz) and Cassiel (Otto Sander), glide through the streets of Berlin, observing the bustling population, providing invisible rays of hope to the distressed but never interacting with them. When Damiel falls in love with lonely trapeze artist Marion (Solveig Dommartin), the angel longs to experience life in the physical world, and finds--with some words of wisdom from actor Peter Falk (playing himself) -- that it might be possible for him to take human form.",
-    "runtime": "128 min",
-    "director": "Wim Wenders"
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-26",
-    "time": "8:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85536?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
-    "title": "Dune: Part Three",
-    "date": "2026-12-26",
-    "time": "8:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85537?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "runtime": "140 min",
-    "director": "Denis Villeneuve"
   },
   {
     "title": "Prometheus in 3D",
@@ -5564,19 +5044,6 @@
     "director": "Na Hong-Jin"
   },
   {
-    "title": "Santiago: The Camino Therapy",
-    "date": "2026-12-26",
-    "time": "8:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85538?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "A woman carrying a past she is trying to come to terms with and a rebellious teenager struggling to contain his anger, set out on a pilgrimage to Santiago de Compostela. The trail becomes a space for both confrontation and healing.",
-    "runtime": "114 min",
-    "director": "Yann Samuell"
-  },
-  {
     "title": "THE FRIEND'S HOUSE IS HERE",
     "date": "2026-12-26",
     "time": "8:40 PM",
@@ -5601,58 +5068,6 @@
     "description": "",
     "runtime": "",
     "director": ""
-  },
-  {
-    "title": "Dune: Part Three",
-    "date": "2026-12-26",
-    "time": "8:45 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18668/",
-    "city": "London",
-    "description": "Villeneuve\u2019s impressive take on Frank Herbert\u2019s space saga reaches its conclusion. Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul faces the consequences of his reign as old allies return, new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves.",
-    "runtime": "150 min",
-    "director": "Denis Villeneuve"
-  },
-  {
-    "title": "Jumanji: Open World",
-    "date": "2026-12-26",
-    "time": "8:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85539?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Coward",
-    "date": "2026-12-26",
-    "time": "9:00 PM",
-    "format": "DCP",
-    "venue": "The Castle Cinema",
-    "venue_short": "Castle",
-    "url": "https://thecastlecinema.com/bookings/18669/",
-    "city": "London",
-    "description": "Two soldiers fall in love while putting on a show for their regiment during the First World War in this French romantic drama.",
-    "runtime": "127 min",
-    "director": "Lukas Dhont"
-  },
-  {
-    "title": "I See Buildings Fall Like Lightning",
-    "date": "2026-12-26",
-    "time": "9:00 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85540?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they\u2019re thirty, and the future they imagined is slipping quietly out of reach. I SEE BUILDINGS FALL LIKE LIGHTNING contains a sequence of flashing lights, which might affect viewers with photosensitive epilepsy",
-    "runtime": "109 min",
-    "director": "Clio Barnard"
   },
   {
     "title": "La Gradiva",
@@ -5705,19 +5120,6 @@
     "description": "Sat Dec 5: Q&A w/ dirs. Gabriela Osio Vanden & Jack Weisman after 6:30 show! Winner of the U.S. Documentary Grand Jury Prize at the Sundance Film Festival and hailed by Werner Herzog as \u201ctruly groundbreaking\u201d, Nuisance Bear places viewers inside the world of a polar bear to deliver a cinematic pressure cooker and an urgent parable for our times. Filmmakers Gabriela Osio Vanden and Jack Weisman follow a polar bear in Churchill, Manitoba \u2014 the self-styled \u201cPolar Bear Capital of the World\u201d \u2014 forced to navigate tourists, wildlife officers and hunters as climate change pushes it into town. Guided by Inuit narrator Mike Tunalaaq Gibbons, whose perspective resists simplification, Nuisance Bear overturns the conventions of the nature documentary to ask: when a sacred predator is branded a \u201cnuisance,\u201d who truly belongs in this shared landscape? Opens Fri, Dec 4, additional showtimes to be announced.",
     "runtime": "89 min",
     "director": "Gabriela Osio Vanden, Jack Weisman"
-  },
-  {
-    "title": "Club Kid",
-    "date": "2026-12-26",
-    "time": "9:45 pm",
-    "format": "Digital",
-    "venue": "Vidiots Foundation",
-    "venue_short": "Vidiots",
-    "url": "https://vidiotsfoundation.org/purchase/5044021/",
-    "description": "The hottest club in the city is our microcinema as we bring you Jordan Firstman\u2019s joyously heartfelt queer triumph to cure your holiday blues! A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. An authentic gem that will give you all the feels, fun, and festivity you could want for these long wintry nights!",
-    "runtime": "122 min",
-    "director": "Jordan Firstman",
-    "city": "LA"
   },
   {
     "title": "The Devils",
@@ -5876,19 +5278,6 @@
     "director": "Joe Dante"
   },
   {
-    "title": "HOPE",
-    "date": "2026-12-26",
-    "time": "5 PM",
-    "format": "DCP",
-    "venue": "Low Cinema",
-    "venue_short": "LowCinema",
-    "url": "https://lowcinema.com/checkout/3fc93171-5008-4ec2-b4cc-5b390072e446/",
-    "city": "NYC",
-    "description": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
-    "runtime": "156 min",
-    "director": "Na Hong-Jin"
-  },
-  {
     "title": "Meet Me in St. Louis",
     "date": "2026-12-27",
     "time": "10:00 AM",
@@ -5980,6 +5369,19 @@
     "director": ""
   },
   {
+    "title": "The Land Before Time",
+    "date": "2026-12-27",
+    "time": "11:15 AM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31644",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Angel's Egg",
     "date": "2026-12-27",
     "time": "11:15 AM",
@@ -6004,19 +5406,6 @@
     "description": "Two soldiers fall in love while putting on a show for their regiment during the First World War in this French romantic drama.",
     "runtime": "127 min",
     "director": "Lukas Dhont"
-  },
-  {
-    "title": "The Land Before Time",
-    "date": "2026-12-27",
-    "time": "11:15 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31644",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "La Gradiva",
@@ -6253,6 +5642,19 @@
     "director": "Markus Schleinzer"
   },
   {
+    "title": "A Tale of the Wind",
+    "date": "2026-12-27",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31646",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Fatherland",
     "date": "2026-12-27",
     "time": "1:00 PM",
@@ -6277,19 +5679,6 @@
     "description": "In this installment of the animated family comedy, Red and Silver navigate the chaos of parenthood while trying to keep their kids safe from an impending disaster.",
     "runtime": "98 min",
     "director": "John Rice"
-  },
-  {
-    "title": "A Tale of the Wind",
-    "date": "2026-12-27",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31646",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "La Haine",
@@ -6526,6 +5915,19 @@
     "city": "LA"
   },
   {
+    "title": "Saraband",
+    "date": "2026-12-27",
+    "time": "3:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31648",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Minotaur",
     "date": "2026-12-27",
     "time": "3:00 PM",
@@ -6565,19 +5967,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "Saraband",
-    "date": "2026-12-27",
-    "time": "3:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31648",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "RAISE THE RED LANTERN",
     "date": "2026-12-27",
     "time": "3:10 PM",
@@ -6589,6 +5978,19 @@
     "description": "Nineteen-year-old Songlian, a promising student whose family has been destroyed by her father\u2019s death, is forced to abandon her studies and marry into wealth, becoming the fourth and newest concubine of the aging, unseen Master Chen. Inside his walled estate, she discovers a household ruled by a merciless ritual: each night, red lanterns are lit outside the chambers of whichever wife the master chooses to visit, granting her privilege and status while the others are cast into cold irrelevance. Songlian is drawn into the orbit of her rivals, each shaped by years of fighting for the same scraps of attention. Determined at first to rise above the games, Songlian is gradually worn down by isolation and humiliation until she strikes back, trading secrets and favors to secure her place in Master Chen\u2019s hierarchy. As petty cruelty turns even more dire, Songlian is forced to confront what these desperate measures will cost her soul. Newly restored, RAISE THE RED LANTERN remains a landmark of Fifth Generation Chinese cinema and 1990s international film. The 4K restoration of RAISE THE RED LANTERN was carried out by the Udine Far East Film Festival on the occasion of its 26th edition. The original image and sound negatives were used under the supervision of Director Zhang Yimou. The vintage positive copy, presented at the 1991 Venice International Film Festival and preserved at the Venice Biennale's Historical Archive of Contemporary Arts, was used for color reference. The restoration was made in 2024 at L'Immagine Ritrovata (Hong Kong \u2013 Bologna).",
     "runtime": "125 min",
     "director": "Zhang Yimou"
+  },
+  {
+    "title": "Millennium Mambo",
+    "date": "2026-12-27",
+    "time": "3:10 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31647",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
   },
   {
     "title": "DONT LOOK BACK",
@@ -6612,19 +6014,6 @@
     "venue_short": "Peckhamplex",
     "url": "https://ticketing.eu.veezi.com/purchase/85548?siteToken=f3d16dvfdem7nzemve42hxwj68",
     "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "Millennium Mambo",
-    "date": "2026-12-27",
-    "time": "3:10 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31647",
-    "city": "NYC",
     "description": "",
     "runtime": "",
     "director": ""
@@ -6929,19 +6318,6 @@
     "director": "Lukas Dhont"
   },
   {
-    "title": "The Cat in the Hat",
-    "date": "2026-12-27",
-    "time": "5:20 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85553?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
-    "runtime": "107 min",
-    "director": "Alessandro Carloni, Erica Rivinoja"
-  },
-  {
     "title": "A Tale of Winter",
     "date": "2026-12-27",
     "time": "5:20 PM",
@@ -6953,6 +6329,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "The Cat in the Hat",
+    "date": "2026-12-27",
+    "time": "5:20 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85553?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, doing what he does best\u2014 spreading joy to \u201chappyless\u201d kids. In the film, The Cat takes on his toughest assignment yet\u2026 to cheer a pair of siblings struggling with their move to a new town.",
+    "runtime": "107 min",
+    "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
     "title": "Under The Skin",
@@ -7358,6 +6747,19 @@
     "director": ""
   },
   {
+    "title": "Climax",
+    "date": "2026-12-27",
+    "time": "7:45 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31651",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "All of a Sudden",
     "date": "2026-12-27",
     "time": "7:45 PM",
@@ -7410,19 +6812,6 @@
     "director": "Lance Oppenheim, Nathan Fielder"
   },
   {
-    "title": "Climax",
-    "date": "2026-12-27",
-    "time": "7:45 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31651",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "RAISE THE RED LANTERN",
     "date": "2026-12-27",
     "time": "7:50 PM",
@@ -7455,7 +6844,7 @@
     "format": "DCP",
     "venue": "Prince Charles Cinema",
     "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628470/",
+    "url": "https://princecharlescinema.com/film/31617453/project-hail-mary/",
     "city": "London",
     "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "runtime": "157 min",
@@ -7930,6 +7319,19 @@
     "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
+    "title": "The Lost World",
+    "date": "2026-12-28",
+    "time": "12:30 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31693",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Labyrinth - 40th Anniversary",
     "date": "2026-12-28",
     "time": "12:30 PM",
@@ -7956,19 +7358,6 @@
     "director": "Josie Trinidad, Jason Hand"
   },
   {
-    "title": "The Lost World",
-    "date": "2026-12-28",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31693",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Naza",
     "date": "2026-12-28",
     "time": "12:40 PM",
@@ -7982,19 +7371,6 @@
     "director": "Yuval Abraham, Rachel Szor"
   },
   {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-28",
-    "time": "12:45 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85565?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
     "title": "Carol [DCP]",
     "date": "2026-12-28",
     "time": "12:45 PM",
@@ -8005,6 +7381,19 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "date": "2026-12-28",
+    "time": "12:45 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85565?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
+    "runtime": "165 min",
     "director": ""
   },
   {
@@ -8281,6 +7670,19 @@
     "director": "Markus Schleinzer"
   },
   {
+    "title": "Magnolia",
+    "date": "2026-12-28",
+    "time": "3:15 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31696",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "La Gradiva",
     "date": "2026-12-28",
     "time": "3:15 PM",
@@ -8318,19 +7720,6 @@
     "description": "An impulsive and unconventional teenage girl named Billie Doe discovers secret magical abilities which, once unleashed, hurtle her out of suburbia and into a spectacle-filled journey through a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family myster...",
     "runtime": "109 min",
     "director": "Fawn Veerasunthorn & Jason Hand"
-  },
-  {
-    "title": "Magnolia",
-    "date": "2026-12-28",
-    "time": "3:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31696",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "The Angry Birds Movie 3",
@@ -8768,7 +8157,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://metrograph.com/film/9999002990-pather-panchali/",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31697",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -9054,7 +8443,7 @@
     "format": "DCP",
     "venue": "Electric Cinema Portobello",
     "venue_short": "Electric",
-    "url": "https://www.electriccinema.co.uk/tickets/87297",
+    "url": "https://www.electriccinema.co.uk/film/dune-part-three/",
     "city": "London",
     "description": "Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery.  As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "runtime": "150 min",
@@ -9165,19 +8554,6 @@
     "director": "Ken Russell"
   },
   {
-    "title": "Thief",
-    "date": "2026-12-28",
-    "time": "9:45 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31698",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Metropolitan",
     "date": "2026-12-28",
     "time": "9:45 PM",
@@ -9185,6 +8561,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31786",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Thief",
+    "date": "2026-12-28",
+    "time": "9:45 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31698",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -9373,6 +8762,19 @@
     "director": ""
   },
   {
+    "title": "The Godfather Part II",
+    "date": "2026-12-29",
+    "time": "12:15 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31700",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "All of a Sudden",
     "date": "2026-12-29",
     "time": "12:15 PM",
@@ -9399,19 +8801,6 @@
     "director": "Danny Boyle"
   },
   {
-    "title": "The Godfather Part II",
-    "date": "2026-12-29",
-    "time": "12:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31700",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "The Cat in the Hat",
     "date": "2026-12-29",
     "time": "12:20 PM",
@@ -9425,19 +8814,6 @@
     "director": "Alessandro Carloni, Erica Rivinoja"
   },
   {
-    "title": "Disney's Hexed",
-    "date": "2026-12-29",
-    "time": "12:30 PM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85589?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
-    "runtime": "109 min",
-    "director": "Josie Trinidad, Jason Hand"
-  },
-  {
     "title": "Testament of Orpheus",
     "date": "2026-12-29",
     "time": "12:30 PM",
@@ -9449,6 +8825,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Disney's Hexed",
+    "date": "2026-12-29",
+    "time": "12:30 PM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85589?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "An awkward teenage boy and his Type-A mom discover that what makes him unusual might be magical powers that will turn their lives and a secret world of magic upside down.",
+    "runtime": "109 min",
+    "director": "Josie Trinidad, Jason Hand"
   },
   {
     "title": "Naza",
@@ -10920,6 +10309,19 @@
     "director": "Markus Schleinzer"
   },
   {
+    "title": "Die Hard [35mm]",
+    "date": "2026-12-30",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31713",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Fatherland",
     "date": "2026-12-30",
     "time": "1:00 PM",
@@ -10946,13 +10348,13 @@
     "director": "John Rice"
   },
   {
-    "title": "Die Hard [35mm]",
+    "title": "No Home Movie",
     "date": "2026-12-30",
-    "time": "1:00 PM",
+    "time": "1:15 PM",
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31713",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31711",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -10970,19 +10372,6 @@
     "description": "Set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery.  As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "runtime": "150 min",
     "director": "Denis Villeneuve"
-  },
-  {
-    "title": "No Home Movie",
-    "date": "2026-12-30",
-    "time": "1:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31711",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "Paper Tiger",
@@ -11271,6 +10660,19 @@
     "director": "Denis Villeneuve"
   },
   {
+    "title": "Parasite",
+    "date": "2026-12-30",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "All of a Sudden",
     "date": "2026-12-30",
     "time": "4:00 PM",
@@ -11295,19 +10697,6 @@
     "description": "Nearly two decades after Paul Atreides seized control of the Imperium, the young fighter has turned ruthless emperor. Old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Chadi, Paul ...",
     "runtime": "150 min",
     "director": "Denis Villeneuve"
-  },
-  {
-    "title": "Parasite",
-    "date": "2026-12-30",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "Avengers: Doomsday",
@@ -12025,19 +11414,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "La Gradiva",
-    "date": "2026-12-30",
-    "time": "9:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85161/85805",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Boogie Nights",
     "date": "2026-12-30",
     "time": "9:15 PM",
@@ -12045,6 +11421,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31718",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "La Gradiva",
+    "date": "2026-12-30",
+    "time": "9:15 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85161/85805",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -12207,19 +11596,6 @@
     "director": "Marine Atlan"
   },
   {
-    "title": "Avengers: Doomsday",
-    "date": "2026-12-31",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "Peckhamplex",
-    "venue_short": "Peckhamplex",
-    "url": "https://ticketing.eu.veezi.com/purchase/85631?siteToken=f3d16dvfdem7nzemve42hxwj68",
-    "city": "London",
-    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
-    "runtime": "165 min",
-    "director": ""
-  },
-  {
     "title": "The Gold Rush",
     "date": "2026-12-31",
     "time": "11:30 AM",
@@ -12230,6 +11606,19 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "date": "2026-12-31",
+    "time": "11:30 AM",
+    "format": "DCP",
+    "venue": "Peckhamplex",
+    "venue_short": "Peckhamplex",
+    "url": "https://ticketing.eu.veezi.com/purchase/85631?siteToken=f3d16dvfdem7nzemve42hxwj68",
+    "city": "London",
+    "description": "In \u201cAvengers: Doomsday,\u201d beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they\u2019ve ever encountered.",
+    "runtime": "165 min",
     "director": ""
   },
   {
@@ -12441,19 +11830,6 @@
     "director": "Rob Reiner"
   },
   {
-    "title": "You Can See Everything (15) (AD)",
-    "date": "2026-12-31",
-    "time": "1:35 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/you-can-see-everything",
-    "city": "London",
-    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
-    "runtime": "175 min",
-    "director": "Nathan Fielder, Lance Oppenheim"
-  },
-  {
     "title": "The Sacrifice",
     "date": "2026-12-31",
     "time": "1:35 PM",
@@ -12465,6 +11841,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "You Can See Everything (15) (AD)",
+    "date": "2026-12-31",
+    "time": "1:35 PM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/you-can-see-everything",
+    "city": "London",
+    "description": "34 days before she\u2019s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew led by Nathan Fielder to document her every move.",
+    "runtime": "175 min",
+    "director": "Nathan Fielder, Lance Oppenheim"
   },
   {
     "title": "Dune: Part Three (12A) (AD)",
@@ -13403,19 +12792,6 @@
     "city": "LA"
   },
   {
-    "title": "Goodbye South, Goodbye",
-    "date": "2027-01-01",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85306/85307",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "The Tree of Life",
     "date": "2027-01-01",
     "time": "1:00 PM",
@@ -13436,6 +12812,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31733",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Goodbye South, Goodbye",
+    "date": "2027-01-01",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85306/85307",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -14547,6 +13936,19 @@
     "director": "Robert Eggers"
   },
   {
+    "title": "Boogie Nights",
+    "date": "2027-01-02",
+    "time": "2:50 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31742",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Coward (15) (AD)",
     "date": "2027-01-02",
     "time": "2:50 PM",
@@ -14571,19 +13973,6 @@
     "description": "Master arthouse filmmaker Robert Eggers ' latest horror is a t ale of devotion, damnation and the devil within, set in 13th-century England.",
     "runtime": "120 min",
     "director": "Robert Eggers"
-  },
-  {
-    "title": "Boogie Nights",
-    "date": "2027-01-02",
-    "time": "2:50 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31742",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "LAST YEAR AT MARIENBAD",
@@ -14872,19 +14261,6 @@
     "director": ""
   },
   {
-    "title": "Goodbye South, Goodbye",
-    "date": "2027-01-02",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85306/85313",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Climax",
     "date": "2027-01-02",
     "time": "6:00 PM",
@@ -14898,13 +14274,13 @@
     "director": ""
   },
   {
-    "title": "La Gradiva",
+    "title": "Goodbye South, Goodbye",
     "date": "2027-01-02",
-    "time": "6:15 PM",
+    "time": "6:00 PM",
     "format": "DCP",
     "venue": "Film at Lincoln Center",
     "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85830/85835",
+    "url": "https://purchase.filmlinc.org/85306/85313",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -14918,6 +14294,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31748",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "La Gradiva",
+    "date": "2027-01-02",
+    "time": "6:15 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85830/85835",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -15041,19 +14430,6 @@
     "director": "James Grey"
   },
   {
-    "title": "La Gradiva (15)",
-    "date": "2027-01-02",
-    "time": "8:10 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/preview-screenings-la-gradiva",
-    "city": "London",
-    "description": "In Marine Atlan 's stunning directorial debut, a class of French high school students travels to Pompeii as their desires start to surface with unexpected intensity.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
     "title": "Phantom Thread [35mm]",
     "date": "2027-01-02",
     "time": "8:10 PM",
@@ -15065,6 +14441,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "La Gradiva (15)",
+    "date": "2027-01-02",
+    "time": "8:10 PM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/preview-screenings-la-gradiva",
+    "city": "London",
+    "description": "In Marine Atlan 's stunning directorial debut, a class of French high school students travels to Pompeii as their desires start to surface with unexpected intensity.",
+    "runtime": "145 min",
+    "director": "Marine Atlan"
   },
   {
     "title": "Die Hard With A Vengeance",
@@ -15301,19 +14690,6 @@
     "city": "LA"
   },
   {
-    "title": "Members' Screening: La Gradiva (15)",
-    "date": "2027-01-03",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/preview-screenings-la-gradiva",
-    "city": "London",
-    "description": "In Marine Atlan 's stunning directorial debut, a class of French high school students travels to Pompeii as their desires start to surface with unexpected intensity.",
-    "runtime": "145 min",
-    "director": "Marine Atlan"
-  },
-  {
     "title": "Fantasia",
     "date": "2027-01-03",
     "time": "11:00 AM",
@@ -15325,6 +14701,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Members' Screening: La Gradiva (15)",
+    "date": "2027-01-03",
+    "time": "11:00 AM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/preview-screenings-la-gradiva",
+    "city": "London",
+    "description": "In Marine Atlan 's stunning directorial debut, a class of French high school students travels to Pompeii as their desires start to surface with unexpected intensity.",
+    "runtime": "145 min",
+    "director": "Marine Atlan"
   },
   {
     "title": "Carol [DCP]",
@@ -15496,19 +14885,6 @@
     "director": ""
   },
   {
-    "title": "WERWULF",
-    "date": "2027-01-03",
-    "time": "1:45 PM",
-    "format": "DCP",
-    "venue": "Rio Cinema",
-    "venue_short": "Rio",
-    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472015.TcsSection_936",
-    "city": "London",
-    "description": "From New Years Day, bear witness to Robert Eggers' most visceral, haunting and brutal cinematic experience to date... WERWULF is a harrowing tale of devotion and damnation. England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but wit...",
-    "runtime": "120 min",
-    "director": "Robert Eggers"
-  },
-  {
     "title": "Tabu: A Story of the South Seas",
     "date": "2027-01-03",
     "time": "1:45 PM",
@@ -15520,6 +14896,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "WERWULF",
+    "date": "2027-01-03",
+    "time": "1:45 PM",
+    "format": "DCP",
+    "venue": "Rio Cinema",
+    "venue_short": "Rio",
+    "url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3472015.TcsSection_936",
+    "city": "London",
+    "description": "From New Years Day, bear witness to Robert Eggers' most visceral, haunting and brutal cinematic experience to date... WERWULF is a harrowing tale of devotion and damnation. England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but wit...",
+    "runtime": "120 min",
+    "director": "Robert Eggers"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth 35mm",
@@ -15769,6 +15158,19 @@
     "city": "LA"
   },
   {
+    "title": "Moolaad\u00e9",
+    "date": "2027-01-03",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31756",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Minotaur",
     "date": "2027-01-03",
     "time": "4:00 PM",
@@ -15792,19 +15194,6 @@
     "city": "London",
     "description": "See the best of HONK!\u2019s archive of 8mm hardcore loops from golden age of porn - digitised and restored by the curators and presented with original musical scores from a variety of perverted noise musicians. Witness good triumph over evil in BATMAN AND ROBIN VS DICKNOSE, a young Jamie Gillis and Serena in bisexual scene THE BIRTHDAY PARTY, and even find out what\u2019s given SON OF QUAZIMODO the \u201chump\u201d\u2026 and MUCH MORE!!!\nHONK! Adult Magazine is created by a husband and wife team a.k.a. GREASY CINEMA, who collect and preserve adult media - in print and on film - curating the weirdest and wildest of the absurd and obscure for the world to see. HONK! Adult Magazine combines vintage and contemporary treasures to celebrate how freakish humanity can be.\nWith a porno market in our basement all day!",
     "runtime": "90 min",
-    "director": ""
-  },
-  {
-    "title": "Moolaad\u00e9",
-    "date": "2027-01-03",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31756",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
     "director": ""
   },
   {
@@ -15964,19 +15353,6 @@
     "city": "LA"
   },
   {
-    "title": "Goodbye South, Goodbye",
-    "date": "2027-01-03",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85306/85317",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Fanny and Alexander (Theatrical version)",
     "date": "2027-01-03",
     "time": "6:00 PM",
@@ -15984,6 +15360,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://metrograph.com/film/9999003566-fanny-and-alexander-theatrical-version/",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Goodbye South, Goodbye",
+    "date": "2027-01-03",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85306/85317",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -16471,19 +15860,6 @@
     "director": "Denis Villeneuve"
   },
   {
-    "title": "Goodbye South, Goodbye",
-    "date": "2027-01-04",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85306/85319",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Stalker",
     "date": "2027-01-04",
     "time": "1:00 PM",
@@ -16504,6 +15880,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31861",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Goodbye South, Goodbye",
+    "date": "2027-01-04",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85306/85319",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -16627,19 +16016,6 @@
     "director": ""
   },
   {
-    "title": "Minotaur",
-    "date": "2027-01-04",
-    "time": "4:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85810/85818",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "The Day She Returns",
     "date": "2027-01-04",
     "time": "4:00 PM",
@@ -16647,6 +16023,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31863",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Minotaur",
+    "date": "2027-01-04",
+    "time": "4:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85810/85818",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -16692,19 +16081,6 @@
     "director": "Lukas Dhnot"
   },
   {
-    "title": "Paper Tiger (15) (AD)",
-    "date": "2027-01-04",
-    "time": "5:50 PM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/paper-tiger",
-    "city": "London",
-    "description": "James Gray returns to his New York roots with a tense crime thriller exploring family ties and the Russian mob, starring Miles Teller, Adam Driver and Scarlett Johansson.",
-    "runtime": "60 min",
-    "director": "James Gray"
-  },
-  {
     "title": "7 Women",
     "date": "2027-01-04",
     "time": "5:50 PM",
@@ -16716,6 +16092,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Paper Tiger (15) (AD)",
+    "date": "2027-01-04",
+    "time": "5:50 PM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/paper-tiger",
+    "city": "London",
+    "description": "James Gray returns to his New York roots with a tense crime thriller exploring family ties and the Russian mob, starring Miles Teller, Adam Driver and Scarlett Johansson.",
+    "runtime": "60 min",
+    "director": "James Gray"
   },
   {
     "title": "Goodbye South, Goodbye",
@@ -17225,6 +16614,32 @@
     "director": ""
   },
   {
+    "title": "A Bridge Too Far",
+    "date": "2027-01-05",
+    "time": "2:00 PM",
+    "format": "DVD",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4532?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "The story of Operation Market Garden\u2014a failed attempt by the allies in the latter stages of WWII to end the war quickly by securing three bridges in Holland allowing access over the Rhine into Germany. A combination of poor allied intelligence and the presence of two crack German panzer divisions meant that the final part of this operation (the bridge in Arnhem over the Rhine) was doomed to failure.",
+    "runtime": "175 min",
+    "director": "",
+    "city": "LA"
+  },
+  {
+    "title": "The Umbrellas of Cherbourg",
+    "date": "2027-01-05",
+    "time": "2:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31871",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "All of a Sudden",
     "date": "2027-01-05",
     "time": "2:00 PM",
@@ -17249,19 +16664,6 @@
     "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "runtime": "114 min",
     "director": "James Gray"
-  },
-  {
-    "title": "The Umbrellas of Cherbourg",
-    "date": "2027-01-05",
-    "time": "2:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31871",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "You Can See Everything",
@@ -17511,6 +16913,19 @@
     "director": ""
   },
   {
+    "title": "Ikiru",
+    "date": "2027-01-05",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31875",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Bodet: Impeccables Garde-\u00e0-vous + Trop Injuste!",
     "date": "2027-01-05",
     "time": "6:30 PM",
@@ -17548,19 +16963,6 @@
     "description": "Who\u2019s that girl? If you\u2019ve been riding the New York subway lately you\u2019ll have seen her face plastered all over the carriages. Her name\u2019s Wren, she\u2019s from New Jersey and she put the pictures up herself. All she needs now is a band to manage, a place to sleep and somebody to pay for breakfast. A sweet kid living in a van offers two out of three. Unfortunately, she\u2019s got her eye on Richard Hell.\nThree years before DESPERATELY SEEKING SUSAN, Susan Seidelman took a 16mm camera out onto the streets of downtown Manhattan and came back with this gloriously scruffy portrait of a punk scene already halfway out the door. Susan Berman is a magnificent pain in the arse as Wren. Music by The Feelies.",
     "runtime": "93 min",
     "director": "Susan Seidelman"
-  },
-  {
-    "title": "Ikiru",
-    "date": "2027-01-05",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31875",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "Remake",
@@ -17797,19 +17199,6 @@
     "director": "James Grey"
   },
   {
-    "title": "La Gradiva",
-    "date": "2027-01-05",
-    "time": "9:15 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85830/85845",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Nocturama",
     "date": "2027-01-05",
     "time": "9:15 PM",
@@ -17817,6 +17206,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31877",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "La Gradiva",
+    "date": "2027-01-05",
+    "time": "9:15 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85830/85845",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -17914,6 +17316,19 @@
     "director": ""
   },
   {
+    "title": "Once Upon A Time In The West",
+    "date": "2027-01-06",
+    "time": "1:15 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31885",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Coward",
     "date": "2027-01-06",
     "time": "1:15 PM",
@@ -17940,19 +17355,6 @@
     "director": "Angela Schanelec"
   },
   {
-    "title": "Once Upon A Time In The West",
-    "date": "2027-01-06",
-    "time": "1:15 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31885",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Phantom Thread [35mm]",
     "date": "2027-01-06",
     "time": "1:30 PM",
@@ -17964,6 +17366,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "Grizzly/Prophecy",
+    "date": "2027-01-06",
+    "time": "2:00 PM",
+    "format": "VHS",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4533?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "",
+    "runtime": "",
+    "director": "",
+    "city": "LA"
   },
   {
     "title": "La bola negra",
@@ -18252,6 +17667,19 @@
     "director": ""
   },
   {
+    "title": "Calamity",
+    "date": "2027-01-06",
+    "time": "7:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31883",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "All of a Sudden",
     "date": "2027-01-06",
     "time": "7:00 PM",
@@ -18276,19 +17704,6 @@
     "description": "From New Years Day, bear witness to Robert Eggers' most visceral, haunting and brutal cinematic experience to date... WERWULF is a harrowing tale of devotion and damnation. England, 1305. A mute medieval peasant, haunted by childhood trauma, leads a quiet life raising a family on their farm, but wit...",
     "runtime": "120 min",
     "director": "Robert Eggers"
-  },
-  {
-    "title": "Calamity",
-    "date": "2027-01-06",
-    "time": "7:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31883",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "SPIDER-MAN: BRAND NEW DAY",
@@ -18434,19 +17849,6 @@
     "director": "Tobe Hooper"
   },
   {
-    "title": "The History of Concrete",
-    "date": "2027-01-06",
-    "time": "9:00 PM",
-    "format": "DCP",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
-    "city": "London",
-    "description": "On Wednesday 6th January, Director John Wilson joins us for a Q&A at 18:00 and an Extended Intro at 21:00. Following the finale of his TV series, filmmaker John Wilson looks to the bedrock of his beloved New York City for inspiration and structure. Concrete, the world's most widely used building material, appears as an ever-present life force, and John sets out to make the definitive documentary on the matter. To tell this seemingly drab story, he decides to use the industry-approved Hallmark formula to increase his movie's appeal. But his foundation soon begins to crumble \u2013 literally and figuratively \u2013 as he struggles to balance artistic freedom with the realities of the modern film industry.",
-    "runtime": "101 min",
-    "director": "John Wilson"
-  },
-  {
     "title": "Eyes Wide Shut",
     "date": "2027-01-06",
     "time": "9:00 PM",
@@ -18460,17 +17862,17 @@
     "director": ""
   },
   {
-    "title": "La Gradiva",
+    "title": "The History of Concrete",
     "date": "2027-01-06",
-    "time": "9:15 PM",
+    "time": "9:00 PM",
     "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85830/85856",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
+    "venue": "Prince Charles Cinema",
+    "venue_short": "PCC",
+    "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
+    "city": "London",
+    "description": "On Wednesday 6th January, Director John Wilson joins us for a Q&A at 18:00 and an Extended Intro at 21:00. Following the finale of his TV series, filmmaker John Wilson looks to the bedrock of his beloved New York City for inspiration and structure. Concrete, the world's most widely used building material, appears as an ever-present life force, and John sets out to make the definitive documentary on the matter. To tell this seemingly drab story, he decides to use the industry-approved Hallmark formula to increase his movie's appeal. But his foundation soon begins to crumble \u2013 literally and figuratively \u2013 as he struggles to balance artistic freedom with the realities of the modern film industry.",
+    "runtime": "101 min",
+    "director": "John Wilson"
   },
   {
     "title": "Tainted Horseplay",
@@ -18480,6 +17882,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31882",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "La Gradiva",
+    "date": "2027-01-06",
+    "time": "9:15 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85830/85856",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -18899,6 +18314,19 @@
     "description": "Vidiots is thrilled to welcome indie filmmaking legend Whit Stillman for a special screening of one of the smartest and wittiest films of the 1990s \u2013 Metropolitan !",
     "runtime": "99 min",
     "director": "Whit Stillman",
+    "city": "LA"
+  },
+  {
+    "title": "The Lodger/Hangover Square",
+    "date": "2027-01-07",
+    "time": "8:00 PM",
+    "format": "DVD",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4535?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "",
+    "runtime": "161 min",
+    "director": "",
     "city": "LA"
   },
   {
@@ -19415,7 +18843,7 @@
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31791",
+    "url": "https://metrograph.com/film/9999005165-minotaur/",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -19433,6 +18861,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "King Creole/Bubba Ho-Tep",
+    "date": "2027-01-08",
+    "time": "8:00 PM",
+    "format": "DVD",
+    "venue": "Vista Theater",
+    "venue_short": "Vista",
+    "url": "https://ticketing.uswest.veezi.com/purchase/4537?siteToken=20xhpa3yt2hhkwt4zjvfcwsaww",
+    "description": "",
+    "runtime": "",
+    "director": "",
+    "city": "LA"
   },
   {
     "title": "Dire Duplicity",
@@ -20046,6 +19487,19 @@
     "city": "LA"
   },
   {
+    "title": "The Conformist",
+    "date": "2027-01-09",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31805",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "Marnie",
     "date": "2027-01-09",
     "time": "6:00 PM",
@@ -20070,19 +19524,6 @@
     "description": "A tormented secret agent with emotional and psychological problems attempts to stop an international cyber attack. This dark emotional mystery intensifies as he is betrayed by those he trusts and loves.",
     "runtime": "93 min",
     "director": "Neil Breen"
-  },
-  {
-    "title": "The Conformist",
-    "date": "2027-01-09",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31805",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
   },
   {
     "title": "THE THIN BLUE LINE",
@@ -20176,19 +19617,6 @@
     "director": ""
   },
   {
-    "title": "2001 : A Space Odyssey",
-    "date": "2027-01-09",
-    "time": "8:20 PM",
-    "format": "70mm",
-    "venue": "Prince Charles Cinema",
-    "venue_short": "PCC",
-    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628653/",
-    "city": "London",
-    "description": "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two scientists and one supercomputer is dispatched to Jupiter to find its origins. Please Note: Our 70mm screenings of '2001: A Space Odyssey' follow a partictular presentation procedure; - Overture (3mins / Music) - 1st half of feature (86mins) - * Intermission* (usually 10 for quieter shows, can be 20mins for busier ones) - Entracte (2mins / Music) - 2nd half of feature (54mins) - Exit (5mins / Music) - Total time; approx 170mins (though this is dependent on Intermission length)",
-    "runtime": "160 min",
-    "director": "Stanley Kubrick"
-  },
-  {
     "title": "The Spider's Stratagem",
     "date": "2027-01-09",
     "time": "8:20 PM",
@@ -20200,6 +19628,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "2001 : A Space Odyssey",
+    "date": "2027-01-09",
+    "time": "8:20 PM",
+    "format": "70mm",
+    "venue": "Prince Charles Cinema",
+    "venue_short": "PCC",
+    "url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628653/",
+    "city": "London",
+    "description": "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two scientists and one supercomputer is dispatched to Jupiter to find its origins. Please Note: Our 70mm screenings of '2001: A Space Odyssey' follow a partictular presentation procedure; - Overture (3mins / Music) - 1st half of feature (86mins) - * Intermission* (usually 10 for quieter shows, can be 20mins for busier ones) - Entracte (2mins / Music) - 2nd half of feature (54mins) - Exit (5mins / Music) - Total time; approx 170mins (though this is dependent on Intermission length)",
+    "runtime": "160 min",
+    "director": "Stanley Kubrick"
   },
   {
     "title": "CLUB KID",
@@ -22919,6 +22360,19 @@
     "director": "Tomm Moore, Ross Stewart"
   },
   {
+    "title": "Raise the Red Lantern",
+    "date": "2027-01-16",
+    "time": "11:00 AM",
+    "format": "DCP",
+    "venue": "Metrograph",
+    "venue_short": "Metrograph",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31826",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
     "title": "FFC: Ponyo (U)",
     "date": "2027-01-16",
     "time": "11:00 AM",
@@ -22932,13 +22386,13 @@
     "director": "Hayao Miyazaki"
   },
   {
-    "title": "Raise the Red Lantern",
+    "title": "1900 [Part 1]",
     "date": "2027-01-16",
-    "time": "11:00 AM",
+    "time": "11:30 AM",
     "format": "DCP",
     "venue": "Metrograph",
     "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31826",
+    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31827",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -22953,19 +22407,6 @@
     "venue_short": "Barbican",
     "url": "https://www.barbican.org.uk/whats-on/cinema",
     "city": "London",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
-    "title": "1900 [Part 1]",
-    "date": "2027-01-16",
-    "time": "11:30 AM",
-    "format": "DCP",
-    "venue": "Metrograph",
-    "venue_short": "Metrograph",
-    "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31827",
-    "city": "NYC",
     "description": "",
     "runtime": "",
     "director": ""
@@ -23114,19 +22555,6 @@
     "director": "Mike Leigh"
   },
   {
-    "title": "KANSAS CITY CONFIDENTIAL",
-    "date": "2027-01-16",
-    "time": "3:00 PM",
-    "format": "Digital",
-    "venue": "The Nickel Cinema",
-    "venue_short": "Nickel",
-    "url": "https://thenickel.co.uk/screening/968",
-    "city": "London",
-    "description": "Every morning at the same time Joe Rolfe pulls up outside a Kansas City bank to deliver flowers. One morning a gang of masked men pulls up in an identical van and makes off with over a million dollars. Joe gets a beating from the police and loses his job. Now he\u2019d like to meet the men responsible. There\u2019s just one snag. Even the robbers don\u2019t know what the other members of the gang look like.\nJohn Payne heads south to a Mexican fishing resort in Phil Karlson\u2019s beautifully engineered piece of hardboiled nastiness. Waiting for him are three of the most instantly recognisable faces ever to hide behind a mask, belonging to Lee Van Cleef, Jack Elam and Neville Brand.",
-    "runtime": "99 min",
-    "director": "Phil Karlson"
-  },
-  {
     "title": "1900 [Part 2]",
     "date": "2027-01-16",
     "time": "3:00 PM",
@@ -23138,6 +22566,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "KANSAS CITY CONFIDENTIAL",
+    "date": "2027-01-16",
+    "time": "3:00 PM",
+    "format": "Digital",
+    "venue": "The Nickel Cinema",
+    "venue_short": "Nickel",
+    "url": "https://thenickel.co.uk/screening/968",
+    "city": "London",
+    "description": "Every morning at the same time Joe Rolfe pulls up outside a Kansas City bank to deliver flowers. One morning a gang of masked men pulls up in an identical van and makes off with over a million dollars. Joe gets a beating from the police and loses his job. Now he\u2019d like to meet the men responsible. There\u2019s just one snag. Even the robbers don\u2019t know what the other members of the gang look like.\nJohn Payne heads south to a Mexican fishing resort in Phil Karlson\u2019s beautifully engineered piece of hardboiled nastiness. Waiting for him are three of the most instantly recognisable faces ever to hide behind a mask, belonging to Lee Van Cleef, Jack Elam and Neville Brand.",
+    "runtime": "99 min",
+    "director": "Phil Karlson"
   },
   {
     "title": "Two-Lane Blacktop",
@@ -23309,19 +22750,6 @@
     "director": "Paul Schrader"
   },
   {
-    "title": "The Dead",
-    "date": "2027-01-16",
-    "time": "6:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85662/85663",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Leviathan",
     "date": "2027-01-16",
     "time": "6:00 PM",
@@ -23329,6 +22757,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31831",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "The Dead",
+    "date": "2027-01-16",
+    "time": "6:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85662/85663",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -23348,19 +22789,6 @@
     "city": "LA"
   },
   {
-    "title": "Off-Circuit: A Lot Talk",
-    "date": "2027-01-16",
-    "time": "6:30 PM",
-    "format": "DCP",
-    "venue": "ICA",
-    "venue_short": "ICA",
-    "url": "https://www.ica.art/films",
-    "city": "London",
-    "description": "",
-    "runtime": "78 min",
-    "director": ""
-  },
-  {
     "title": "Downtown 81 [35mm]",
     "date": "2027-01-16",
     "time": "6:30 PM",
@@ -23371,6 +22799,19 @@
     "city": "NYC",
     "description": "",
     "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Off-Circuit: A Lot Talk",
+    "date": "2027-01-16",
+    "time": "6:30 PM",
+    "format": "DCP",
+    "venue": "ICA",
+    "venue_short": "ICA",
+    "url": "https://www.ica.art/films",
+    "city": "London",
+    "description": "",
+    "runtime": "78 min",
     "director": ""
   },
   {
@@ -23686,19 +23127,6 @@
     "city": "LA"
   },
   {
-    "title": "Le Franc + The Little Girl Who",
-    "date": "2027-01-17",
-    "time": "1:00 PM",
-    "format": "DCP",
-    "venue": "Film at Lincoln Center",
-    "venue_short": "FilmLinc",
-    "url": "https://purchase.filmlinc.org/85666/85667",
-    "city": "NYC",
-    "description": "",
-    "runtime": "",
-    "director": ""
-  },
-  {
     "title": "Elena",
     "date": "2027-01-17",
     "time": "1:00 PM",
@@ -23719,6 +23147,19 @@
     "venue": "Metrograph",
     "venue_short": "Metrograph",
     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31843",
+    "city": "NYC",
+    "description": "",
+    "runtime": "",
+    "director": ""
+  },
+  {
+    "title": "Le Franc + The Little Girl Who",
+    "date": "2027-01-17",
+    "time": "1:00 PM",
+    "format": "DCP",
+    "venue": "Film at Lincoln Center",
+    "venue_short": "FilmLinc",
+    "url": "https://purchase.filmlinc.org/85666/85667",
     "city": "NYC",
     "description": "",
     "runtime": "",
@@ -24128,19 +23569,6 @@
     "director": ""
   },
   {
-    "title": "SCC: Possible Love (15)",
-    "date": "2027-01-18",
-    "time": "11:00 AM",
-    "format": "DCP",
-    "venue": "Barbican",
-    "venue_short": "Barbican",
-    "url": "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-possible-love",
-    "city": "London",
-    "description": "South Korea\u2019s master filmmaker Lee Chang-dong ( Burning , Poetry ) returns with an intertwined drama on two married couples facing different paths and hidden desires.",
-    "runtime": "164 min",
-    "director": "Lee Chang-dong"
-  },
-  {
     "title": "Viridiana",
     "date": "2027-01-18",
     "time": "11:00 AM",
@@ -24152,6 +23580,19 @@
     "description": "",
     "runtime": "",
     "director": ""
+  },
+  {
+    "title": "SCC: Possible Love (15)",
+    "date": "2027-01-18",
+    "time": "11:00 AM",
+    "format": "DCP",
+    "venue": "Barbican",
+    "venue_short": "Barbican",
+    "url": "https://www.barbican.org.uk/whats-on/2027/event/senior-community-cinema-possible-love",
+    "city": "London",
+    "description": "South Korea\u2019s master filmmaker Lee Chang-dong ( Burning , Poetry ) returns with an intertwined drama on two married couples facing different paths and hidden desires.",
+    "runtime": "164 min",
+    "director": "Lee Chang-dong"
   },
   {
     "title": "Angel's Egg",
