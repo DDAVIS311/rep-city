@@ -784,5 +784,23 @@
   "description": "A woman carrying a past she is trying to come to terms with and a rebellious teenager struggling to contain his anger, set out on a pilgrimage to Santiago de Compostela. The trail becomes a space for both confrontation and healing.",
   "runtime": "114 min",
   "format": ""
+ },
+ "https://www.peckhamplex.london/film/werwulf": {
+  "director": "Robert Eggers",
+  "description": "Witness Robert Eggers’ most visceral and haunting experience yet. Focus Features presents WERWULF, a harrowing tale of devotion, damnation and the devil within.",
+  "runtime": "120 min",
+  "format": ""
+ },
+ "https://www.peckhamplex.london/film/coward": {
+  "director": "Lukas Dhont",
+  "description": "Surrounded by brutality but bound by tenderness, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches. Lukas Dhont’s COWARD asks a profound question for a generation sent to war: when the world demands violence, is walking away the truest act of bravery?",
+  "runtime": "127 min",
+  "format": ""
+ },
+ "https://www.peckhamplex.london/film/club-kid": {
+  "director": "Jordan Firstman",
+  "description": "A washed-up New York party promoter is forced to turn his life around when an unexpected visitor arrives.",
+  "runtime": "121 min",
+  "format": ""
  }
 }
