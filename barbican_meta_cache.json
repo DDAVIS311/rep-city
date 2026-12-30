@@ -1000,5 +1000,35 @@
   "description": "Across the battle-torn fields of Europe, two soldiers find a fragile sanctuary of love and art, in Lukas Dhont 's devastating war epic.",
   "runtime": "127 min",
   "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2026/event/la-gradiva": {
+  "director": "Marine Atlan",
+  "description": "In Marine Atlan 's stunning directorial debut, a class of French high school students travels to Pompeii as their desires start to surface with unexpected intensity.",
+  "runtime": "145 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/family-film-weekender-the-iron-giant": {
+  "director": "Brad Bird",
+  "description": "This 1999 lovingly created animation is a slice of cinema history, about a friendship between a young boy ( Eli Marienthal ) and a giant robot from space ( Vin Diesel ).",
+  "runtime": "87 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/family-film-weekender-brave-cat": {
+  "director": "Gabriel Osorio Vargas",
+  "description": "This stunning CG-stop motion animation won the Annecy Film Festival Audience Award and is powerful story of love, loss and the strength of family.",
+  "runtime": "90 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/family-film-weekender-x-hkff-uk-a-mighty-adventure": {
+  "director": "Toe Yuen",
+  "description": "We’re delighted to be partnering with HKFF UK for a special screening of this beautiful new bugs-eye-view animation!",
+  "runtime": "77 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/family-film-weekender-ray-gunn": {
+  "director": "Brad Bird",
+  "description": "A chance to see Brad Bird’s ( The Iron Giant, The Incredibles, Ratatouille ) latest animation on the big screen!",
+  "runtime": "120 min",
+  "format": ""
  }
 }
