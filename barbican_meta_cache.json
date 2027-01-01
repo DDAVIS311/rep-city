@@ -1030,5 +1030,11 @@
   "description": "A chance to see Brad Bird’s ( The Iron Giant, The Incredibles, Ratatouille ) latest animation on the big screen!",
   "runtime": "120 min",
   "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/relaxed-screening-la-bola-negra": {
+  "director": "Javier Ambrossi, Javier Calvo",
+  "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico García Lorca .",
+  "runtime": "155 min",
+  "format": ""
  }
 }
