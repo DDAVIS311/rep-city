@@ -1036,5 +1036,17 @@
   "description": "A genre-defying queer epic spanning generations, inspired by the legacy of beloved Spanish poet and playwright Federico García Lorca .",
   "runtime": "155 min",
   "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/parent-baby-screening-paper-tiger": {
+  "director": "James Gray",
+  "description": "James Gray returns to his New York roots with a tense crime thriller exploring family ties and the Russian mob, starring Miles Teller, Adam Driver and Scarlett Johansson.",
+  "runtime": "60 min",
+  "format": ""
+ },
+ "https://www.barbican.org.uk/whats-on/2027/event/werwulf-35mm": {
+  "director": "",
+  "description": "Master arthouse filmmaker Robert Eggers ' latest horror is a t ale of devotion, damnation and the devil within, set in 13th-century England, screened on 35mm.",
+  "runtime": "",
+  "format": "35mm"
  }
 }
